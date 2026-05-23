@@ -1,0 +1,9396 @@
+[{
+  "_id": "dir_00000",
+  "nombre": "James Cameron"
+},
+{
+  "_id": "dir_00001",
+  "nombre": "Gore Verbinski"
+},
+{
+  "_id": "dir_00002",
+  "nombre": "Sam Mendes"
+},
+{
+  "_id": "dir_00003",
+  "nombre": "Christopher Nolan"
+},
+{
+  "_id": "dir_00004",
+  "nombre": "Andrew Stanton"
+},
+{
+  "_id": "dir_00005",
+  "nombre": "Sam Raimi"
+},
+{
+  "_id": "dir_00006",
+  "nombre": "Byron Howard"
+},
+{
+  "_id": "dir_00007",
+  "nombre": "Joss Whedon"
+},
+{
+  "_id": "dir_00008",
+  "nombre": "David Yates"
+},
+{
+  "_id": "dir_00009",
+  "nombre": "Zack Snyder"
+},
+{
+  "_id": "dir_00010",
+  "nombre": "Bryan Singer"
+},
+{
+  "_id": "dir_00011",
+  "nombre": "Marc Forster"
+},
+{
+  "_id": "dir_00012",
+  "nombre": "Andrew Adamson"
+},
+{
+  "_id": "dir_00013",
+  "nombre": "Rob Marshall"
+},
+{
+  "_id": "dir_00014",
+  "nombre": "Barry Sonnenfeld"
+},
+{
+  "_id": "dir_00015",
+  "nombre": "Peter Jackson"
+},
+{
+  "_id": "dir_00016",
+  "nombre": "Marc Webb"
+},
+{
+  "_id": "dir_00017",
+  "nombre": "Ridley Scott"
+},
+{
+  "_id": "dir_00018",
+  "nombre": "Chris Weitz"
+},
+{
+  "_id": "dir_00019",
+  "nombre": "Anthony Russo"
+},
+{
+  "_id": "dir_00020",
+  "nombre": "Peter Berg"
+},
+{
+  "_id": "dir_00021",
+  "nombre": "Colin Trevorrow"
+},
+{
+  "_id": "dir_00022",
+  "nombre": "Shane Black"
+},
+{
+  "_id": "dir_00023",
+  "nombre": "Tim Burton"
+},
+{
+  "_id": "dir_00024",
+  "nombre": "Brett Ratner"
+},
+{
+  "_id": "dir_00025",
+  "nombre": "Dan Scanlon"
+},
+{
+  "_id": "dir_00026",
+  "nombre": "Michael Bay"
+},
+{
+  "_id": "dir_00027",
+  "nombre": "Joseph Kosinski"
+},
+{
+  "_id": "dir_00028",
+  "nombre": "John Lasseter"
+},
+{
+  "_id": "dir_00029",
+  "nombre": "Martin Campbell"
+},
+{
+  "_id": "dir_00030",
+  "nombre": "Lee Unkrich"
+},
+{
+  "_id": "dir_00031",
+  "nombre": "McG"
+},
+{
+  "_id": "dir_00032",
+  "nombre": "James Wan"
+},
+{
+  "_id": "dir_00033",
+  "nombre": "J.J. Abrams"
+},
+{
+  "_id": "dir_00034",
+  "nombre": "Baz Luhrmann"
+},
+{
+  "_id": "dir_00035",
+  "nombre": "Mike Newell"
+},
+{
+  "_id": "dir_00036",
+  "nombre": "Guillermo del Toro"
+},
+{
+  "_id": "dir_00037",
+  "nombre": "Steven Spielberg"
+},
+{
+  "_id": "dir_00038",
+  "nombre": "Peter Sohn"
+},
+{
+  "_id": "dir_00039",
+  "nombre": "Brenda Chapman"
+},
+{
+  "_id": "dir_00040",
+  "nombre": "Justin Lin"
+},
+{
+  "_id": "dir_00041",
+  "nombre": "Roland Emmerich"
+},
+{
+  "_id": "dir_00042",
+  "nombre": "Robert Zemeckis"
+},
+{
+  "_id": "dir_00043",
+  "nombre": "Lilly Wachowski"
+},
+{
+  "_id": "dir_00044",
+  "nombre": "Pete Docter"
+},
+{
+  "_id": "dir_00045",
+  "nombre": "Conrad Vernon"
+},
+{
+  "_id": "dir_00046",
+  "nombre": "Jon Favreau"
+},
+{
+  "_id": "dir_00047",
+  "nombre": "Martin Scorsese"
+},
+{
+  "_id": "dir_00048",
+  "nombre": "Rob Cohen"
+},
+{
+  "_id": "dir_00049",
+  "nombre": "David Ayer"
+},
+{
+  "_id": "dir_00050",
+  "nombre": "Tom Shadyac"
+},
+{
+  "_id": "dir_00051",
+  "nombre": "Doug Liman"
+},
+{
+  "_id": "dir_00052",
+  "nombre": "Kevin Reynolds"
+},
+{
+  "_id": "dir_00053",
+  "nombre": "Stephen Sommers"
+},
+{
+  "_id": "dir_00054",
+  "nombre": "Rupert Sanders"
+},
+{
+  "_id": "dir_00055",
+  "nombre": "Robert Stromberg"
+},
+{
+  "_id": "dir_00056",
+  "nombre": "Matt Reeves"
+},
+{
+  "_id": "dir_00057",
+  "nombre": "Roland Joffé"
+},
+{
+  "_id": "dir_00058",
+  "nombre": "Carl Rinsch"
+},
+{
+  "_id": "dir_00059",
+  "nombre": "Mike Mitchell"
+},
+{
+  "_id": "dir_00060",
+  "nombre": "Brad Bird"
+},
+{
+  "_id": "dir_00061",
+  "nombre": "Chris Williams"
+},
+{
+  "_id": "dir_00062",
+  "nombre": "Rich Moore"
+},
+{
+  "_id": "dir_00063",
+  "nombre": "Chris Sanders"
+},
+{
+  "_id": "dir_00064",
+  "nombre": "Jonathan Mostow"
+},
+{
+  "_id": "dir_00065",
+  "nombre": "James Gunn"
+},
+{
+  "_id": "dir_00066",
+  "nombre": "Hideaki Anno"
+},
+{
+  "_id": "dir_00067",
+  "nombre": "David Fincher"
+},
+{
+  "_id": "dir_00068",
+  "nombre": "Matthew Vaughn"
+},
+{
+  "_id": "dir_00069",
+  "nombre": "Francis Lawrence"
+},
+{
+  "_id": "dir_00070",
+  "nombre": "Jon Turteltaub"
+},
+{
+  "_id": "dir_00071",
+  "nombre": "Wolfgang Petersen"
+},
+{
+  "_id": "dir_00072",
+  "nombre": "James Bobin"
+},
+{
+  "_id": "dir_00073",
+  "nombre": "Chris Miller"
+},
+{
+  "_id": "dir_00074",
+  "nombre": "Duncan Jones"
+},
+{
+  "_id": "dir_00075",
+  "nombre": "Alan Taylor"
+},
+{
+  "_id": "dir_00076",
+  "nombre": "Michael Apted"
+},
+{
+  "_id": "dir_00077",
+  "nombre": "Oliver Stone"
+},
+{
+  "_id": "dir_00078",
+  "nombre": "Jan Pinkava"
+},
+{
+  "_id": "dir_00079",
+  "nombre": "Eric Darnell"
+},
+{
+  "_id": "dir_00080",
+  "nombre": "Shawn Levy"
+},
+{
+  "_id": "dir_00081",
+  "nombre": "Gavin Hood"
+},
+{
+  "_id": "dir_00082",
+  "nombre": "Chris Buck"
+},
+{
+  "_id": "dir_00083",
+  "nombre": "George Miller"
+},
+{
+  "_id": "dir_00084",
+  "nombre": "Ron Howard"
+},
+{
+  "_id": "dir_00085",
+  "nombre": "Kenneth Branagh"
+},
+{
+  "_id": "dir_00086",
+  "nombre": "Hoyt Yeatman"
+},
+{
+  "_id": "dir_00087",
+  "nombre": "Jonathan Liebesman"
+},
+{
+  "_id": "dir_00088",
+  "nombre": "Christopher McQuarrie"
+},
+{
+  "_id": "dir_00089",
+  "nombre": "Joe Johnston"
+},
+{
+  "_id": "dir_00090",
+  "nombre": "Steve Hickner"
+},
+{
+  "_id": "dir_00091",
+  "nombre": "Jennifer Yuh Nelson"
+},
+{
+  "_id": "dir_00092",
+  "nombre": "M. Night Shyamalan"
+},
+{
+  "_id": "dir_00093",
+  "nombre": "Simon Wells"
+},
+{
+  "_id": "dir_00094",
+  "nombre": "David Bowers"
+},
+{
+  "_id": "dir_00095",
+  "nombre": "Joe Wright"
+},
+{
+  "_id": "dir_00096",
+  "nombre": "Rob Minkoff"
+},
+{
+  "_id": "dir_00097",
+  "nombre": "Lee Tamahori"
+},
+{
+  "_id": "dir_00098",
+  "nombre": "Paul Feig"
+},
+{
+  "_id": "dir_00099",
+  "nombre": "Peter Ramsey"
+},
+{
+  "_id": "dir_00100",
+  "nombre": "Dean Parisot"
+},
+{
+  "_id": "dir_00101",
+  "nombre": "Edward Zwick"
+},
+{
+  "_id": "dir_00102",
+  "nombre": "Dean DeBlois"
+},
+{
+  "_id": "dir_00103",
+  "nombre": "Alex Proyas"
+},
+{
+  "_id": "dir_00104",
+  "nombre": "Richard Donner"
+},
+{
+  "_id": "dir_00105",
+  "nombre": "Ang Lee"
+},
+{
+  "_id": "dir_00106",
+  "nombre": "Jon M. Chu"
+},
+{
+  "_id": "dir_00107",
+  "nombre": "Breck Eisner"
+},
+{
+  "_id": "dir_00108",
+  "nombre": "Hironobu Sakaguchi"
+},
+{
+  "_id": "dir_00109",
+  "nombre": "Peter Weir"
+},
+{
+  "_id": "dir_00110",
+  "nombre": "Bill Condon"
+},
+{
+  "_id": "dir_00111",
+  "nombre": "Louis Leterrier"
+},
+{
+  "_id": "dir_00112",
+  "nombre": "Alejandro González Iñárritu"
+},
+{
+  "_id": "dir_00113",
+  "nombre": "David Soren"
+},
+{
+  "_id": "dir_00114",
+  "nombre": "Paul Greengrass"
+},
+{
+  "_id": "dir_00115",
+  "nombre": "Mark Osborne"
+},
+{
+  "_id": "dir_00116",
+  "nombre": "Peyton Reed"
+},
+{
+  "_id": "dir_00117",
+  "nombre": "Tim Johnson"
+},
+{
+  "_id": "dir_00118",
+  "nombre": "Phillip Noyce"
+},
+{
+  "_id": "dir_00119",
+  "nombre": "Darren Aronofsky"
+},
+{
+  "_id": "dir_00120",
+  "nombre": "Alfonso Cuarón"
+},
+{
+  "_id": "dir_00121",
+  "nombre": "Ralph Zondag"
+},
+{
+  "_id": "dir_00122",
+  "nombre": "Tom McGrath"
+},
+{
+  "_id": "dir_00123",
+  "nombre": "Chris Columbus"
+},
+{
+  "_id": "dir_00124",
+  "nombre": "Robert Schwentke"
+},
+{
+  "_id": "dir_00125",
+  "nombre": "Carlos Saldanha"
+},
+{
+  "_id": "dir_00126",
+  "nombre": "Guy Ritchie"
+},
+{
+  "_id": "dir_00127",
+  "nombre": "Paul Verhoeven"
+},
+{
+  "_id": "dir_00128",
+  "nombre": "John McTiernan"
+},
+{
+  "_id": "dir_00129",
+  "nombre": "Tony Gilroy"
+},
+{
+  "_id": "dir_00130",
+  "nombre": "Joel Schumacher"
+},
+{
+  "_id": "dir_00131",
+  "nombre": "John Woo"
+},
+{
+  "_id": "dir_00132",
+  "nombre": "Tim Story"
+},
+{
+  "_id": "dir_00133",
+  "nombre": "Mark Steven Johnson"
+},
+{
+  "_id": "dir_00134",
+  "nombre": "Neill Blomkamp"
+},
+{
+  "_id": "dir_00135",
+  "nombre": "David Twohy"
+},
+{
+  "_id": "dir_00136",
+  "nombre": "José Padilha"
+},
+{
+  "_id": "dir_00137",
+  "nombre": "James L. Brooks"
+},
+{
+  "_id": "dir_00138",
+  "nombre": "James Mangold"
+},
+{
+  "_id": "dir_00139",
+  "nombre": "George Lucas"
+},
+{
+  "_id": "dir_00140",
+  "nombre": "Thomas Langmann"
+},
+{
+  "_id": "dir_00141",
+  "nombre": "Cedric Nicolas-Troyan"
+},
+{
+  "_id": "dir_00142",
+  "nombre": "Roger Donaldson"
+},
+{
+  "_id": "dir_00143",
+  "nombre": "Dave Green"
+},
+{
+  "_id": "dir_00144",
+  "nombre": "Josh Trank"
+},
+{
+  "_id": "dir_00145",
+  "nombre": "Brad Peyton"
+},
+{
+  "_id": "dir_00146",
+  "nombre": "Roger Spottiswoode"
+},
+{
+  "_id": "dir_00147",
+  "nombre": "Steven Soderbergh"
+},
+{
+  "_id": "dir_00148",
+  "nombre": "Rob Letterman"
+},
+{
+  "_id": "dir_00149",
+  "nombre": "Michel Gondry"
+},
+{
+  "_id": "dir_00150",
+  "nombre": "Noam Murro"
+},
+{
+  "_id": "dir_00151",
+  "nombre": "Raja Gosnell"
+},
+{
+  "_id": "dir_00152",
+  "nombre": "Will Finn"
+},
+{
+  "_id": "dir_00153",
+  "nombre": "Jan de Bont"
+},
+{
+  "_id": "dir_00154",
+  "nombre": "Len Wiseman"
+},
+{
+  "_id": "dir_00155",
+  "nombre": "Frank Coraci"
+},
+{
+  "_id": "dir_00156",
+  "nombre": "Michael Mann"
+},
+{
+  "_id": "dir_00157",
+  "nombre": "Bo Welch"
+},
+{
+  "_id": "dir_00158",
+  "nombre": "Ron Clements"
+},
+{
+  "_id": "dir_00159",
+  "nombre": "Peter Chelsom"
+},
+{
+  "_id": "dir_00160",
+  "nombre": "Dominic Sena"
+},
+{
+  "_id": "dir_00161",
+  "nombre": "Tony Scott"
+},
+{
+  "_id": "dir_00162",
+  "nombre": "Paul Weitz"
+},
+{
+  "_id": "dir_00163",
+  "nombre": "Adam McKay"
+},
+{
+  "_id": "dir_00164",
+  "nombre": "Chuck Russell"
+},
+{
+  "_id": "dir_00165",
+  "nombre": "Quentin Tarantino"
+},
+{
+  "_id": "dir_00166",
+  "nombre": "Gary Trousdale"
+},
+{
+  "_id": "dir_00167",
+  "nombre": "Mark Dindal"
+},
+{
+  "_id": "dir_00168",
+  "nombre": "Simon West"
+},
+{
+  "_id": "dir_00169",
+  "nombre": "Stefen Fangmeier"
+},
+{
+  "_id": "dir_00170",
+  "nombre": "Spike Jonze"
+},
+{
+  "_id": "dir_00171",
+  "nombre": "Chris Wedge"
+},
+{
+  "_id": "dir_00172",
+  "nombre": "Florian Henckel von Donnersmarck"
+},
+{
+  "_id": "dir_00173",
+  "nombre": "Peter Hyams"
+},
+{
+  "_id": "dir_00174",
+  "nombre": "Tom Tykwer"
+},
+{
+  "_id": "dir_00175",
+  "nombre": "Pitof"
+},
+{
+  "_id": "dir_00176",
+  "nombre": "Brad Silberling"
+},
+{
+  "_id": "dir_00177",
+  "nombre": "Patrick Hughes"
+},
+{
+  "_id": "dir_00178",
+  "nombre": "Ericson Core"
+},
+{
+  "_id": "dir_00179",
+  "nombre": "Lawrence Guterman"
+},
+{
+  "_id": "dir_00180",
+  "nombre": "Ron Underwood"
+},
+{
+  "_id": "dir_00181",
+  "nombre": "Steve Martino"
+},
+{
+  "_id": "dir_00182",
+  "nombre": "David Mamet"
+},
+{
+  "_id": "dir_00183",
+  "nombre": "Zhang Yimou"
+},
+{
+  "_id": "dir_00184",
+  "nombre": "Ash Brannon"
+},
+{
+  "_id": "dir_00185",
+  "nombre": "Frank Oz"
+},
+{
+  "_id": "dir_00186",
+  "nombre": "Jay Roach"
+},
+{
+  "_id": "dir_00187",
+  "nombre": "Luc Besson"
+},
+{
+  "_id": "dir_00188",
+  "nombre": "Michael Patrick King"
+},
+{
+  "_id": "dir_00189",
+  "nombre": "Don Michael Paul"
+},
+{
+  "_id": "dir_00190",
+  "nombre": "Sergei Bodrov"
+},
+{
+  "_id": "dir_00191",
+  "nombre": "Wally Pfister"
+},
+{
+  "_id": "dir_00192",
+  "nombre": "Rupert Wyatt"
+},
+{
+  "_id": "dir_00193",
+  "nombre": "Mark Waters"
+},
+{
+  "_id": "dir_00194",
+  "nombre": "John Moore"
+},
+{
+  "_id": "dir_00195",
+  "nombre": "John Lee Hancock"
+},
+{
+  "_id": "dir_00196",
+  "nombre": "Renny Harlin"
+},
+{
+  "_id": "dir_00197",
+  "nombre": "Phil Lord"
+},
+{
+  "_id": "dir_00198",
+  "nombre": "Ben Stiller"
+},
+{
+  "_id": "dir_00199",
+  "nombre": "Tony Bancroft"
+},
+{
+  "_id": "dir_00200",
+  "nombre": "Timur Bekmambetov"
+},
+{
+  "_id": "dir_00201",
+  "nombre": "Walt Becker"
+},
+{
+  "_id": "dir_00202",
+  "nombre": "Dennis Dugan"
+},
+{
+  "_id": "dir_00203",
+  "nombre": "Sydney Pollack"
+},
+{
+  "_id": "dir_00204",
+  "nombre": "Thor Freudenthal"
+},
+{
+  "_id": "dir_00205",
+  "nombre": "Brian De Palma"
+},
+{
+  "_id": "dir_00206",
+  "nombre": "Mick Jackson"
+},
+{
+  "_id": "dir_00207",
+  "nombre": "Alan J. Pakula"
+},
+{
+  "_id": "dir_00208",
+  "nombre": "Kathryn Bigelow"
+},
+{
+  "_id": "dir_00209",
+  "nombre": "John Milius"
+},
+{
+  "_id": "dir_00210",
+  "nombre": "Andrei Konchalovsky"
+},
+{
+  "_id": "dir_00211",
+  "nombre": "Gary Ross"
+},
+{
+  "_id": "dir_00212",
+  "nombre": "Paul W.S. Anderson"
+},
+{
+  "_id": "dir_00213",
+  "nombre": "Genndy Tartakovsky"
+},
+{
+  "_id": "dir_00214",
+  "nombre": "Kevin Lima"
+},
+{
+  "_id": "dir_00215",
+  "nombre": "Daniel Espinosa"
+},
+{
+  "_id": "dir_00216",
+  "nombre": "Nancy Meyers"
+},
+{
+  "_id": "dir_00217",
+  "nombre": "Jill Culton"
+},
+{
+  "_id": "dir_00218",
+  "nombre": "Neil Burger"
+},
+{
+  "_id": "dir_00219",
+  "nombre": "Jean-Jacques Annaud"
+},
+{
+  "_id": "dir_00220",
+  "nombre": "Barry Cook"
+},
+{
+  "_id": "dir_00221",
+  "nombre": "Martin Brest"
+},
+{
+  "_id": "dir_00222",
+  "nombre": "Andrew Davis"
+},
+{
+  "_id": "dir_00223",
+  "nombre": "Bob Fosse"
+},
+{
+  "_id": "dir_00224",
+  "nombre": "Tarsem Singh"
+},
+{
+  "_id": "dir_00225",
+  "nombre": "Edgar Wright"
+},
+{
+  "_id": "dir_00226",
+  "nombre": "Jon Amiel"
+},
+{
+  "_id": "dir_00227",
+  "nombre": "Peter Segal"
+},
+{
+  "_id": "dir_00228",
+  "nombre": "Pete Travis"
+},
+{
+  "_id": "dir_00229",
+  "nombre": "George A. Romero"
+},
+{
+  "_id": "dir_00230",
+  "nombre": "Sylvester Stallone"
+},
+{
+  "_id": "dir_00231",
+  "nombre": "Todd Phillips"
+},
+{
+  "_id": "dir_00232",
+  "nombre": "Karey Kirkpatrick"
+},
+{
+  "_id": "dir_00233",
+  "nombre": "Gary Winick"
+},
+{
+  "_id": "dir_00234",
+  "nombre": "Mimi Leder"
+},
+{
+  "_id": "dir_00235",
+  "nombre": "Seth Gordon"
+},
+{
+  "_id": "dir_00236",
+  "nombre": "Adam Shankman"
+},
+{
+  "_id": "dir_00237",
+  "nombre": "D.J. Caruso"
+},
+{
+  "_id": "dir_00238",
+  "nombre": "Anthony Minghella"
+},
+{
+  "_id": "dir_00239",
+  "nombre": "Albert Hughes"
+},
+{
+  "_id": "dir_00240",
+  "nombre": "Les Mayfield"
+},
+{
+  "_id": "dir_00241",
+  "nombre": "Joe Pytka"
+},
+{
+  "_id": "dir_00242",
+  "nombre": "Scott Derrickson"
+},
+{
+  "_id": "dir_00243",
+  "nombre": "Ivan Reitman"
+},
+{
+  "_id": "dir_00244",
+  "nombre": "Eric Brevig"
+},
+{
+  "_id": "dir_00245",
+  "nombre": "Kelly Asbury"
+},
+{
+  "_id": "dir_00246",
+  "nombre": "Stephen Hopkins"
+},
+{
+  "_id": "dir_00247",
+  "nombre": "Jonathan Demme"
+},
+{
+  "_id": "dir_00248",
+  "nombre": "Henry Jaglom"
+},
+{
+  "_id": "dir_00249",
+  "nombre": "James Algar"
+},
+{
+  "_id": "dir_00250",
+  "nombre": "Vincent Ward"
+},
+{
+  "_id": "dir_00251",
+  "nombre": "Steven Brill"
+},
+{
+  "_id": "dir_00252",
+  "nombre": "Terry Gilliam"
+},
+{
+  "_id": "dir_00253",
+  "nombre": "Lucile Hadzihalilovic"
+},
+{
+  "_id": "dir_00254",
+  "nombre": "Roger Christian"
+},
+{
+  "_id": "dir_00255",
+  "nombre": "Joe Dante"
+},
+{
+  "_id": "dir_00256",
+  "nombre": "Kevin Costner"
+},
+{
+  "_id": "dir_00257",
+  "nombre": "Antony Hoffman"
+},
+{
+  "_id": "dir_00258",
+  "nombre": "Jacques Perrin"
+},
+{
+  "_id": "dir_00259",
+  "nombre": "Andrés Couturier"
+},
+{
+  "_id": "dir_00260",
+  "nombre": "Roger Allers"
+},
+{
+  "_id": "dir_00261",
+  "nombre": "Cody Cameron"
+},
+{
+  "_id": "dir_00262",
+  "nombre": "John Singleton"
+},
+{
+  "_id": "dir_00263",
+  "nombre": "Oliver Hirschbiegel"
+},
+{
+  "_id": "dir_00264",
+  "nombre": "Des McAnuff"
+},
+{
+  "_id": "dir_00265",
+  "nombre": "Chris Renaud"
+},
+{
+  "_id": "dir_00266",
+  "nombre": "Stephen Norrington"
+},
+{
+  "_id": "dir_00267",
+  "nombre": "Pierre Coffin"
+},
+{
+  "_id": "dir_00268",
+  "nombre": "David Kellogg"
+},
+{
+  "_id": "dir_00269",
+  "nombre": "Mike Nichols"
+},
+{
+  "_id": "dir_00270",
+  "nombre": "Vicky Jenson"
+},
+{
+  "_id": "dir_00271",
+  "nombre": "F. Gary Gray"
+},
+{
+  "_id": "dir_00272",
+  "nombre": "Antoine Fuqua"
+},
+{
+  "_id": "dir_00273",
+  "nombre": "Robert Luketic"
+},
+{
+  "_id": "dir_00274",
+  "nombre": "Gil Kenan"
+},
+{
+  "_id": "dir_00275",
+  "nombre": "Barry Levinson"
+},
+{
+  "_id": "dir_00276",
+  "nombre": "Jerry Zucker"
+},
+{
+  "_id": "dir_00277",
+  "nombre": "Andy Tennant"
+},
+{
+  "_id": "dir_00278",
+  "nombre": "Florent-Emilio Siri"
+},
+{
+  "_id": "dir_00279",
+  "nombre": "Gary Goldman"
+},
+{
+  "_id": "dir_00280",
+  "nombre": "Ron Shelton"
+},
+{
+  "_id": "dir_00281",
+  "nombre": "Àlex Pastor"
+},
+{
+  "_id": "dir_00282",
+  "nombre": "Henry Selick"
+},
+{
+  "_id": "dir_00283",
+  "nombre": "Kyle Balda"
+},
+{
+  "_id": "dir_00284",
+  "nombre": "Fergal Reilly"
+},
+{
+  "_id": "dir_00285",
+  "nombre": "Judd Apatow"
+},
+{
+  "_id": "dir_00286",
+  "nombre": "Steve Carr"
+},
+{
+  "_id": "dir_00287",
+  "nombre": "Mel Gibson"
+},
+{
+  "_id": "dir_00288",
+  "nombre": "David Silverman"
+},
+{
+  "_id": "dir_00289",
+  "nombre": "Frank Darabont"
+},
+{
+  "_id": "dir_00290",
+  "nombre": "Betty Thomas"
+},
+{
+  "_id": "dir_00291",
+  "nombre": "Garry Marshall"
+},
+{
+  "_id": "dir_00292",
+  "nombre": "Paul Tibbitt"
+},
+{
+  "_id": "dir_00293",
+  "nombre": "Clark Johnson"
+},
+{
+  "_id": "dir_00294",
+  "nombre": "Cameron Crowe"
+},
+{
+  "_id": "dir_00295",
+  "nombre": "Randall Wallace"
+},
+{
+  "_id": "dir_00296",
+  "nombre": "Jonathan Frakes"
+},
+{
+  "_id": "dir_00297",
+  "nombre": "George Clooney"
+},
+{
+  "_id": "dir_00298",
+  "nombre": "Gary Shore"
+},
+{
+  "_id": "dir_00299",
+  "nombre": "Andrzej Bartkowiak"
+},
+{
+  "_id": "dir_00300",
+  "nombre": "Måns Mårlind"
+},
+{
+  "_id": "dir_00301",
+  "nombre": "Gregory Hoblit"
+},
+{
+  "_id": "dir_00302",
+  "nombre": "Gary McKendry"
+},
+{
+  "_id": "dir_00303",
+  "nombre": "Wych Kaosayananda"
+},
+{
+  "_id": "dir_00304",
+  "nombre": "Mikael Salomon"
+},
+{
+  "_id": "dir_00305",
+  "nombre": "Bobby Farrelly"
+},
+{
+  "_id": "dir_00306",
+  "nombre": "Dan St. Pierre"
+},
+{
+  "_id": "dir_00307",
+  "nombre": "Kerry Conran"
+},
+{
+  "_id": "dir_00308",
+  "nombre": "Michael Caton-Jones"
+},
+{
+  "_id": "dir_00309",
+  "nombre": "Mikael Håfström"
+},
+{
+  "_id": "dir_00310",
+  "nombre": "Phil Alden Robinson"
+},
+{
+  "_id": "dir_00311",
+  "nombre": "David Slade"
+},
+{
+  "_id": "dir_00312",
+  "nombre": "Joseph Ruben"
+},
+{
+  "_id": "dir_00313",
+  "nombre": "Seth MacFarlane"
+},
+{
+  "_id": "dir_00314",
+  "nombre": "Alejandro Amenábar"
+},
+{
+  "_id": "dir_00315",
+  "nombre": "Kinka Usher"
+},
+{
+  "_id": "dir_00316",
+  "nombre": "Craig Gillespie"
+},
+{
+  "_id": "dir_00317",
+  "nombre": "Rob Bowman"
+},
+{
+  "_id": "dir_00318",
+  "nombre": "Doug Lefler"
+},
+{
+  "_id": "dir_00319",
+  "nombre": "Scott Waugh"
+},
+{
+  "_id": "dir_00320",
+  "nombre": "Lawrence Kasdan"
+},
+{
+  "_id": "dir_00321",
+  "nombre": "Michael Lembeck"
+},
+{
+  "_id": "dir_00322",
+  "nombre": "Tom Hooper"
+},
+{
+  "_id": "dir_00323",
+  "nombre": "Nora Ephron"
+},
+{
+  "_id": "dir_00324",
+  "nombre": "Angelina Jolie"
+},
+{
+  "_id": "dir_00325",
+  "nombre": "Clint Eastwood"
+},
+{
+  "_id": "dir_00326",
+  "nombre": "Larry Charles"
+},
+{
+  "_id": "dir_00327",
+  "nombre": "Stanley Kubrick"
+},
+{
+  "_id": "dir_00328",
+  "nombre": "Will Gluck"
+},
+{
+  "_id": "dir_00329",
+  "nombre": "Glenn Ficarra"
+},
+{
+  "_id": "dir_00330",
+  "nombre": "David S. Goyer"
+},
+{
+  "_id": "dir_00331",
+  "nombre": "Taylor Hackford"
+},
+{
+  "_id": "dir_00332",
+  "nombre": "Michael Lehmann"
+},
+{
+  "_id": "dir_00333",
+  "nombre": "Stuart Beattie"
+},
+{
+  "_id": "dir_00334",
+  "nombre": "Roman Polanski"
+},
+{
+  "_id": "dir_00335",
+  "nombre": "Robert Rodriguez"
+},
+{
+  "_id": "dir_00336",
+  "nombre": "Baltasar Kormákur"
+},
+{
+  "_id": "dir_00337",
+  "nombre": "Daniel Lee"
+},
+{
+  "_id": "dir_00338",
+  "nombre": "Keenen Ivory Wayans"
+},
+{
+  "_id": "dir_00339",
+  "nombre": "Rob Reiner"
+},
+{
+  "_id": "dir_00340",
+  "nombre": "Marco Schnabel"
+},
+{
+  "_id": "dir_00341",
+  "nombre": "Demian Lichtenstein"
+},
+{
+  "_id": "dir_00342",
+  "nombre": "Josh Gordon"
+},
+{
+  "_id": "dir_00343",
+  "nombre": "Tim Hill"
+},
+{
+  "_id": "dir_00344",
+  "nombre": "David Frankel"
+},
+{
+  "_id": "dir_00345",
+  "nombre": "Marc Lawrence"
+},
+{
+  "_id": "dir_00346",
+  "nombre": "Peter Billingsley"
+},
+{
+  "_id": "dir_00347",
+  "nombre": "Wes Ball"
+},
+{
+  "_id": "dir_00348",
+  "nombre": "Ryan Murphy"
+},
+{
+  "_id": "dir_00349",
+  "nombre": "Robert Redford"
+},
+{
+  "_id": "dir_00350",
+  "nombre": "Jay Russell"
+},
+{
+  "_id": "dir_00351",
+  "nombre": "Kenny Ortega"
+},
+{
+  "_id": "dir_00352",
+  "nombre": "David McNally"
+},
+{
+  "_id": "dir_00353",
+  "nombre": "Brian Robbins"
+},
+{
+  "_id": "dir_00354",
+  "nombre": "Brian Levant"
+},
+{
+  "_id": "dir_00355",
+  "nombre": "Steven Zaillian"
+},
+{
+  "_id": "dir_00356",
+  "nombre": "Sam Fell"
+},
+{
+  "_id": "dir_00357",
+  "nombre": "Jon Avnet"
+},
+{
+  "_id": "dir_00358",
+  "nombre": "Robert Stevenhagen"
+},
+{
+  "_id": "dir_00359",
+  "nombre": "Kevin Donovan"
+},
+{
+  "_id": "dir_00360",
+  "nombre": "Geoff Murphy"
+},
+{
+  "_id": "dir_00361",
+  "nombre": "David O. Russell"
+},
+{
+  "_id": "dir_00362",
+  "nombre": "Babak Najafi"
+},
+{
+  "_id": "dir_00363",
+  "nombre": "Jean-Pierre Jeunet"
+},
+{
+  "_id": "dir_00364",
+  "nombre": "Anthony Stacchi"
+},
+{
+  "_id": "dir_00365",
+  "nombre": "Griffin Dunne"
+},
+{
+  "_id": "dir_00366",
+  "nombre": "John Pasquin"
+},
+{
+  "_id": "dir_00367",
+  "nombre": "Ruben Fleischer"
+},
+{
+  "_id": "dir_00368",
+  "nombre": "Harold Ramis"
+},
+{
+  "_id": "dir_00369",
+  "nombre": "Kevin Macdonald"
+},
+{
+  "_id": "dir_00370",
+  "nombre": "Donald Petrie"
+},
+{
+  "_id": "dir_00371",
+  "nombre": "Jorge Blanco"
+},
+{
+  "_id": "dir_00372",
+  "nombre": "Stuart Baird"
+},
+{
+  "_id": "dir_00373",
+  "nombre": "Joel Coen"
+},
+{
+  "_id": "dir_00374",
+  "nombre": "Robert Lorenz"
+},
+{
+  "_id": "dir_00375",
+  "nombre": "Harold Becker"
+},
+{
+  "_id": "dir_00376",
+  "nombre": "Scott Stewart"
+},
+{
+  "_id": "dir_00377",
+  "nombre": "Tony Bill"
+},
+{
+  "_id": "dir_00378",
+  "nombre": "Rod Lurie"
+},
+{
+  "_id": "dir_00379",
+  "nombre": "Walter Hill"
+},
+{
+  "_id": "dir_00380",
+  "nombre": "Akiva Goldsman"
+},
+{
+  "_id": "dir_00381",
+  "nombre": "Harald Zwart"
+},
+{
+  "_id": "dir_00382",
+  "nombre": "Walter Salles"
+},
+{
+  "_id": "dir_00383",
+  "nombre": "Iain Softley"
+},
+{
+  "_id": "dir_00384",
+  "nombre": "Frank Miller"
+},
+{
+  "_id": "dir_00385",
+  "nombre": "David Koepp"
+},
+{
+  "_id": "dir_00386",
+  "nombre": "Uwe Boll"
+},
+{
+  "_id": "dir_00387",
+  "nombre": "Soi Cheang"
+},
+{
+  "_id": "dir_00388",
+  "nombre": "John Dahl"
+},
+{
+  "_id": "dir_00389",
+  "nombre": "Tim Miller"
+},
+{
+  "_id": "dir_00390",
+  "nombre": "Stephen Herek"
+},
+{
+  "_id": "dir_00391",
+  "nombre": "Peter MacDonald"
+},
+{
+  "_id": "dir_00392",
+  "nombre": "Anthony Hemingway"
+},
+{
+  "_id": "dir_00393",
+  "nombre": "Sean Anders"
+},
+{
+  "_id": "dir_00394",
+  "nombre": "Brian Taylor"
+},
+{
+  "_id": "dir_00395",
+  "nombre": "John Madden"
+},
+{
+  "_id": "dir_00396",
+  "nombre": "Kevin Bray"
+},
+{
+  "_id": "dir_00397",
+  "nombre": "Mike Gabriel"
+},
+{
+  "_id": "dir_00398",
+  "nombre": "Sam Weisman"
+},
+{
+  "_id": "dir_00399",
+  "nombre": "Jesse Dylan"
+},
+{
+  "_id": "dir_00400",
+  "nombre": "Wayne Wang"
+},
+{
+  "_id": "dir_00401",
+  "nombre": "Gabriele Muccino"
+},
+{
+  "_id": "dir_00402",
+  "nombre": "Tom Dey"
+},
+{
+  "_id": "dir_00403",
+  "nombre": "Jimmy Hayward"
+},
+{
+  "_id": "dir_00404",
+  "nombre": "Alan Parker"
+},
+{
+  "_id": "dir_00405",
+  "nombre": "John Frankenheimer"
+},
+{
+  "_id": "dir_00406",
+  "nombre": "Paul King"
+},
+{
+  "_id": "dir_00407",
+  "nombre": "Akiva Schaffer"
+},
+{
+  "_id": "dir_00408",
+  "nombre": "William Friedkin"
+},
+{
+  "_id": "dir_00409",
+  "nombre": "Kent Alterman"
+},
+{
+  "_id": "dir_00410",
+  "nombre": "Peter Lord"
+},
+{
+  "_id": "dir_00411",
+  "nombre": "Shekhar Kapur"
+},
+{
+  "_id": "dir_00412",
+  "nombre": "Karyn Kusama"
+},
+{
+  "_id": "dir_00413",
+  "nombre": "Ronald F. Maxwell"
+},
+{
+  "_id": "dir_00414",
+  "nombre": "Robert Butler"
+},
+{
+  "_id": "dir_00415",
+  "nombre": "Steve Antin"
+},
+{
+  "_id": "dir_00416",
+  "nombre": "Jim Gillespie"
+},
+{
+  "_id": "dir_00417",
+  "nombre": "Francis Ford Coppola"
+},
+{
+  "_id": "dir_00418",
+  "nombre": "Richard Lester"
+},
+{
+  "_id": "dir_00419",
+  "nombre": "Scott Cooper"
+},
+{
+  "_id": "dir_00420",
+  "nombre": "Curtis Hanson"
+},
+{
+  "_id": "dir_00421",
+  "nombre": "Phyllida Lloyd"
+},
+{
+  "_id": "dir_00422",
+  "nombre": "Jay Chandrasekhar"
+},
+{
+  "_id": "dir_00423",
+  "nombre": "Terrence Malick"
+},
+{
+  "_id": "dir_00424",
+  "nombre": "David Dobkin"
+},
+{
+  "_id": "dir_00425",
+  "nombre": "Miloš Forman"
+},
+{
+  "_id": "dir_00426",
+  "nombre": "Pierre Morel"
+},
+{
+  "_id": "dir_00427",
+  "nombre": "Paul Hunter"
+},
+{
+  "_id": "dir_00428",
+  "nombre": "Steve Oedekerk"
+},
+{
+  "_id": "dir_00429",
+  "nombre": "John Whitesell"
+},
+{
+  "_id": "dir_00430",
+  "nombre": "George Nolfi"
+},
+{
+  "_id": "dir_00431",
+  "nombre": "Neil Jordan"
+},
+{
+  "_id": "dir_00432",
+  "nombre": "Rawson Marshall Thurber"
+},
+{
+  "_id": "dir_00433",
+  "nombre": "Spike Lee"
+},
+{
+  "_id": "dir_00434",
+  "nombre": "Brian Helgeland"
+},
+{
+  "_id": "dir_00435",
+  "nombre": "Frank Marshall"
+},
+{
+  "_id": "dir_00436",
+  "nombre": "Hideo Nakata"
+},
+{
+  "_id": "dir_00437",
+  "nombre": "Peter Hewitt"
+},
+{
+  "_id": "dir_00438",
+  "nombre": "Joe Roth"
+},
+{
+  "_id": "dir_00439",
+  "nombre": "Bennett Miller"
+},
+{
+  "_id": "dir_00440",
+  "nombre": "Jaume Collet-Serra"
+},
+{
+  "_id": "dir_00441",
+  "nombre": "Andy Fickman"
+},
+{
+  "_id": "dir_00442",
+  "nombre": "James McTeigue"
+},
+{
+  "_id": "dir_00443",
+  "nombre": "Matthew O'Callaghan"
+},
+{
+  "_id": "dir_00444",
+  "nombre": "Angela Robinson"
+},
+{
+  "_id": "dir_00445",
+  "nombre": "Gary Fleder"
+},
+{
+  "_id": "dir_00446",
+  "nombre": "Tommy Wirkola"
+},
+{
+  "_id": "dir_00447",
+  "nombre": "Adrian Lyne"
+},
+{
+  "_id": "dir_00448",
+  "nombre": "Stephen Gaghan"
+},
+{
+  "_id": "dir_00449",
+  "nombre": "Jorge R. Gutierrez"
+},
+{
+  "_id": "dir_00450",
+  "nombre": "Richard Loncraine"
+},
+{
+  "_id": "dir_00451",
+  "nombre": "Christophe Gans"
+},
+{
+  "_id": "dir_00452",
+  "nombre": "Howard Deutch"
+},
+{
+  "_id": "dir_00453",
+  "nombre": "Jon Hurwitz"
+},
+{
+  "_id": "dir_00454",
+  "nombre": "Steven Quale"
+},
+{
+  "_id": "dir_00455",
+  "nombre": "John Landis"
+},
+{
+  "_id": "dir_00456",
+  "nombre": "Alexander Witt"
+},
+{
+  "_id": "dir_00457",
+  "nombre": "Beeban Kidron"
+},
+{
+  "_id": "dir_00458",
+  "nombre": "Carl Franklin"
+},
+{
+  "_id": "dir_00459",
+  "nombre": "Steven Seagal"
+},
+{
+  "_id": "dir_00460",
+  "nombre": "Danny Boyle"
+},
+{
+  "_id": "dir_00461",
+  "nombre": "Andrew Bergman"
+},
+{
+  "_id": "dir_00462",
+  "nombre": "Barbet Schroeder"
+},
+{
+  "_id": "dir_00463",
+  "nombre": "Peter Webber"
+},
+{
+  "_id": "dir_00464",
+  "nombre": "Andrew Niccol"
+},
+{
+  "_id": "dir_00465",
+  "nombre": "John Carpenter"
+},
+{
+  "_id": "dir_00466",
+  "nombre": "Wes Anderson"
+},
+{
+  "_id": "dir_00467",
+  "nombre": "David Cronenberg"
+},
+{
+  "_id": "dir_00468",
+  "nombre": "John Stockwell"
+},
+{
+  "_id": "dir_00469",
+  "nombre": "David Gordon Green"
+},
+{
+  "_id": "dir_00470",
+  "nombre": "Jim Sheridan"
+},
+{
+  "_id": "dir_00471",
+  "nombre": "Costa-Gavras"
+},
+{
+  "_id": "dir_00472",
+  "nombre": "Patrick Read Johnson"
+},
+{
+  "_id": "dir_00473",
+  "nombre": "Richard LaGravenese"
+},
+{
+  "_id": "dir_00474",
+  "nombre": "Danny DeVito"
+},
+{
+  "_id": "dir_00475",
+  "nombre": "George Armitage"
+},
+{
+  "_id": "dir_00476",
+  "nombre": "Patrick Lussier"
+},
+{
+  "_id": "dir_00477",
+  "nombre": "James Wong"
+},
+{
+  "_id": "dir_00478",
+  "nombre": "Richard Curtis"
+},
+{
+  "_id": "dir_00479",
+  "nombre": "Chuck Bowman"
+},
+{
+  "_id": "dir_00480",
+  "nombre": "Olivier Megaton"
+},
+{
+  "_id": "dir_00481",
+  "nombre": "Deepa Mehta"
+},
+{
+  "_id": "dir_00482",
+  "nombre": "Warren Beatty"
+},
+{
+  "_id": "dir_00483",
+  "nombre": "Penny Marshall"
+},
+{
+  "_id": "dir_00484",
+  "nombre": "Ted Kotcheff"
+},
+{
+  "_id": "dir_00485",
+  "nombre": "Andrei Tarkovsky"
+},
+{
+  "_id": "dir_00486",
+  "nombre": "Yvette Kaplan"
+},
+{
+  "_id": "dir_00487",
+  "nombre": "Stephen Frears"
+},
+{
+  "_id": "dir_00488",
+  "nombre": "P.J. Hogan"
+},
+{
+  "_id": "dir_00489",
+  "nombre": "Brad Furman"
+},
+{
+  "_id": "dir_00490",
+  "nombre": "Terence Young"
+},
+{
+  "_id": "dir_00491",
+  "nombre": "David Zucker"
+},
+{
+  "_id": "dir_00492",
+  "nombre": "Denis Villeneuve"
+},
+{
+  "_id": "dir_00493",
+  "nombre": "Thomas Carter"
+},
+{
+  "_id": "dir_00494",
+  "nombre": "Roger Michell"
+},
+{
+  "_id": "dir_00495",
+  "nombre": "Luis Llosa"
+},
+{
+  "_id": "dir_00496",
+  "nombre": "Melville Shavelson"
+},
+{
+  "_id": "dir_00497",
+  "nombre": "Garth Jennings"
+},
+{
+  "_id": "dir_00498",
+  "nombre": "Joel Zwick"
+},
+{
+  "_id": "dir_00499",
+  "nombre": "Russell Mulcahy"
+},
+{
+  "_id": "dir_00500",
+  "nombre": "David R. Ellis"
+},
+{
+  "_id": "dir_00501",
+  "nombre": "Peter Howitt"
+},
+{
+  "_id": "dir_00502",
+  "nombre": "John A. Davis"
+},
+{
+  "_id": "dir_00503",
+  "nombre": "David Lynch"
+},
+{
+  "_id": "dir_00504",
+  "nombre": "Julie Taymor"
+},
+{
+  "_id": "dir_00505",
+  "nombre": "Mathieu Kassovitz"
+},
+{
+  "_id": "dir_00506",
+  "nombre": "John Gray"
+},
+{
+  "_id": "dir_00507",
+  "nombre": "John Schultz"
+},
+{
+  "_id": "dir_00508",
+  "nombre": "Sean Penn"
+},
+{
+  "_id": "dir_00509",
+  "nombre": "Susan Stroman"
+},
+{
+  "_id": "dir_00510",
+  "nombre": "Simon Wincer"
+},
+{
+  "_id": "dir_00511",
+  "nombre": "Billy Bob Thornton"
+},
+{
+  "_id": "dir_00512",
+  "nombre": "Danny Pang"
+},
+{
+  "_id": "dir_00513",
+  "nombre": "George P. Cosmatos"
+},
+{
+  "_id": "dir_00514",
+  "nombre": "Oliver Parker"
+},
+{
+  "_id": "dir_00515",
+  "nombre": "Lawrence Kasanoff"
+},
+{
+  "_id": "dir_00516",
+  "nombre": "Ben Affleck"
+},
+{
+  "_id": "dir_00517",
+  "nombre": "Brian Gibson"
+},
+{
+  "_id": "dir_00518",
+  "nombre": "Ben Sharpsteen"
+},
+{
+  "_id": "dir_00519",
+  "nombre": "Michael Cimino"
+},
+{
+  "_id": "dir_00520",
+  "nombre": "Paul McGuigan"
+},
+{
+  "_id": "dir_00521",
+  "nombre": "Gus Van Sant"
+},
+{
+  "_id": "dir_00522",
+  "nombre": "Roger Kumble"
+},
+{
+  "_id": "dir_00523",
+  "nombre": "Burr Steers"
+},
+{
+  "_id": "dir_00524",
+  "nombre": "Nick Park"
+},
+{
+  "_id": "dir_00525",
+  "nombre": "John Hamburg"
+},
+{
+  "_id": "dir_00526",
+  "nombre": "Reginald Hudlin"
+},
+{
+  "_id": "dir_00527",
+  "nombre": "Joseph L. Mankiewicz"
+},
+{
+  "_id": "dir_00528",
+  "nombre": "Barbra Streisand"
+},
+{
+  "_id": "dir_00529",
+  "nombre": "Mark Pellington"
+},
+{
+  "_id": "dir_00530",
+  "nombre": "John Glen"
+},
+{
+  "_id": "dir_00531",
+  "nombre": "Catherine Hardwicke"
+},
+{
+  "_id": "dir_00532",
+  "nombre": "John Herzfeld"
+},
+{
+  "_id": "dir_00533",
+  "nombre": "Annabel Jankel"
+},
+{
+  "_id": "dir_00534",
+  "nombre": "Julie Anne Robinson"
+},
+{
+  "_id": "dir_00535",
+  "nombre": "Seth Rogen"
+},
+{
+  "_id": "dir_00536",
+  "nombre": "Sngmoo Lee"
+},
+{
+  "_id": "dir_00537",
+  "nombre": "Jamel Debbouze"
+},
+{
+  "_id": "dir_00538",
+  "nombre": "Gordon Chan"
+},
+{
+  "_id": "dir_00539",
+  "nombre": "Asger Leth"
+},
+{
+  "_id": "dir_00540",
+  "nombre": "John G. Avildsen"
+},
+{
+  "_id": "dir_00541",
+  "nombre": "Anne Fletcher"
+},
+{
+  "_id": "dir_00542",
+  "nombre": "Bruce Beresford"
+},
+{
+  "_id": "dir_00543",
+  "nombre": "Sam Taylor-Johnson"
+},
+{
+  "_id": "dir_00544",
+  "nombre": "Ken Kwapis"
+},
+{
+  "_id": "dir_00545",
+  "nombre": "Wes Craven"
+},
+{
+  "_id": "dir_00546",
+  "nombre": "Etan Cohen"
+},
+{
+  "_id": "dir_00547",
+  "nombre": "Nick Cassavetes"
+},
+{
+  "_id": "dir_00548",
+  "nombre": "Nicholas Stoller"
+},
+{
+  "_id": "dir_00549",
+  "nombre": "Mark A.Z. Dippé"
+},
+{
+  "_id": "dir_00550",
+  "nombre": "Callan Brunker"
+},
+{
+  "_id": "dir_00551",
+  "nombre": "Nimród Antal"
+},
+{
+  "_id": "dir_00552",
+  "nombre": "Alejandro Agresti"
+},
+{
+  "_id": "dir_00553",
+  "nombre": "Peter Hedges"
+},
+{
+  "_id": "dir_00554",
+  "nombre": "Paul Weiland"
+},
+{
+  "_id": "dir_00555",
+  "nombre": "Colin Strause"
+},
+{
+  "_id": "dir_00556",
+  "nombre": "Joan Chen"
+},
+{
+  "_id": "dir_00557",
+  "nombre": "Greg Mottola"
+},
+{
+  "_id": "dir_00558",
+  "nombre": "Jake Kasdan"
+},
+{
+  "_id": "dir_00559",
+  "nombre": "Diane Keaton"
+},
+{
+  "_id": "dir_00560",
+  "nombre": "Kelly Makin"
+},
+{
+  "_id": "dir_00561",
+  "nombre": "Stephen Daldry"
+},
+{
+  "_id": "dir_00562",
+  "nombre": "Christian Duguay"
+},
+{
+  "_id": "dir_00563",
+  "nombre": "Justin Chadwick"
+},
+{
+  "_id": "dir_00564",
+  "nombre": "Pat O'Connor"
+},
+{
+  "_id": "dir_00565",
+  "nombre": "Frederik Du Chau"
+},
+{
+  "_id": "dir_00566",
+  "nombre": "Irwin Winkler"
+},
+{
+  "_id": "dir_00567",
+  "nombre": "Joseph Kahn"
+},
+{
+  "_id": "dir_00568",
+  "nombre": "Sofia Coppola"
+},
+{
+  "_id": "dir_00569",
+  "nombre": "Stephen T. Kay"
+},
+{
+  "_id": "dir_00570",
+  "nombre": "Juan Antonio Bayona"
+},
+{
+  "_id": "dir_00571",
+  "nombre": "Elaine May"
+},
+{
+  "_id": "dir_00572",
+  "nombre": "Dennie Gordon"
+},
+{
+  "_id": "dir_00573",
+  "nombre": "Charles Shyer"
+},
+{
+  "_id": "dir_00574",
+  "nombre": "Ulu Grosbard"
+},
+{
+  "_id": "dir_00575",
+  "nombre": "William Malone"
+},
+{
+  "_id": "dir_00576",
+  "nombre": "Malcolm D. Lee"
+},
+{
+  "_id": "dir_00577",
+  "nombre": "Jerry Jameson"
+},
+{
+  "_id": "dir_00578",
+  "nombre": "Mic Rodgers"
+},
+{
+  "_id": "dir_00579",
+  "nombre": "Christian Alvart"
+},
+{
+  "_id": "dir_00580",
+  "nombre": "Jean-Marie Poiré"
+},
+{
+  "_id": "dir_00581",
+  "nombre": "Marc F. Adler"
+},
+{
+  "_id": "dir_00582",
+  "nombre": "Geoffrey Sax"
+},
+{
+  "_id": "dir_00583",
+  "nombre": "Richard Shepard"
+},
+{
+  "_id": "dir_00584",
+  "nombre": "Peter Chan"
+},
+{
+  "_id": "dir_00585",
+  "nombre": "Sergei Bodrov Jr."
+},
+{
+  "_id": "dir_00586",
+  "nombre": "Bong Joon-ho"
+},
+{
+  "_id": "dir_00587",
+  "nombre": "Bibo Bergeron"
+},
+{
+  "_id": "dir_00588",
+  "nombre": "Jeff Nathanson"
+},
+{
+  "_id": "dir_00589",
+  "nombre": "S.S. Rajamouli"
+},
+{
+  "_id": "dir_00590",
+  "nombre": "Charles S. Dutton"
+},
+{
+  "_id": "dir_00591",
+  "nombre": "Jonathan Lynn"
+},
+{
+  "_id": "dir_00592",
+  "nombre": "David Carson"
+},
+{
+  "_id": "dir_00593",
+  "nombre": "Wong Kar-wai"
+},
+{
+  "_id": "dir_00594",
+  "nombre": "Yuefeng Song"
+},
+{
+  "_id": "dir_00595",
+  "nombre": "Norman Jewison"
+},
+{
+  "_id": "dir_00596",
+  "nombre": "David Mirkin"
+},
+{
+  "_id": "dir_00597",
+  "nombre": "Luis Mandoki"
+},
+{
+  "_id": "dir_00598",
+  "nombre": "Lee Daniels"
+},
+{
+  "_id": "dir_00599",
+  "nombre": "Jeb Stuart"
+},
+{
+  "_id": "dir_00600",
+  "nombre": "Steve Miner"
+},
+{
+  "_id": "dir_00601",
+  "nombre": "Paul Thomas Anderson"
+},
+{
+  "_id": "dir_00602",
+  "nombre": "David Leland"
+},
+{
+  "_id": "dir_00603",
+  "nombre": "J Blakeson"
+},
+{
+  "_id": "dir_00604",
+  "nombre": "Ryan Coogler"
+},
+{
+  "_id": "dir_00605",
+  "nombre": "Kirk Jones"
+},
+{
+  "_id": "dir_00606",
+  "nombre": "Jennifer Flackett"
+},
+{
+  "_id": "dir_00607",
+  "nombre": "Kevin Smith"
+},
+{
+  "_id": "dir_00608",
+  "nombre": "Christian Ditter"
+},
+{
+  "_id": "dir_00609",
+  "nombre": "Charles Martin Smith"
+},
+{
+  "_id": "dir_00610",
+  "nombre": "Fyodor Bondarchuk"
+},
+{
+  "_id": "dir_00611",
+  "nombre": "Irvin Kershner"
+},
+{
+  "_id": "dir_00612",
+  "nombre": "Steve Pink"
+},
+{
+  "_id": "dir_00613",
+  "nombre": "Scott Hicks"
+},
+{
+  "_id": "dir_00614",
+  "nombre": "Kirk De Micco"
+},
+{
+  "_id": "dir_00615",
+  "nombre": "Chris Rock"
+},
+{
+  "_id": "dir_00616",
+  "nombre": "Wilson Yip"
+},
+{
+  "_id": "dir_00617",
+  "nombre": "Robert Wise"
+},
+{
+  "_id": "dir_00618",
+  "nombre": "Kevin Rodney Sullivan"
+},
+{
+  "_id": "dir_00619",
+  "nombre": "Kevin Munroe"
+},
+{
+  "_id": "dir_00620",
+  "nombre": "Mike Tollin"
+},
+{
+  "_id": "dir_00621",
+  "nombre": "Patrick Tatopoulos"
+},
+{
+  "_id": "dir_00622",
+  "nombre": "Gary David Goldberg"
+},
+{
+  "_id": "dir_00623",
+  "nombre": "Tobe Hooper"
+},
+{
+  "_id": "dir_00624",
+  "nombre": "Alan Poul"
+},
+{
+  "_id": "dir_00625",
+  "nombre": "Luke Greenfield"
+},
+{
+  "_id": "dir_00626",
+  "nombre": "Gil Junger"
+},
+{
+  "_id": "dir_00627",
+  "nombre": "Michael Ritchie"
+},
+{
+  "_id": "dir_00628",
+  "nombre": "Steven E. de Souza"
+},
+{
+  "_id": "dir_00629",
+  "nombre": "Alexandre Aja"
+},
+{
+  "_id": "dir_00630",
+  "nombre": "Michael Rymer"
+},
+{
+  "_id": "dir_00631",
+  "nombre": "Hugh Wilson"
+},
+{
+  "_id": "dir_00632",
+  "nombre": "Mike Hodges"
+},
+{
+  "_id": "dir_00633",
+  "nombre": "Scott Mann"
+},
+{
+  "_id": "dir_00634",
+  "nombre": "Susanna White"
+},
+{
+  "_id": "dir_00635",
+  "nombre": "Chris Carter"
+},
+{
+  "_id": "dir_00636",
+  "nombre": "Tommy O'Haver"
+},
+{
+  "_id": "dir_00637",
+  "nombre": "Peter Landesman"
+},
+{
+  "_id": "dir_00638",
+  "nombre": "Gary Chapman"
+},
+{
+  "_id": "dir_00639",
+  "nombre": "Craig Mazin"
+},
+{
+  "_id": "dir_00640",
+  "nombre": "Allen Hughes"
+},
+{
+  "_id": "dir_00641",
+  "nombre": "Kimble Rendall"
+},
+{
+  "_id": "dir_00642",
+  "nombre": "Peter Yates"
+},
+{
+  "_id": "dir_00643",
+  "nombre": "Lasse Hallström"
+},
+{
+  "_id": "dir_00644",
+  "nombre": "Jean-Marc Vallée"
+},
+{
+  "_id": "dir_00645",
+  "nombre": "Tsui Hark"
+},
+{
+  "_id": "dir_00646",
+  "nombre": "Lexi Alexander"
+},
+{
+  "_id": "dir_00647",
+  "nombre": "Ronny Yu"
+},
+{
+  "_id": "dir_00648",
+  "nombre": "Bille August"
+},
+{
+  "_id": "dir_00649",
+  "nombre": "Moustapha Akkad"
+},
+{
+  "_id": "dir_00650",
+  "nombre": "Jean-Paul Rappeneau"
+},
+{
+  "_id": "dir_00651",
+  "nombre": "Joachim Rønning"
+},
+{
+  "_id": "dir_00652",
+  "nombre": "Tony Kaye"
+},
+{
+  "_id": "dir_00653",
+  "nombre": "Ken Scott"
+},
+{
+  "_id": "dir_00654",
+  "nombre": "Hugh Johnson"
+},
+{
+  "_id": "dir_00655",
+  "nombre": "Hayao Miyazaki"
+},
+{
+  "_id": "dir_00656",
+  "nombre": "George Tillman, Jr."
+},
+{
+  "_id": "dir_00657",
+  "nombre": "Rand Ravich"
+},
+{
+  "_id": "dir_00658",
+  "nombre": "Hugh Hudson"
+},
+{
+  "_id": "dir_00659",
+  "nombre": "Ben Stassen"
+},
+{
+  "_id": "dir_00660",
+  "nombre": "Chris Gorak"
+},
+{
+  "_id": "dir_00661",
+  "nombre": "Scott Speer"
+},
+{
+  "_id": "dir_00662",
+  "nombre": "Joe Charbanic"
+},
+{
+  "_id": "dir_00663",
+  "nombre": "Jonathan Hensleigh"
+},
+{
+  "_id": "dir_00664",
+  "nombre": "Danny Cannon"
+},
+{
+  "_id": "dir_00665",
+  "nombre": "Boaz Yakin"
+},
+{
+  "_id": "dir_00666",
+  "nombre": "Richard Marquand"
+},
+{
+  "_id": "dir_00667",
+  "nombre": "Neil Marshall"
+},
+{
+  "_id": "dir_00668",
+  "nombre": "David Wain"
+},
+{
+  "_id": "dir_00669",
+  "nombre": "Jared Hess"
+},
+{
+  "_id": "dir_00670",
+  "nombre": "Rupert Wainwright"
+},
+{
+  "_id": "dir_00671",
+  "nombre": "John Luessenhop"
+},
+{
+  "_id": "dir_00672",
+  "nombre": "Justin Zackham"
+},
+{
+  "_id": "dir_00673",
+  "nombre": "John Gatins"
+},
+{
+  "_id": "dir_00674",
+  "nombre": "Miguel Sapochnik"
+},
+{
+  "_id": "dir_00675",
+  "nombre": "Shim Hyung-Rae"
+},
+{
+  "_id": "dir_00676",
+  "nombre": "Don Scardino"
+},
+{
+  "_id": "dir_00677",
+  "nombre": "Tim Robbins"
+},
+{
+  "_id": "dir_00678",
+  "nombre": "Tom Reeve"
+},
+{
+  "_id": "dir_00679",
+  "nombre": "Nanette Burstein"
+},
+{
+  "_id": "dir_00680",
+  "nombre": "Ariel Vromen"
+},
+{
+  "_id": "dir_00681",
+  "nombre": "Lewis Gilbert"
+},
+{
+  "_id": "dir_00682",
+  "nombre": "John Francis Daley"
+},
+{
+  "_id": "dir_00683",
+  "nombre": "J.B. Rogers"
+},
+{
+  "_id": "dir_00684",
+  "nombre": "Michael Sucsy"
+},
+{
+  "_id": "dir_00685",
+  "nombre": "Tom Vaughan"
+},
+{
+  "_id": "dir_00686",
+  "nombre": "Stephen Hillenburg"
+},
+{
+  "_id": "dir_00687",
+  "nombre": "Stig Bergqvist"
+},
+{
+  "_id": "dir_00688",
+  "nombre": "Jason Reitman"
+},
+{
+  "_id": "dir_00689",
+  "nombre": "Alexander Payne"
+},
+{
+  "_id": "dir_00690",
+  "nombre": "Jonathan Levine"
+},
+{
+  "_id": "dir_00691",
+  "nombre": "Rian Johnson"
+},
+{
+  "_id": "dir_00692",
+  "nombre": "Chris Noonan"
+},
+{
+  "_id": "dir_00693",
+  "nombre": "Michael McCullers"
+},
+{
+  "_id": "dir_00694",
+  "nombre": "Forest Whitaker"
+},
+{
+  "_id": "dir_00695",
+  "nombre": "Woody Allen"
+},
+{
+  "_id": "dir_00696",
+  "nombre": "Peter Lepeniotis"
+},
+{
+  "_id": "dir_00697",
+  "nombre": "Ted Demme"
+},
+{
+  "_id": "dir_00698",
+  "nombre": "William Shatner"
+},
+{
+  "_id": "dir_00699",
+  "nombre": "James Gartner"
+},
+{
+  "_id": "dir_00700",
+  "nombre": "Lee Toland Krieger"
+},
+{
+  "_id": "dir_00701",
+  "nombre": "Tim McCanlies"
+},
+{
+  "_id": "dir_00702",
+  "nombre": "Drew Goddard"
+},
+{
+  "_id": "dir_00703",
+  "nombre": "Jason Friedberg"
+},
+{
+  "_id": "dir_00704",
+  "nombre": "Paul Michael Glaser"
+},
+{
+  "_id": "dir_00705",
+  "nombre": "John R. Leonetti"
+},
+{
+  "_id": "dir_00706",
+  "nombre": "Tom Hanks"
+},
+{
+  "_id": "dir_00707",
+  "nombre": "Kimberly Peirce"
+},
+{
+  "_id": "dir_00708",
+  "nombre": "Liz Friedlander"
+},
+{
+  "_id": "dir_00709",
+  "nombre": "Phil Joanou"
+},
+{
+  "_id": "dir_00710",
+  "nombre": "Shane Acker"
+},
+{
+  "_id": "dir_00711",
+  "nombre": "Martha Coolidge"
+},
+{
+  "_id": "dir_00712",
+  "nombre": "Stephen Anderson"
+},
+{
+  "_id": "dir_00713",
+  "nombre": "Troy Miller"
+},
+{
+  "_id": "dir_00714",
+  "nombre": "Tate Taylor"
+},
+{
+  "_id": "dir_00715",
+  "nombre": "Brett Leonard"
+},
+{
+  "_id": "dir_00716",
+  "nombre": "Alister Grierson"
+},
+{
+  "_id": "dir_00717",
+  "nombre": "Nick Hurran"
+},
+{
+  "_id": "dir_00718",
+  "nombre": "Charles Stone III"
+},
+{
+  "_id": "dir_00719",
+  "nombre": "Paul Haggis"
+},
+{
+  "_id": "dir_00720",
+  "nombre": "Kurt Wimmer"
+},
+{
+  "_id": "dir_00721",
+  "nombre": "Jean-François Richet"
+},
+{
+  "_id": "dir_00722",
+  "nombre": "Kevin Hooks"
+},
+{
+  "_id": "dir_00723",
+  "nombre": "Ellory Elkayem"
+},
+{
+  "_id": "dir_00724",
+  "nombre": "Niki Caro"
+},
+{
+  "_id": "dir_00725",
+  "nombre": "Vincenzo Natali"
+},
+{
+  "_id": "dir_00726",
+  "nombre": "Willard Huyck"
+},
+{
+  "_id": "dir_00727",
+  "nombre": "Gavin O'Connor"
+},
+{
+  "_id": "dir_00728",
+  "nombre": "Bruce Hunt"
+},
+{
+  "_id": "dir_00729",
+  "nombre": "Christopher Roberts"
+},
+{
+  "_id": "dir_00730",
+  "nombre": "Kim Jee-woon"
+},
+{
+  "_id": "dir_00731",
+  "nombre": "Nick Hamm"
+},
+{
+  "_id": "dir_00732",
+  "nombre": "Andy Cadiff"
+},
+{
+  "_id": "dir_00733",
+  "nombre": "Mike Disa"
+},
+{
+  "_id": "dir_00734",
+  "nombre": "Richard J. Lewis"
+},
+{
+  "_id": "dir_00735",
+  "nombre": "Sergio Leone"
+},
+{
+  "_id": "dir_00736",
+  "nombre": "Niels Arden Oplev"
+},
+{
+  "_id": "dir_00737",
+  "nombre": "Michael Radford"
+},
+{
+  "_id": "dir_00738",
+  "nombre": "Steve Boyum"
+},
+{
+  "_id": "dir_00739",
+  "nombre": "Chen Kaige"
+},
+{
+  "_id": "dir_00740",
+  "nombre": "Corey Yuen Kwai"
+},
+{
+  "_id": "dir_00741",
+  "nombre": "Andrew Dominik"
+},
+{
+  "_id": "dir_00742",
+  "nombre": "Jackie Chan"
+},
+{
+  "_id": "dir_00743",
+  "nombre": "Laurent Tirard"
+},
+{
+  "_id": "dir_00744",
+  "nombre": "Reinhard Klooss"
+},
+{
+  "_id": "dir_00745",
+  "nombre": "Frédéric Auburtin"
+},
+{
+  "_id": "dir_00746",
+  "nombre": "Olivier Dahan"
+},
+{
+  "_id": "dir_00747",
+  "nombre": "Maksim Fadeev"
+},
+{
+  "_id": "dir_00748",
+  "nombre": "Liliana Cavani"
+},
+{
+  "_id": "dir_00749",
+  "nombre": "Elizabeth Banks"
+},
+{
+  "_id": "dir_00750",
+  "nombre": "Edward Norton"
+},
+{
+  "_id": "dir_00751",
+  "nombre": "Ben Falcone"
+},
+{
+  "_id": "dir_00752",
+  "nombre": "Richard Attenborough"
+},
+{
+  "_id": "dir_00753",
+  "nombre": "Don Mancini"
+},
+{
+  "_id": "dir_00754",
+  "nombre": "John Maybury"
+},
+{
+  "_id": "dir_00755",
+  "nombre": "Norton Virgien"
+},
+{
+  "_id": "dir_00756",
+  "nombre": "Shinji Aramaki"
+},
+{
+  "_id": "dir_00757",
+  "nombre": "Miguel Arteta"
+},
+{
+  "_id": "dir_00758",
+  "nombre": "James Gray"
+},
+{
+  "_id": "dir_00759",
+  "nombre": "Janusz Kamiński"
+},
+{
+  "_id": "dir_00760",
+  "nombre": "Robert B. Weide"
+},
+{
+  "_id": "dir_00761",
+  "nombre": "Jeff Wadlow"
+},
+{
+  "_id": "dir_00762",
+  "nombre": "Agustín Díaz Yanes"
+},
+{
+  "_id": "dir_00763",
+  "nombre": "Camille Delamarre"
+},
+{
+  "_id": "dir_00764",
+  "nombre": "David Lean"
+},
+{
+  "_id": "dir_00765",
+  "nombre": "Richard Eyre"
+},
+{
+  "_id": "dir_00766",
+  "nombre": "Nicholas Meyer"
+},
+{
+  "_id": "dir_00767",
+  "nombre": "Callie Khouri"
+},
+{
+  "_id": "dir_00768",
+  "nombre": "Sanaa Hamri"
+},
+{
+  "_id": "dir_00769",
+  "nombre": "Todd Graff"
+},
+{
+  "_id": "dir_00770",
+  "nombre": "Philip Kaufman"
+},
+{
+  "_id": "dir_00771",
+  "nombre": "Saul Dibb"
+},
+{
+  "_id": "dir_00772",
+  "nombre": "Walter Murch"
+},
+{
+  "_id": "dir_00773",
+  "nombre": "Richard Linklater"
+},
+{
+  "_id": "dir_00774",
+  "nombre": "E. Elias Merhige"
+},
+{
+  "_id": "dir_00775",
+  "nombre": "Menno Meyjes"
+},
+{
+  "_id": "dir_00776",
+  "nombre": "Jodie Foster"
+},
+{
+  "_id": "dir_00777",
+  "nombre": "Scott Frank"
+},
+{
+  "_id": "dir_00778",
+  "nombre": "Kevin Allen"
+},
+{
+  "_id": "dir_00779",
+  "nombre": "Michael Cristofer"
+},
+{
+  "_id": "dir_00780",
+  "nombre": "Andrew Morahan"
+},
+{
+  "_id": "dir_00781",
+  "nombre": "Bob Rafelson"
+},
+{
+  "_id": "dir_00782",
+  "nombre": "Michael Cohn"
+},
+{
+  "_id": "dir_00783",
+  "nombre": "Alan Shapiro"
+},
+{
+  "_id": "dir_00784",
+  "nombre": "Fernando Meirelles"
+},
+{
+  "_id": "dir_00785",
+  "nombre": "Michael Hoffman"
+},
+{
+  "_id": "dir_00786",
+  "nombre": "Oleg Stepchenko"
+},
+{
+  "_id": "dir_00787",
+  "nombre": "Michael Winterbottom"
+},
+{
+  "_id": "dir_00788",
+  "nombre": "Michael Pressman"
+},
+{
+  "_id": "dir_00789",
+  "nombre": "Sharon Maguire"
+},
+{
+  "_id": "dir_00790",
+  "nombre": "Charles Herman-Wurmfeld"
+},
+{
+  "_id": "dir_00791",
+  "nombre": "Gábor Csupó"
+},
+{
+  "_id": "dir_00792",
+  "nombre": "Tyler Perry"
+},
+{
+  "_id": "dir_00793",
+  "nombre": "Joe Carnahan"
+},
+{
+  "_id": "dir_00794",
+  "nombre": "John Polson"
+},
+{
+  "_id": "dir_00795",
+  "nombre": "Bernardo Bertolucci"
+},
+{
+  "_id": "dir_00796",
+  "nombre": "Cathy Malkasian"
+},
+{
+  "_id": "dir_00797",
+  "nombre": "Chris Nahon"
+},
+{
+  "_id": "dir_00798",
+  "nombre": "Fred Wolf"
+},
+{
+  "_id": "dir_00799",
+  "nombre": "Bille Woodruff"
+},
+{
+  "_id": "dir_00800",
+  "nombre": "Victor Salva"
+},
+{
+  "_id": "dir_00801",
+  "nombre": "Mark Helfrich"
+},
+{
+  "_id": "dir_00802",
+  "nombre": "Steve Bendelack"
+},
+{
+  "_id": "dir_00803",
+  "nombre": "Dwight H. Little"
+},
+{
+  "_id": "dir_00804",
+  "nombre": "Guillaume Canet"
+},
+{
+  "_id": "dir_00805",
+  "nombre": "Kirsten Sheridan"
+},
+{
+  "_id": "dir_00806",
+  "nombre": "Richard Fleischer"
+},
+{
+  "_id": "dir_00807",
+  "nombre": "Bob Spiers"
+},
+{
+  "_id": "dir_00808",
+  "nombre": "Damien Dante Wayans"
+},
+{
+  "_id": "dir_00809",
+  "nombre": "John Wells"
+},
+{
+  "_id": "dir_00810",
+  "nombre": "Tim Fywell"
+},
+{
+  "_id": "dir_00811",
+  "nombre": "Nigel Cole"
+},
+{
+  "_id": "dir_00812",
+  "nombre": "Dexter Fletcher"
+},
+{
+  "_id": "dir_00813",
+  "nombre": "Jeremy Leven"
+},
+{
+  "_id": "dir_00814",
+  "nombre": "Sylvain White"
+},
+{
+  "_id": "dir_00815",
+  "nombre": "Troy Nixey"
+},
+{
+  "_id": "dir_00816",
+  "nombre": "Philip G. Atwell"
+},
+{
+  "_id": "dir_00817",
+  "nombre": "Jeff Schaffer"
+},
+{
+  "_id": "dir_00818",
+  "nombre": "James Bridges"
+},
+{
+  "_id": "dir_00819",
+  "nombre": "Steve Barron"
+},
+{
+  "_id": "dir_00820",
+  "nombre": "Bill Paxton"
+},
+{
+  "_id": "dir_00821",
+  "nombre": "Richard Kelly"
+},
+{
+  "_id": "dir_00822",
+  "nombre": "Carter Smith"
+},
+{
+  "_id": "dir_00823",
+  "nombre": "John Schlesinger"
+},
+{
+  "_id": "dir_00824",
+  "nombre": "Ringo Lam"
+},
+{
+  "_id": "dir_00825",
+  "nombre": "Bruce McCulloch"
+},
+{
+  "_id": "dir_00826",
+  "nombre": "Patricia Riggen"
+},
+{
+  "_id": "dir_00827",
+  "nombre": "Pascal Chaumeil"
+},
+{
+  "_id": "dir_00828",
+  "nombre": "Jonathan Kaplan"
+},
+{
+  "_id": "dir_00829",
+  "nombre": "Ole Bornedal"
+},
+{
+  "_id": "dir_00830",
+  "nombre": "Richard Benjamin"
+},
+{
+  "_id": "dir_00831",
+  "nombre": "Craig R. Baxley"
+},
+{
+  "_id": "dir_00832",
+  "nombre": "John Hillcoat"
+},
+{
+  "_id": "dir_00833",
+  "nombre": "John Guillermin"
+},
+{
+  "_id": "dir_00834",
+  "nombre": "Marcos Siega"
+},
+{
+  "_id": "dir_00835",
+  "nombre": "Rachel Talalay"
+},
+{
+  "_id": "dir_00836",
+  "nombre": "Jeffrey W. Byrd"
+},
+{
+  "_id": "dir_00837",
+  "nombre": "Atom Egoyan"
+},
+{
+  "_id": "dir_00838",
+  "nombre": "Robert Towne"
+},
+{
+  "_id": "dir_00839",
+  "nombre": "Giuseppe Tornatore"
+},
+{
+  "_id": "dir_00840",
+  "nombre": "Werner Herzog"
+},
+{
+  "_id": "dir_00841",
+  "nombre": "Jérôme Deschamps"
+},
+{
+  "_id": "dir_00842",
+  "nombre": "Inna Evlannikova"
+},
+{
+  "_id": "dir_00843",
+  "nombre": "Jonathan English"
+},
+{
+  "_id": "dir_00844",
+  "nombre": "Sergey Bondarchuk"
+},
+{
+  "_id": "dir_00845",
+  "nombre": "Teddy Chan"
+},
+{
+  "_id": "dir_00846",
+  "nombre": "Mario Van Peebles"
+},
+{
+  "_id": "dir_00847",
+  "nombre": "Leonard Nimoy"
+},
+{
+  "_id": "dir_00848",
+  "nombre": "Herbert Ross"
+},
+{
+  "_id": "dir_00849",
+  "nombre": "Bonnie Hunt"
+},
+{
+  "_id": "dir_00850",
+  "nombre": "Neil LaBute"
+},
+{
+  "_id": "dir_00851",
+  "nombre": "Grant Heslov"
+},
+{
+  "_id": "dir_00852",
+  "nombre": "George Gallo"
+},
+{
+  "_id": "dir_00853",
+  "nombre": "Sidney Lumet"
+},
+{
+  "_id": "dir_00854",
+  "nombre": "Douglas McGrath"
+},
+{
+  "_id": "dir_00855",
+  "nombre": "Kevin Spacey"
+},
+{
+  "_id": "dir_00856",
+  "nombre": "Richard Williams"
+},
+{
+  "_id": "dir_00857",
+  "nombre": "Mary McGuckian"
+},
+{
+  "_id": "dir_00858",
+  "nombre": "Tony Goldwyn"
+},
+{
+  "_id": "dir_00859",
+  "nombre": "Jonathan Newman"
+},
+{
+  "_id": "dir_00860",
+  "nombre": "Michael Dinner"
+},
+{
+  "_id": "dir_00861",
+  "nombre": "Joseph Sargent"
+},
+{
+  "_id": "dir_00862",
+  "nombre": "Jerry Zaks"
+},
+{
+  "_id": "dir_00863",
+  "nombre": "Fred Durst"
+},
+{
+  "_id": "dir_00864",
+  "nombre": "Anne Fontaine"
+},
+{
+  "_id": "dir_00865",
+  "nombre": "Jon Cassar"
+},
+{
+  "_id": "dir_00866",
+  "nombre": "Mira Nair"
+},
+{
+  "_id": "dir_00867",
+  "nombre": "Mel Brooks"
+},
+{
+  "_id": "dir_00868",
+  "nombre": "Russell Crowe"
+},
+{
+  "_id": "dir_00869",
+  "nombre": "Jessie Nelson"
+},
+{
+  "_id": "dir_00870",
+  "nombre": "Christopher Spencer"
+},
+{
+  "_id": "dir_00871",
+  "nombre": "Mike Bigelow"
+},
+{
+  "_id": "dir_00872",
+  "nombre": "Daniel Sackheim"
+},
+{
+  "_id": "dir_00873",
+  "nombre": "Deborah Kaplan"
+},
+{
+  "_id": "dir_00874",
+  "nombre": "Uli Edel"
+},
+{
+  "_id": "dir_00875",
+  "nombre": "Fred Dekker"
+},
+{
+  "_id": "dir_00876",
+  "nombre": "Brian Trenchard-Smith"
+},
+{
+  "_id": "dir_00877",
+  "nombre": "Blake Edwards"
+},
+{
+  "_id": "dir_00878",
+  "nombre": "Laurence Dunmore"
+},
+{
+  "_id": "dir_00879",
+  "nombre": "Christian Carion"
+},
+{
+  "_id": "dir_00880",
+  "nombre": "Dax Shepard"
+},
+{
+  "_id": "dir_00881",
+  "nombre": "Rowan Joffe"
+},
+{
+  "_id": "dir_00882",
+  "nombre": "John Curran"
+},
+{
+  "_id": "dir_00883",
+  "nombre": "Juan José Campanella"
+},
+{
+  "_id": "dir_00884",
+  "nombre": "Trey Parker"
+},
+{
+  "_id": "dir_00885",
+  "nombre": "Stuart Gillard"
+},
+{
+  "_id": "dir_00886",
+  "nombre": "Katt Shea"
+},
+{
+  "_id": "dir_00887",
+  "nombre": "Joshua Michael Stern"
+},
+{
+  "_id": "dir_00888",
+  "nombre": "Tomas Alfredson"
+},
+{
+  "_id": "dir_00889",
+  "nombre": "John Duigan"
+},
+{
+  "_id": "dir_00890",
+  "nombre": "Colin Higgins"
+},
+{
+  "_id": "dir_00891",
+  "nombre": "Jim Sonzero"
+},
+{
+  "_id": "dir_00892",
+  "nombre": "Penelope Spheeris"
+},
+{
+  "_id": "dir_00893",
+  "nombre": "Jeff Tremaine"
+},
+{
+  "_id": "dir_00894",
+  "nombre": "Jeannot Szwarc"
+},
+{
+  "_id": "dir_00895",
+  "nombre": "Steve McQueen"
+},
+{
+  "_id": "dir_00896",
+  "nombre": "Thea Sharrock"
+},
+{
+  "_id": "dir_00897",
+  "nombre": "Jon Lucas"
+},
+{
+  "_id": "dir_00898",
+  "nombre": "Robin Budd"
+},
+{
+  "_id": "dir_00899",
+  "nombre": "Ava DuVernay"
+},
+{
+  "_id": "dir_00900",
+  "nombre": "Steve Trenbirth"
+},
+{
+  "_id": "dir_00901",
+  "nombre": "Mennan Yapo"
+},
+{
+  "_id": "dir_00902",
+  "nombre": "Jun Falkenstein"
+},
+{
+  "_id": "dir_00903",
+  "nombre": "Tom McCarthy"
+},
+{
+  "_id": "dir_00904",
+  "nombre": "Takashi Shimizu"
+},
+{
+  "_id": "dir_00905",
+  "nombre": "Gary Nelson"
+},
+{
+  "_id": "dir_00906",
+  "nombre": "Anton Corbijn"
+},
+{
+  "_id": "dir_00907",
+  "nombre": "Gregory Nava"
+},
+{
+  "_id": "dir_00908",
+  "nombre": "John Patrick Shanley"
+},
+{
+  "_id": "dir_00909",
+  "nombre": "Joshua Logan"
+},
+{
+  "_id": "dir_00910",
+  "nombre": "Steve Beck"
+},
+{
+  "_id": "dir_00911",
+  "nombre": "Todd Strauss-Schulson"
+},
+{
+  "_id": "dir_00912",
+  "nombre": "John McNaughton"
+},
+{
+  "_id": "dir_00913",
+  "nombre": "Nelson McCormick"
+},
+{
+  "_id": "dir_00914",
+  "nombre": "Eric Valette"
+},
+{
+  "_id": "dir_00915",
+  "nombre": "Andrew Fleming"
+},
+{
+  "_id": "dir_00916",
+  "nombre": "Michael Spierig"
+},
+{
+  "_id": "dir_00917",
+  "nombre": "Jim Field Smith"
+},
+{
+  "_id": "dir_00918",
+  "nombre": "Thomas Bezucha"
+},
+{
+  "_id": "dir_00919",
+  "nombre": "William Brent Bell"
+},
+{
+  "_id": "dir_00920",
+  "nombre": "Ben Gluck"
+},
+{
+  "_id": "dir_00921",
+  "nombre": "Jessica Bendinger"
+},
+{
+  "_id": "dir_00922",
+  "nombre": "Henry Joost"
+},
+{
+  "_id": "dir_00923",
+  "nombre": "Ed Harris"
+},
+{
+  "_id": "dir_00924",
+  "nombre": "Alfred Hitchcock"
+},
+{
+  "_id": "dir_00925",
+  "nombre": "Shana Feste"
+},
+{
+  "_id": "dir_00926",
+  "nombre": "Steve Rash"
+},
+{
+  "_id": "dir_00927",
+  "nombre": "Mike Binder"
+},
+{
+  "_id": "dir_00928",
+  "nombre": "Michael J. Bassett"
+},
+{
+  "_id": "dir_00929",
+  "nombre": "Frank Nissen"
+},
+{
+  "_id": "dir_00930",
+  "nombre": "Stephen Chow"
+},
+{
+  "_id": "dir_00931",
+  "nombre": "Peter Hastings"
+},
+{
+  "_id": "dir_00932",
+  "nombre": "Paul Abascal"
+},
+{
+  "_id": "dir_00933",
+  "nombre": "Chris Koch"
+},
+{
+  "_id": "dir_00934",
+  "nombre": "Amy Heckerling"
+},
+{
+  "_id": "dir_00935",
+  "nombre": "Michael Moore"
+},
+{
+  "_id": "dir_00936",
+  "nombre": "George Stevens"
+},
+{
+  "_id": "dir_00937",
+  "nombre": "Billy Ray"
+},
+{
+  "_id": "dir_00938",
+  "nombre": "Mark Mylod"
+},
+{
+  "_id": "dir_00939",
+  "nombre": "Stephen St. Leger"
+},
+{
+  "_id": "dir_00940",
+  "nombre": "Michael O. Sajbel"
+},
+{
+  "_id": "dir_00941",
+  "nombre": "Charles T. Kanganis"
+},
+{
+  "_id": "dir_00942",
+  "nombre": "Damon Santostefano"
+},
+{
+  "_id": "dir_00943",
+  "nombre": "Bob Clark"
+},
+{
+  "_id": "dir_00944",
+  "nombre": "Frank Passingham"
+},
+{
+  "_id": "dir_00945",
+  "nombre": "Benson Lee"
+},
+{
+  "_id": "dir_00946",
+  "nombre": "Glen Morgan"
+},
+{
+  "_id": "dir_00947",
+  "nombre": "Mike Leigh"
+},
+{
+  "_id": "dir_00948",
+  "nombre": "Alejandro Monteverde"
+},
+{
+  "_id": "dir_00949",
+  "nombre": "Jonathan Glazer"
+},
+{
+  "_id": "dir_00950",
+  "nombre": "J.C. Chandor"
+},
+{
+  "_id": "dir_00951",
+  "nombre": "Paul Gross"
+},
+{
+  "_id": "dir_00952",
+  "nombre": "Marc Abraham"
+},
+{
+  "_id": "dir_00953",
+  "nombre": "Todd Haynes"
+},
+{
+  "_id": "dir_00954",
+  "nombre": "Mabrouk El Mechri"
+},
+{
+  "_id": "dir_00955",
+  "nombre": "Charlie Kaufman"
+},
+{
+  "_id": "dir_00956",
+  "nombre": "Nancy Walker"
+},
+{
+  "_id": "dir_00957",
+  "nombre": "Angelo Pizzo"
+},
+{
+  "_id": "dir_00958",
+  "nombre": "Matthew Diamond"
+},
+{
+  "_id": "dir_00959",
+  "nombre": "Katsuhiro Ōtomo"
+},
+{
+  "_id": "dir_00960",
+  "nombre": "David Anspaugh"
+},
+{
+  "_id": "dir_00961",
+  "nombre": "Andrew Jarecki"
+},
+{
+  "_id": "dir_00962",
+  "nombre": "Daniel Algrant"
+},
+{
+  "_id": "dir_00963",
+  "nombre": "Mike Barker"
+},
+{
+  "_id": "dir_00964",
+  "nombre": "Wayne Thornley"
+},
+{
+  "_id": "dir_00965",
+  "nombre": "Gnana Rajasekaran"
+},
+{
+  "_id": "dir_00966",
+  "nombre": "Tom Walsh"
+},
+{
+  "_id": "dir_00967",
+  "nombre": "Jonathan Jakubowicz"
+},
+{
+  "_id": "dir_00968",
+  "nombre": "Scott Walker"
+},
+{
+  "_id": "dir_00969",
+  "nombre": "Mark Rosman"
+},
+{
+  "_id": "dir_00970",
+  "nombre": "Rob Hawk"
+},
+{
+  "_id": "dir_00971",
+  "nombre": "Britt Allcroft"
+},
+{
+  "_id": "dir_00972",
+  "nombre": "Alan Yuen"
+},
+{
+  "_id": "dir_00973",
+  "nombre": "Brian Percival"
+},
+{
+  "_id": "dir_00974",
+  "nombre": "Anand Tucker"
+},
+{
+  "_id": "dir_00975",
+  "nombre": "Anthony Mann"
+},
+{
+  "_id": "dir_00976",
+  "nombre": "Michael Dowse"
+},
+{
+  "_id": "dir_00977",
+  "nombre": "Daniel Barnz"
+},
+{
+  "_id": "dir_00978",
+  "nombre": "Emile Ardolino"
+},
+{
+  "_id": "dir_00979",
+  "nombre": "Robert Altman"
+},
+{
+  "_id": "dir_00980",
+  "nombre": "James Schamus"
+},
+{
+  "_id": "dir_00981",
+  "nombre": "Andrew Douglas"
+},
+{
+  "_id": "dir_00982",
+  "nombre": "Ricky Gervais"
+},
+{
+  "_id": "dir_00983",
+  "nombre": "Vic Armstrong"
+},
+{
+  "_id": "dir_00984",
+  "nombre": "Terry Zwigoff"
+},
+{
+  "_id": "dir_00985",
+  "nombre": "Audrey Wells"
+},
+{
+  "_id": "dir_00986",
+  "nombre": "Rick Friedberg"
+},
+{
+  "_id": "dir_00987",
+  "nombre": "Sean McNamara"
+},
+{
+  "_id": "dir_00988",
+  "nombre": "Jody Hill"
+},
+{
+  "_id": "dir_00989",
+  "nombre": "Brandon Camp"
+},
+{
+  "_id": "dir_00990",
+  "nombre": "Kevin Tancharoen"
+},
+{
+  "_id": "dir_00991",
+  "nombre": "Nicholas Hytner"
+},
+{
+  "_id": "dir_00992",
+  "nombre": "Bart Freundlich"
+},
+{
+  "_id": "dir_00993",
+  "nombre": "William A. Fraker"
+},
+{
+  "_id": "dir_00994",
+  "nombre": "John Boorman"
+},
+{
+  "_id": "dir_00995",
+  "nombre": "Courtney Solomon"
+},
+{
+  "_id": "dir_00996",
+  "nombre": "Jeff Kanew"
+},
+{
+  "_id": "dir_00997",
+  "nombre": "István Szabó"
+},
+{
+  "_id": "dir_00998",
+  "nombre": "Matthew Robbins"
+},
+{
+  "_id": "dir_00999",
+  "nombre": "Hal Needham"
+},
+{
+  "_id": "dir_01000",
+  "nombre": "Jeff Nichols"
+},
+{
+  "_id": "dir_01001",
+  "nombre": "Jonathan Teplitzky"
+},
+{
+  "_id": "dir_01002",
+  "nombre": "Michael Haneke"
+},
+{
+  "_id": "dir_01003",
+  "nombre": "Zack Ward"
+},
+{
+  "_id": "dir_01004",
+  "nombre": "Mike Marvin"
+},
+{
+  "_id": "dir_01005",
+  "nombre": "Gregor Jordan"
+},
+{
+  "_id": "dir_01006",
+  "nombre": "Olivier Assayas"
+},
+{
+  "_id": "dir_01007",
+  "nombre": "Tran Anh Hung"
+},
+{
+  "_id": "dir_01008",
+  "nombre": "Lance Hool"
+},
+{
+  "_id": "dir_01009",
+  "nombre": "Christian Volckman"
+},
+{
+  "_id": "dir_01010",
+  "nombre": "Rodrigo Cortés"
+},
+{
+  "_id": "dir_01011",
+  "nombre": "David Hayter"
+},
+{
+  "_id": "dir_01012",
+  "nombre": "Cory Edwards"
+},
+{
+  "_id": "dir_01013",
+  "nombre": "Terry George"
+},
+{
+  "_id": "dir_01014",
+  "nombre": "Xavier Gens"
+},
+{
+  "_id": "dir_01015",
+  "nombre": "Kasi Lemmons"
+},
+{
+  "_id": "dir_01016",
+  "nombre": "Brian A Miller"
+},
+{
+  "_id": "dir_01017",
+  "nombre": "Matt Dillon"
+},
+{
+  "_id": "dir_01018",
+  "nombre": "George Cukor"
+},
+{
+  "_id": "dir_01019",
+  "nombre": "John Robert Hoffman"
+},
+{
+  "_id": "dir_01020",
+  "nombre": "Kevin Greutert"
+},
+{
+  "_id": "dir_01021",
+  "nombre": "John Fortenberry"
+},
+{
+  "_id": "dir_01022",
+  "nombre": "Erik White"
+},
+{
+  "_id": "dir_01023",
+  "nombre": "Christian Robinson"
+},
+{
+  "_id": "dir_01024",
+  "nombre": "Jason Moore"
+},
+{
+  "_id": "dir_01025",
+  "nombre": "Robert Harmon"
+},
+{
+  "_id": "dir_01026",
+  "nombre": "Trent Cooper"
+},
+{
+  "_id": "dir_01027",
+  "nombre": "Gary Halvorson"
+},
+{
+  "_id": "dir_01028",
+  "nombre": "Nicholas Ray"
+},
+{
+  "_id": "dir_01029",
+  "nombre": "Fede Alvarez"
+},
+{
+  "_id": "dir_01030",
+  "nombre": "Sidney J. Furie"
+},
+{
+  "_id": "dir_01031",
+  "nombre": "Ian Iqbal Rashid"
+},
+{
+  "_id": "dir_01032",
+  "nombre": "Wayne Kramer"
+},
+{
+  "_id": "dir_01033",
+  "nombre": "Rowdy Herrington"
+},
+{
+  "_id": "dir_01034",
+  "nombre": "Jim Goddard"
+},
+{
+  "_id": "dir_01035",
+  "nombre": "Noel Marshall"
+},
+{
+  "_id": "dir_01036",
+  "nombre": "Andrea Di Stefano"
+},
+{
+  "_id": "dir_01037",
+  "nombre": "Guillaume Ivernel"
+},
+{
+  "_id": "dir_01038",
+  "nombre": "Jack Smight"
+},
+{
+  "_id": "dir_01039",
+  "nombre": "Todd Lincoln "
+},
+{
+  "_id": "dir_01040",
+  "nombre": "Howard Zieff"
+},
+{
+  "_id": "dir_01041",
+  "nombre": "Steven Shainberg"
+},
+{
+  "_id": "dir_01042",
+  "nombre": "Julian Jarrold"
+},
+{
+  "_id": "dir_01043",
+  "nombre": "Joe Nussbaum"
+},
+{
+  "_id": "dir_01044",
+  "nombre": "Vadim Perelman"
+},
+{
+  "_id": "dir_01045",
+  "nombre": "Michel Hazanavicius"
+},
+{
+  "_id": "dir_01046",
+  "nombre": "Cyrus Nowrasteh"
+},
+{
+  "_id": "dir_01047",
+  "nombre": "Perry Andelin Blake"
+},
+{
+  "_id": "dir_01048",
+  "nombre": "Christian E. Christiansen"
+},
+{
+  "_id": "dir_01049",
+  "nombre": "Sheldon Lettich"
+},
+{
+  "_id": "dir_01050",
+  "nombre": "Diane English"
+},
+{
+  "_id": "dir_01051",
+  "nombre": "Peter Flinth"
+},
+{
+  "_id": "dir_01052",
+  "nombre": "Robert Iscove"
+},
+{
+  "_id": "dir_01053",
+  "nombre": "Peter Kosminsky"
+},
+{
+  "_id": "dir_01054",
+  "nombre": "Nick Gomez"
+},
+{
+  "_id": "dir_01055",
+  "nombre": "Allen Coulter"
+},
+{
+  "_id": "dir_01056",
+  "nombre": "Clare Kilner"
+},
+{
+  "_id": "dir_01057",
+  "nombre": "Josef Rusnak"
+},
+{
+  "_id": "dir_01058",
+  "nombre": "Lance Rivera"
+},
+{
+  "_id": "dir_01059",
+  "nombre": "Ronald Neame"
+},
+{
+  "_id": "dir_01060",
+  "nombre": "Bruce Paltrow"
+},
+{
+  "_id": "dir_01061",
+  "nombre": "Adam Rifkin"
+},
+{
+  "_id": "dir_01062",
+  "nombre": "Susanne Bier"
+},
+{
+  "_id": "dir_01063",
+  "nombre": "Kenneth Johnson"
+},
+{
+  "_id": "dir_01064",
+  "nombre": "James Ivory"
+},
+{
+  "_id": "dir_01065",
+  "nombre": "Jessy Terrero"
+},
+{
+  "_id": "dir_01066",
+  "nombre": "Dany Boon"
+},
+{
+  "_id": "dir_01067",
+  "nombre": "Vicente Amorim"
+},
+{
+  "_id": "dir_01068",
+  "nombre": "Gaspar Noé"
+},
+{
+  "_id": "dir_01069",
+  "nombre": "Jérôme Salle"
+},
+{
+  "_id": "dir_01070",
+  "nombre": "Tommy Lee Jones"
+},
+{
+  "_id": "dir_01071",
+  "nombre": "Jesse Vaughan"
+},
+{
+  "_id": "dir_01072",
+  "nombre": "William Bindley"
+},
+{
+  "_id": "dir_01073",
+  "nombre": "Wayne Beach"
+},
+{
+  "_id": "dir_01074",
+  "nombre": "Gérard Krawczyk"
+},
+{
+  "_id": "dir_01075",
+  "nombre": "Udayan Prasad"
+},
+{
+  "_id": "dir_01076",
+  "nombre": "Yoon Je-kyoon"
+},
+{
+  "_id": "dir_01077",
+  "nombre": "Morten Tyldum"
+},
+{
+  "_id": "dir_01078",
+  "nombre": "Andy Muschietti"
+},
+{
+  "_id": "dir_01079",
+  "nombre": "Gillian Armstrong"
+},
+{
+  "_id": "dir_01080",
+  "nombre": "James Watkins"
+},
+{
+  "_id": "dir_01081",
+  "nombre": "Jim Fall"
+},
+{
+  "_id": "dir_01082",
+  "nombre": "Ric Roman Waugh"
+},
+{
+  "_id": "dir_01083",
+  "nombre": "Michael Dougherty"
+},
+{
+  "_id": "dir_01084",
+  "nombre": "Joel Gallen"
+},
+{
+  "_id": "dir_01085",
+  "nombre": "James Marsh"
+},
+{
+  "_id": "dir_01086",
+  "nombre": "Matt Williams"
+},
+{
+  "_id": "dir_01087",
+  "nombre": "Rob Zombie"
+},
+{
+  "_id": "dir_01088",
+  "nombre": "Dennis Iliadis"
+},
+{
+  "_id": "dir_01089",
+  "nombre": "Rick Rosenthal"
+},
+{
+  "_id": "dir_01090",
+  "nombre": "Denzel Washington"
+},
+{
+  "_id": "dir_01091",
+  "nombre": "Nicolas Winding Refn"
+},
+{
+  "_id": "dir_01092",
+  "nombre": "Sara Sugarman"
+},
+{
+  "_id": "dir_01093",
+  "nombre": "Juan Carlos Fresnadillo"
+},
+{
+  "_id": "dir_01094",
+  "nombre": "Gina Prince-Bythewood"
+},
+{
+  "_id": "dir_01095",
+  "nombre": "Phil Traill"
+},
+{
+  "_id": "dir_01096",
+  "nombre": "Joe Berlinger"
+},
+{
+  "_id": "dir_01097",
+  "nombre": "Elizabeth Allen Rosenbaum"
+},
+{
+  "_id": "dir_01098",
+  "nombre": "Michael Mayer"
+},
+{
+  "_id": "dir_01099",
+  "nombre": "Martin Weisz"
+},
+{
+  "_id": "dir_01100",
+  "nombre": "John Ottman"
+},
+{
+  "_id": "dir_01101",
+  "nombre": "John Bonito"
+},
+{
+  "_id": "dir_01102",
+  "nombre": "Peter Atencio"
+},
+{
+  "_id": "dir_01103",
+  "nombre": "David Nutter"
+},
+{
+  "_id": "dir_01104",
+  "nombre": "Derek Cianfrance"
+},
+{
+  "_id": "dir_01105",
+  "nombre": "Stephan Elliott"
+},
+{
+  "_id": "dir_01106",
+  "nombre": "Mark L. Lester"
+},
+{
+  "_id": "dir_01107",
+  "nombre": "Tom Green"
+},
+{
+  "_id": "dir_01108",
+  "nombre": "Mike Nawrocki"
+},
+{
+  "_id": "dir_01109",
+  "nombre": "Douglas Aarniokoski"
+},
+{
+  "_id": "dir_01110",
+  "nombre": "Bryan Barber"
+},
+{
+  "_id": "dir_01111",
+  "nombre": "Lone Scherfig"
+},
+{
+  "_id": "dir_01112",
+  "nombre": "Drew Barrymore"
+},
+{
+  "_id": "dir_01113",
+  "nombre": "Brian Koppelman"
+},
+{
+  "_id": "dir_01114",
+  "nombre": "James Foley"
+},
+{
+  "_id": "dir_01115",
+  "nombre": "Albert Brooks"
+},
+{
+  "_id": "dir_01116",
+  "nombre": "Steve Gomer"
+},
+{
+  "_id": "dir_01117",
+  "nombre": "RZA"
+},
+{
+  "_id": "dir_01118",
+  "nombre": "Mark Piznarski"
+},
+{
+  "_id": "dir_01119",
+  "nombre": "Craig Brewer"
+},
+{
+  "_id": "dir_01120",
+  "nombre": "David Raynr"
+},
+{
+  "_id": "dir_01121",
+  "nombre": "Mort Nathan"
+},
+{
+  "_id": "dir_01122",
+  "nombre": "Dan Curtis"
+},
+{
+  "_id": "dir_01123",
+  "nombre": "Wil Shriner"
+},
+{
+  "_id": "dir_01124",
+  "nombre": "Martin McDonagh"
+},
+{
+  "_id": "dir_01125",
+  "nombre": "Tina Gordon Chism"
+},
+{
+  "_id": "dir_01126",
+  "nombre": "Peter Cattaneo"
+},
+{
+  "_id": "dir_01127",
+  "nombre": "Mary Lambert"
+},
+{
+  "_id": "dir_01128",
+  "nombre": "Peter Kassovitz"
+},
+{
+  "_id": "dir_01129",
+  "nombre": "Rodman Flender"
+},
+{
+  "_id": "dir_01130",
+  "nombre": "Katja von Garnier"
+},
+{
+  "_id": "dir_01131",
+  "nombre": "Mark Romanek"
+},
+{
+  "_id": "dir_01132",
+  "nombre": "Brad Anderson"
+},
+{
+  "_id": "dir_01133",
+  "nombre": "Michael Chapman"
+},
+{
+  "_id": "dir_01134",
+  "nombre": "Antonio Banderas"
+},
+{
+  "_id": "dir_01135",
+  "nombre": "Khalil Sullins"
+},
+{
+  "_id": "dir_01136",
+  "nombre": "Fritz Lang"
+},
+{
+  "_id": "dir_01137",
+  "nombre": "Hou Hsiao-hsien"
+},
+{
+  "_id": "dir_01138",
+  "nombre": "Andrey Zvyagintsev"
+},
+{
+  "_id": "dir_01139",
+  "nombre": "Tony Jaa"
+},
+{
+  "_id": "dir_01140",
+  "nombre": "Ryûhei Kitamura"
+},
+{
+  "_id": "dir_01141",
+  "nombre": "Darrell James Roodt"
+},
+{
+  "_id": "dir_01142",
+  "nombre": "Dito Montiel"
+},
+{
+  "_id": "dir_01143",
+  "nombre": "Stefan Ruzowitzky"
+},
+{
+  "_id": "dir_01144",
+  "nombre": "Jake Paltrow"
+},
+{
+  "_id": "dir_01145",
+  "nombre": "Juraj Jakubisko"
+},
+{
+  "_id": "dir_01146",
+  "nombre": "Anthony Silverston"
+},
+{
+  "_id": "dir_01147",
+  "nombre": "Gabe Ibáñez"
+},
+{
+  "_id": "dir_01148",
+  "nombre": "Gerry Lively"
+},
+{
+  "_id": "dir_01149",
+  "nombre": "Daniele Luchetti"
+},
+{
+  "_id": "dir_01150",
+  "nombre": "Derek Yee Tung-Sing"
+},
+{
+  "_id": "dir_01151",
+  "nombre": "Julien Temple"
+},
+{
+  "_id": "dir_01152",
+  "nombre": "Gregory Jacobs"
+},
+{
+  "_id": "dir_01153",
+  "nombre": "Gilles Paquet-Brenner"
+},
+{
+  "_id": "dir_01154",
+  "nombre": "Peter Cousens"
+},
+{
+  "_id": "dir_01155",
+  "nombre": "Lars von Trier"
+},
+{
+  "_id": "dir_01156",
+  "nombre": "John Cornell"
+},
+{
+  "_id": "dir_01157",
+  "nombre": "Vidhu Vinod Chopra"
+},
+{
+  "_id": "dir_01158",
+  "nombre": "Jamie Blanks"
+},
+{
+  "_id": "dir_01159",
+  "nombre": "Randal Kleiser"
+},
+{
+  "_id": "dir_01160",
+  "nombre": "Phil Vischer"
+},
+{
+  "_id": "dir_01161",
+  "nombre": "Rick Famuyiwa"
+},
+{
+  "_id": "dir_01162",
+  "nombre": "Alan Cohn"
+},
+{
+  "_id": "dir_01163",
+  "nombre": "Franco Zeffirelli"
+},
+{
+  "_id": "dir_01164",
+  "nombre": "Tom Holland"
+},
+{
+  "_id": "dir_01165",
+  "nombre": "James Isaac"
+},
+{
+  "_id": "dir_01166",
+  "nombre": "Emilio Estevez"
+},
+{
+  "_id": "dir_01167",
+  "nombre": "Josh Schwartz"
+},
+{
+  "_id": "dir_01168",
+  "nombre": "Julian Schnabel"
+},
+{
+  "_id": "dir_01169",
+  "nombre": "Todd Field"
+},
+{
+  "_id": "dir_01170",
+  "nombre": "Davis Guggenheim"
+},
+{
+  "_id": "dir_01171",
+  "nombre": "Stephen Carpenter"
+},
+{
+  "_id": "dir_01172",
+  "nombre": "James Fargo"
+},
+{
+  "_id": "dir_01173",
+  "nombre": "Alain Resnais"
+},
+{
+  "_id": "dir_01174",
+  "nombre": "Kenneth Lonergan"
+},
+{
+  "_id": "dir_01175",
+  "nombre": "Bo Zenga"
+},
+{
+  "_id": "dir_01176",
+  "nombre": "Danny Leiner"
+},
+{
+  "_id": "dir_01177",
+  "nombre": "Christopher Cain"
+},
+{
+  "_id": "dir_01178",
+  "nombre": "Theodore Melfi"
+},
+{
+  "_id": "dir_01179",
+  "nombre": "Ed Decter"
+},
+{
+  "_id": "dir_01180",
+  "nombre": "Gene Quintano"
+},
+{
+  "_id": "dir_01181",
+  "nombre": "Eric Bress"
+},
+{
+  "_id": "dir_01182",
+  "nombre": "Preston A. Whitmore II"
+},
+{
+  "_id": "dir_01183",
+  "nombre": "Kirk Wong"
+},
+{
+  "_id": "dir_01184",
+  "nombre": "Bronwen Hughes"
+},
+{
+  "_id": "dir_01185",
+  "nombre": "John Lafia"
+},
+{
+  "_id": "dir_01186",
+  "nombre": "Sam Miller"
+},
+{
+  "_id": "dir_01187",
+  "nombre": "Alex Garland"
+},
+{
+  "_id": "dir_01188",
+  "nombre": "Mark Brown"
+},
+{
+  "_id": "dir_01189",
+  "nombre": "Michael Polish"
+},
+{
+  "_id": "dir_01190",
+  "nombre": "Daisy von Scherler Mayer"
+},
+{
+  "_id": "dir_01191",
+  "nombre": "Lenny Abrahamson"
+},
+{
+  "_id": "dir_01192",
+  "nombre": "Bob Saget"
+},
+{
+  "_id": "dir_01193",
+  "nombre": "John Waters"
+},
+{
+  "_id": "dir_01194",
+  "nombre": "Craig Bolotin"
+},
+{
+  "_id": "dir_01195",
+  "nombre": "Mark Christopher"
+},
+{
+  "_id": "dir_01196",
+  "nombre": "Blair Hayes"
+},
+{
+  "_id": "dir_01197",
+  "nombre": "Jez Butterworth"
+},
+{
+  "_id": "dir_01198",
+  "nombre": "Isabel Coixet"
+},
+{
+  "_id": "dir_01199",
+  "nombre": "Patrice Leconte"
+},
+{
+  "_id": "dir_01200",
+  "nombre": "Paul Mazursky"
+},
+{
+  "_id": "dir_01201",
+  "nombre": "Stephen Chbosky"
+},
+{
+  "_id": "dir_01202",
+  "nombre": "Jon Hess"
+},
+{
+  "_id": "dir_01203",
+  "nombre": "Mark Neveldine"
+},
+{
+  "_id": "dir_01204",
+  "nombre": "Joe Cornish"
+},
+{
+  "_id": "dir_01205",
+  "nombre": "John H. Lee"
+},
+{
+  "_id": "dir_01206",
+  "nombre": "John Stainton"
+},
+{
+  "_id": "dir_01207",
+  "nombre": "Benedek Fliegauf"
+},
+{
+  "_id": "dir_01208",
+  "nombre": "Paul Schrader"
+},
+{
+  "_id": "dir_01209",
+  "nombre": "Stewart Hendler"
+},
+{
+  "_id": "dir_01210",
+  "nombre": "John Cromwell"
+},
+{
+  "_id": "dir_01211",
+  "nombre": "Mark Herman"
+},
+{
+  "_id": "dir_01212",
+  "nombre": "Abel Ferrara"
+},
+{
+  "_id": "dir_01213",
+  "nombre": "George Hickenlooper"
+},
+{
+  "_id": "dir_01214",
+  "nombre": "Don Bluth"
+},
+{
+  "_id": "dir_01215",
+  "nombre": "Kang Je-gyu"
+},
+{
+  "_id": "dir_01216",
+  "nombre": "William Dear"
+},
+{
+  "_id": "dir_01217",
+  "nombre": "Stéphane Aubier"
+},
+{
+  "_id": "dir_01218",
+  "nombre": "John Badham"
+},
+{
+  "_id": "dir_01219",
+  "nombre": "Mike McCoy"
+},
+{
+  "_id": "dir_01220",
+  "nombre": "Mike Judge"
+},
+{
+  "_id": "dir_01221",
+  "nombre": "Tamra Davis"
+},
+{
+  "_id": "dir_01222",
+  "nombre": "Nima Nourizadeh"
+},
+{
+  "_id": "dir_01223",
+  "nombre": "Franklin J. Schaffner"
+},
+{
+  "_id": "dir_01224",
+  "nombre": "John Erick Dowdle"
+},
+{
+  "_id": "dir_01225",
+  "nombre": "David Moreau"
+},
+{
+  "_id": "dir_01226",
+  "nombre": "Christopher Erskin"
+},
+{
+  "_id": "dir_01227",
+  "nombre": "Brian Henson"
+},
+{
+  "_id": "dir_01228",
+  "nombre": "Dan Cutforth"
+},
+{
+  "_id": "dir_01229",
+  "nombre": "Josh Boone"
+},
+{
+  "_id": "dir_01230",
+  "nombre": "Jake Schreier"
+},
+{
+  "_id": "dir_01231",
+  "nombre": "Cheryl Dunye"
+},
+{
+  "_id": "dir_01232",
+  "nombre": "Ernest R. Dickerson"
+},
+{
+  "_id": "dir_01233",
+  "nombre": "Lionel C. Martin"
+},
+{
+  "_id": "dir_01234",
+  "nombre": "Wallace Wolodarsky"
+},
+{
+  "_id": "dir_01235",
+  "nombre": "Nicholas Jarecki"
+},
+{
+  "_id": "dir_01236",
+  "nombre": "Dean Israelite"
+},
+{
+  "_id": "dir_01237",
+  "nombre": "Darnell Martin"
+},
+{
+  "_id": "dir_01238",
+  "nombre": "Scott Alexander"
+},
+{
+  "_id": "dir_01239",
+  "nombre": "Stuart Gordon"
+},
+{
+  "_id": "dir_01240",
+  "nombre": "Christopher Guest"
+},
+{
+  "_id": "dir_01241",
+  "nombre": "Jane Campion"
+},
+{
+  "_id": "dir_01242",
+  "nombre": "Fred Schepisi"
+},
+{
+  "_id": "dir_01243",
+  "nombre": "Antonia Bird"
+},
+{
+  "_id": "dir_01244",
+  "nombre": "Jon Poll"
+},
+{
+  "_id": "dir_01245",
+  "nombre": "Paolo Sorrentino"
+},
+{
+  "_id": "dir_01246",
+  "nombre": "Peter Care"
+},
+{
+  "_id": "dir_01247",
+  "nombre": "Park Chan-wook"
+},
+{
+  "_id": "dir_01248",
+  "nombre": "Ira Sachs"
+},
+{
+  "_id": "dir_01249",
+  "nombre": "Carroll Ballard"
+},
+{
+  "_id": "dir_01250",
+  "nombre": "Takeshi Kitano"
+},
+{
+  "_id": "dir_01251",
+  "nombre": "Marco Kreuzpaintner"
+},
+{
+  "_id": "dir_01252",
+  "nombre": "Lajos Koltai"
+},
+{
+  "_id": "dir_01253",
+  "nombre": "Alan Rudolph"
+},
+{
+  "_id": "dir_01254",
+  "nombre": "Lu Chuan"
+},
+{
+  "_id": "dir_01255",
+  "nombre": "Lijun Sun"
+},
+{
+  "_id": "dir_01256",
+  "nombre": "Takashi Yamazaki"
+},
+{
+  "_id": "dir_01257",
+  "nombre": "Christopher Smith"
+},
+{
+  "_id": "dir_01258",
+  "nombre": "Timothy Hines"
+},
+{
+  "_id": "dir_01259",
+  "nombre": "David Winters"
+},
+{
+  "_id": "dir_01260",
+  "nombre": "Akira Kurosawa"
+},
+{
+  "_id": "dir_01261",
+  "nombre": "Jamie Thraves"
+},
+{
+  "_id": "dir_01262",
+  "nombre": "Mabel Cheung"
+},
+{
+  "_id": "dir_01263",
+  "nombre": "Dan Mazer"
+},
+{
+  "_id": "dir_01264",
+  "nombre": "R.J. Cutler"
+},
+{
+  "_id": "dir_01265",
+  "nombre": "David S. Ward"
+},
+{
+  "_id": "dir_01266",
+  "nombre": "Barnaby Thompson"
+},
+{
+  "_id": "dir_01267",
+  "nombre": "Rob Pritts"
+},
+{
+  "_id": "dir_01268",
+  "nombre": "John Crowley"
+},
+{
+  "_id": "dir_01269",
+  "nombre": "Brendan Malloy"
+},
+{
+  "_id": "dir_01270",
+  "nombre": "Dustin Hoffman"
+},
+{
+  "_id": "dir_01271",
+  "nombre": "Gregory Poirier"
+},
+{
+  "_id": "dir_01272",
+  "nombre": "Simon Curtis"
+},
+{
+  "_id": "dir_01273",
+  "nombre": "Dewey Nicks"
+},
+{
+  "_id": "dir_01274",
+  "nombre": "Philip Saville"
+},
+{
+  "_id": "dir_01275",
+  "nombre": "Tim Blake Nelson"
+},
+{
+  "_id": "dir_01276",
+  "nombre": "William A. Graham"
+},
+{
+  "_id": "dir_01277",
+  "nombre": "Martin Ritt"
+},
+{
+  "_id": "dir_01278",
+  "nombre": "John Turturro"
+},
+{
+  "_id": "dir_01279",
+  "nombre": "Agnieszka Holland"
+},
+{
+  "_id": "dir_01280",
+  "nombre": "David Hackl"
+},
+{
+  "_id": "dir_01281",
+  "nombre": "Giuliano Montaldo"
+},
+{
+  "_id": "dir_01282",
+  "nombre": "Lisa Azuelos"
+},
+{
+  "_id": "dir_01283",
+  "nombre": "Ray Lawrence"
+},
+{
+  "_id": "dir_01284",
+  "nombre": "Karan Johar"
+},
+{
+  "_id": "dir_01285",
+  "nombre": "Ruairi Robinson"
+},
+{
+  "_id": "dir_01286",
+  "nombre": "Jaume Balagueró"
+},
+{
+  "_id": "dir_01287",
+  "nombre": "Jon Kasdan"
+},
+{
+  "_id": "dir_01288",
+  "nombre": "Léa Pool"
+},
+{
+  "_id": "dir_01289",
+  "nombre": "Floyd Mutrux"
+},
+{
+  "_id": "dir_01290",
+  "nombre": "Sajid Khan"
+},
+{
+  "_id": "dir_01291",
+  "nombre": "Dean Wright"
+},
+{
+  "_id": "dir_01292",
+  "nombre": "Eric Lartigau"
+},
+{
+  "_id": "dir_01293",
+  "nombre": "Shintaro Shimosawa"
+},
+{
+  "_id": "dir_01294",
+  "nombre": "Darren Lynn Bousman"
+},
+{
+  "_id": "dir_01295",
+  "nombre": "James DeMonaco"
+},
+{
+  "_id": "dir_01296",
+  "nombre": "Bernhard Wicki"
+},
+{
+  "_id": "dir_01297",
+  "nombre": "Carol Reed"
+},
+{
+  "_id": "dir_01298",
+  "nombre": "Chuck Sheetz"
+},
+{
+  "_id": "dir_01299",
+  "nombre": "Marcus Raboy"
+},
+{
+  "_id": "dir_01300",
+  "nombre": "Leigh Whannell"
+},
+{
+  "_id": "dir_01301",
+  "nombre": "Michael Schultz"
+},
+{
+  "_id": "dir_01302",
+  "nombre": "Peter Sollett"
+},
+{
+  "_id": "dir_01303",
+  "nombre": "Bob Dolman"
+},
+{
+  "_id": "dir_01304",
+  "nombre": "Greg Coolidge"
+},
+{
+  "_id": "dir_01305",
+  "nombre": "David Lowery"
+},
+{
+  "_id": "dir_01306",
+  "nombre": "Ciaran Foy"
+},
+{
+  "_id": "dir_01307",
+  "nombre": "Salim Akil"
+},
+{
+  "_id": "dir_01308",
+  "nombre": "Olatunde Osunsanmi"
+},
+{
+  "_id": "dir_01309",
+  "nombre": "Leon Ichaso"
+},
+{
+  "_id": "dir_01310",
+  "nombre": "Joseph Zito"
+},
+{
+  "_id": "dir_01311",
+  "nombre": "Patricia Rozema"
+},
+{
+  "_id": "dir_01312",
+  "nombre": "Rob Schmidt"
+},
+{
+  "_id": "dir_01313",
+  "nombre": "Ben Garant"
+},
+{
+  "_id": "dir_01314",
+  "nombre": "Morgan Spurlock"
+},
+{
+  "_id": "dir_01315",
+  "nombre": "Neal Brennan"
+},
+{
+  "_id": "dir_01316",
+  "nombre": "Tuck Tucker"
+},
+{
+  "_id": "dir_01317",
+  "nombre": "Theodore Witcher"
+},
+{
+  "_id": "dir_01318",
+  "nombre": "Joel Edgerton"
+},
+{
+  "_id": "dir_01319",
+  "nombre": "Jim Hanon"
+},
+{
+  "_id": "dir_01320",
+  "nombre": "Michael Patrick Jann"
+},
+{
+  "_id": "dir_01321",
+  "nombre": "Jorma Taccone"
+},
+{
+  "_id": "dir_01322",
+  "nombre": "Jeff Lowell"
+},
+{
+  "_id": "dir_01323",
+  "nombre": "Lorene Scafaria"
+},
+{
+  "_id": "dir_01324",
+  "nombre": "Marcus Dunstan"
+},
+{
+  "_id": "dir_01325",
+  "nombre": "Timothy Bjorklund"
+},
+{
+  "_id": "dir_01326",
+  "nombre": "François Girard"
+},
+{
+  "_id": "dir_01327",
+  "nombre": "Scott Kalvert"
+},
+{
+  "_id": "dir_01328",
+  "nombre": "Jason Bateman"
+},
+{
+  "_id": "dir_01329",
+  "nombre": "David Schwimmer"
+},
+{
+  "_id": "dir_01330",
+  "nombre": "Allan Arkush"
+},
+{
+  "_id": "dir_01331",
+  "nombre": "Eric Bross"
+},
+{
+  "_id": "dir_01332",
+  "nombre": "Dan Fogelman"
+},
+{
+  "_id": "dir_01333",
+  "nombre": "Jay Duplass"
+},
+{
+  "_id": "dir_01334",
+  "nombre": "Luca Guadagnino"
+},
+{
+  "_id": "dir_01335",
+  "nombre": "John Putch"
+},
+{
+  "_id": "dir_01336",
+  "nombre": "Peter Medak"
+},
+{
+  "_id": "dir_01337",
+  "nombre": "Terence Davies"
+},
+{
+  "_id": "dir_01338",
+  "nombre": "Harley Cokeliss"
+},
+{
+  "_id": "dir_01339",
+  "nombre": "Tom Brady"
+},
+{
+  "_id": "dir_01340",
+  "nombre": "Jason Zada"
+},
+{
+  "_id": "dir_01341",
+  "nombre": "Noah Baumbach"
+},
+{
+  "_id": "dir_01342",
+  "nombre": "Eric Blakeney"
+},
+{
+  "_id": "dir_01343",
+  "nombre": "Rakesh Roshan"
+},
+{
+  "_id": "dir_01344",
+  "nombre": "Derrick Borte"
+},
+{
+  "_id": "dir_01345",
+  "nombre": "Richard Kwietniowski"
+},
+{
+  "_id": "dir_01346",
+  "nombre": "Bob Odenkirk"
+},
+{
+  "_id": "dir_01347",
+  "nombre": "Joshua Seftel"
+},
+{
+  "_id": "dir_01348",
+  "nombre": "Vincent Gallo"
+},
+{
+  "_id": "dir_01349",
+  "nombre": "Claude Chabrol"
+},
+{
+  "_id": "dir_01350",
+  "nombre": "Jon Stewart"
+},
+{
+  "_id": "dir_01351",
+  "nombre": "Bigas Luna"
+},
+{
+  "_id": "dir_01352",
+  "nombre": "Ralph Fiennes"
+},
+{
+  "_id": "dir_01353",
+  "nombre": "Dan Harris"
+},
+{
+  "_id": "dir_01354",
+  "nombre": "Mel Smith"
+},
+{
+  "_id": "dir_01355",
+  "nombre": "Bobcat Goldthwait"
+},
+{
+  "_id": "dir_01356",
+  "nombre": "Jake Scott"
+},
+{
+  "_id": "dir_01357",
+  "nombre": "Alan Metter"
+},
+{
+  "_id": "dir_01358",
+  "nombre": "Rafa Lara"
+},
+{
+  "_id": "dir_01359",
+  "nombre": "Alan Smithee"
+},
+{
+  "_id": "dir_01360",
+  "nombre": "Michael Meredith"
+},
+{
+  "_id": "dir_01361",
+  "nombre": "Julio DePietro"
+},
+{
+  "_id": "dir_01362",
+  "nombre": "Katherine Dieckmann"
+},
+{
+  "_id": "dir_01363",
+  "nombre": "Kim Farrant"
+},
+{
+  "_id": "dir_01364",
+  "nombre": "Scott Marshall Smith"
+},
+{
+  "_id": "dir_01365",
+  "nombre": "Álex de la Iglesia"
+},
+{
+  "_id": "dir_01366",
+  "nombre": "Andrew Traucki"
+},
+{
+  "_id": "dir_01367",
+  "nombre": "Michael Clancy"
+},
+{
+  "_id": "dir_01368",
+  "nombre": "Robert Adetuyi"
+},
+{
+  "_id": "dir_01369",
+  "nombre": "Kari Skogland"
+},
+{
+  "_id": "dir_01370",
+  "nombre": "Taedong Park"
+},
+{
+  "_id": "dir_01371",
+  "nombre": "Benedikt Erlingsson"
+},
+{
+  "_id": "dir_01372",
+  "nombre": "Gurinder Chadha"
+},
+{
+  "_id": "dir_01373",
+  "nombre": "Jason Connery"
+},
+{
+  "_id": "dir_01374",
+  "nombre": "Vic Sarin"
+},
+{
+  "_id": "dir_01375",
+  "nombre": "Jim Issa"
+},
+{
+  "_id": "dir_01376",
+  "nombre": "William Phillips"
+},
+{
+  "_id": "dir_01377",
+  "nombre": "Andy García"
+},
+{
+  "_id": "dir_01378",
+  "nombre": "Sarik Andreasyan"
+},
+{
+  "_id": "dir_01379",
+  "nombre": "Julian Gilbey"
+},
+{
+  "_id": "dir_01380",
+  "nombre": "Gary Sherman"
+},
+{
+  "_id": "dir_01381",
+  "nombre": "Valeri Milev"
+},
+{
+  "_id": "dir_01382",
+  "nombre": "Stanley Kramer"
+},
+{
+  "_id": "dir_01383",
+  "nombre": "Pedro Almodóvar"
+},
+{
+  "_id": "dir_01384",
+  "nombre": "Gerald Potterton"
+},
+{
+  "_id": "dir_01385",
+  "nombre": "Anurag Basu"
+},
+{
+  "_id": "dir_01386",
+  "nombre": "Kriv Stenders"
+},
+{
+  "_id": "dir_01387",
+  "nombre": "Yash Chopra"
+},
+{
+  "_id": "dir_01388",
+  "nombre": "Floria Sigismondi"
+},
+{
+  "_id": "dir_01389",
+  "nombre": "Ferzan Ozpetek"
+},
+{
+  "_id": "dir_01390",
+  "nombre": "Kris Isacsson"
+},
+{
+  "_id": "dir_01391",
+  "nombre": "Ben Younger"
+},
+{
+  "_id": "dir_01392",
+  "nombre": "Daniel Taplitz"
+},
+{
+  "_id": "dir_01393",
+  "nombre": "Tamara Jenkins"
+},
+{
+  "_id": "dir_01394",
+  "nombre": "Linda Mendoza"
+},
+{
+  "_id": "dir_01395",
+  "nombre": "Hart Bochner"
+},
+{
+  "_id": "dir_01396",
+  "nombre": "Stewart Raffill"
+},
+{
+  "_id": "dir_01397",
+  "nombre": "Na Hong-jin"
+},
+{
+  "_id": "dir_01398",
+  "nombre": "Chatrichalerm Yukol"
+},
+{
+  "_id": "dir_01399",
+  "nombre": "Eric Lavaine"
+},
+{
+  "_id": "dir_01400",
+  "nombre": "Marc Forby"
+},
+{
+  "_id": "dir_01401",
+  "nombre": "Ole Christian Madsen"
+},
+{
+  "_id": "dir_01402",
+  "nombre": "Meiert Avis"
+},
+{
+  "_id": "dir_01403",
+  "nombre": "André Téchiné"
+},
+{
+  "_id": "dir_01404",
+  "nombre": "Emily Young"
+},
+{
+  "_id": "dir_01405",
+  "nombre": "Peter Faiman"
+},
+{
+  "_id": "dir_01406",
+  "nombre": "Martyn Pick"
+},
+{
+  "_id": "dir_01407",
+  "nombre": "Roland Suso Richter"
+},
+{
+  "_id": "dir_01408",
+  "nombre": "Jeremy Sims"
+},
+{
+  "_id": "dir_01409",
+  "nombre": "Maïwenn"
+},
+{
+  "_id": "dir_01410",
+  "nombre": "Joby Harold"
+},
+{
+  "_id": "dir_01411",
+  "nombre": "Ekachai Uekrongtham"
+},
+{
+  "_id": "dir_01412",
+  "nombre": "Mark Rydell"
+},
+{
+  "_id": "dir_01413",
+  "nombre": "David E. Talbert"
+},
+{
+  "_id": "dir_01414",
+  "nombre": "Roger Vadim"
+},
+{
+  "_id": "dir_01415",
+  "nombre": "Nils Gaup"
+},
+{
+  "_id": "dir_01416",
+  "nombre": "Ari Sandel"
+},
+{
+  "_id": "dir_01417",
+  "nombre": "Vondie Curtis-Hall"
+},
+{
+  "_id": "dir_01418",
+  "nombre": "Tom Elkins"
+},
+{
+  "_id": "dir_01419",
+  "nombre": "Kang Woo-Suk"
+},
+{
+  "_id": "dir_01420",
+  "nombre": "John Sayles"
+},
+{
+  "_id": "dir_01421",
+  "nombre": "Vipul Amrutlal Shah"
+},
+{
+  "_id": "dir_01422",
+  "nombre": "Ken Loach"
+},
+{
+  "_id": "dir_01423",
+  "nombre": "Ayan Mukherjee"
+},
+{
+  "_id": "dir_01424",
+  "nombre": "Mervyn LeRoy"
+},
+{
+  "_id": "dir_01425",
+  "nombre": "Serdar Akar"
+},
+{
+  "_id": "dir_01426",
+  "nombre": "James Frawley"
+},
+{
+  "_id": "dir_01427",
+  "nombre": "Dan Gilroy"
+},
+{
+  "_id": "dir_01428",
+  "nombre": "Jonathan Dayton"
+},
+{
+  "_id": "dir_01429",
+  "nombre": "Chris Stokes"
+},
+{
+  "_id": "dir_01430",
+  "nombre": "Don Siegel"
+},
+{
+  "_id": "dir_01431",
+  "nombre": "Martin Lawrence"
+},
+{
+  "_id": "dir_01432",
+  "nombre": "Masayuki Ochiai"
+},
+{
+  "_id": "dir_01433",
+  "nombre": "Tom Gormican"
+},
+{
+  "_id": "dir_01434",
+  "nombre": "Ken Shapiro"
+},
+{
+  "_id": "dir_01435",
+  "nombre": "Justin Tipping"
+},
+{
+  "_id": "dir_01436",
+  "nombre": "Peter R. Hunt"
+},
+{
+  "_id": "dir_01437",
+  "nombre": "Doug Atchison"
+},
+{
+  "_id": "dir_01438",
+  "nombre": "Jonas Elmer"
+},
+{
+  "_id": "dir_01439",
+  "nombre": "Mary Harron"
+},
+{
+  "_id": "dir_01440",
+  "nombre": "Erik Canuel"
+},
+{
+  "_id": "dir_01441",
+  "nombre": "Troy Duffy"
+},
+{
+  "_id": "dir_01442",
+  "nombre": "Nicole Holofcener"
+},
+{
+  "_id": "dir_01443",
+  "nombre": "Matty Rich"
+},
+{
+  "_id": "dir_01444",
+  "nombre": "Fina Torres"
+},
+{
+  "_id": "dir_01445",
+  "nombre": "François Ozon"
+},
+{
+  "_id": "dir_01446",
+  "nombre": "Ryan Fleck"
+},
+{
+  "_id": "dir_01447",
+  "nombre": "Steve James"
+},
+{
+  "_id": "dir_01448",
+  "nombre": "Michael Winner"
+},
+{
+  "_id": "dir_01449",
+  "nombre": "Tomm Moore"
+},
+{
+  "_id": "dir_01450",
+  "nombre": "John Carney"
+},
+{
+  "_id": "dir_01451",
+  "nombre": "David Jacobson"
+},
+{
+  "_id": "dir_01452",
+  "nombre": "Michael Corrente"
+},
+{
+  "_id": "dir_01453",
+  "nombre": "Edward Hall"
+},
+{
+  "_id": "dir_01454",
+  "nombre": "Keith Gordon"
+},
+{
+  "_id": "dir_01455",
+  "nombre": "Andrew Currie"
+},
+{
+  "_id": "dir_01456",
+  "nombre": "Luke Wilson"
+},
+{
+  "_id": "dir_01457",
+  "nombre": "Marc Schölermann"
+},
+{
+  "_id": "dir_01458",
+  "nombre": "Coky Giedroyc"
+},
+{
+  "_id": "dir_01459",
+  "nombre": "Robert Moresco"
+},
+{
+  "_id": "dir_01460",
+  "nombre": "Thomas Vinterberg"
+},
+{
+  "_id": "dir_01461",
+  "nombre": "Claudia Llosa"
+},
+{
+  "_id": "dir_01462",
+  "nombre": "Charles Binamé"
+},
+{
+  "_id": "dir_01463",
+  "nombre": "Keith Parmer"
+},
+{
+  "_id": "dir_01464",
+  "nombre": "Ol Parker"
+},
+{
+  "_id": "dir_01465",
+  "nombre": "James Nunn"
+},
+{
+  "_id": "dir_01466",
+  "nombre": "David Webb Peoples"
+},
+{
+  "_id": "dir_01467",
+  "nombre": "Michael Winnick"
+},
+{
+  "_id": "dir_01468",
+  "nombre": "Stanley Tong"
+},
+{
+  "_id": "dir_01469",
+  "nombre": "David Oelhoffen"
+},
+{
+  "_id": "dir_01470",
+  "nombre": "Eli Roth"
+},
+{
+  "_id": "dir_01471",
+  "nombre": "Tony Richardson"
+},
+{
+  "_id": "dir_01472",
+  "nombre": "Charles Robert Carner"
+},
+{
+  "_id": "dir_01473",
+  "nombre": "Russell Holt"
+},
+{
+  "_id": "dir_01474",
+  "nombre": "Claude Miller"
+},
+{
+  "_id": "dir_01475",
+  "nombre": "Sacha Bennett"
+},
+{
+  "_id": "dir_01476",
+  "nombre": "Rodrigo García"
+},
+{
+  "_id": "dir_01477",
+  "nombre": "Jeta Amata"
+},
+{
+  "_id": "dir_01478",
+  "nombre": "Siddharth Anand"
+},
+{
+  "_id": "dir_01479",
+  "nombre": "Vincent Paronnaud"
+},
+{
+  "_id": "dir_01480",
+  "nombre": "Dennis Gansel"
+},
+{
+  "_id": "dir_01481",
+  "nombre": "Daniel Barber"
+},
+{
+  "_id": "dir_01482",
+  "nombre": "Robert Marcarelli"
+},
+{
+  "_id": "dir_01483",
+  "nombre": "Ernie Barbarash"
+},
+{
+  "_id": "dir_01484",
+  "nombre": "Guy Hamilton"
+},
+{
+  "_id": "dir_01485",
+  "nombre": "Adam Brooks"
+},
+{
+  "_id": "dir_01486",
+  "nombre": "Michael Anderson"
+},
+{
+  "_id": "dir_01487",
+  "nombre": "James D. Stern"
+},
+{
+  "_id": "dir_01488",
+  "nombre": "Matt Bettinelli-Olpin"
+},
+{
+  "_id": "dir_01489",
+  "nombre": "Sharron Miller"
+},
+{
+  "_id": "dir_01490",
+  "nombre": "Aaron Schneider"
+},
+{
+  "_id": "dir_01491",
+  "nombre": "Tom Ford"
+},
+{
+  "_id": "dir_01492",
+  "nombre": "Tony Maylam"
+},
+{
+  "_id": "dir_01493",
+  "nombre": "Mitch Davis"
+},
+{
+  "_id": "dir_01494",
+  "nombre": "Kevin Brodie"
+},
+{
+  "_id": "dir_01495",
+  "nombre": "Lynne Ramsay"
+},
+{
+  "_id": "dir_01496",
+  "nombre": "John Stephenson"
+},
+{
+  "_id": "dir_01497",
+  "nombre": "Tim Chambers"
+},
+{
+  "_id": "dir_01498",
+  "nombre": "Dick Richards"
+},
+{
+  "_id": "dir_01499",
+  "nombre": "Bob Gosse"
+},
+{
+  "_id": "dir_01500",
+  "nombre": "Alex Zamm"
+},
+{
+  "_id": "dir_01501",
+  "nombre": "Spencer Susser"
+},
+{
+  "_id": "dir_01502",
+  "nombre": "Thaddeus O'Sullivan"
+},
+{
+  "_id": "dir_01503",
+  "nombre": "Shari Springer Berman"
+},
+{
+  "_id": "dir_01504",
+  "nombre": "Aleksey German"
+},
+{
+  "_id": "dir_01505",
+  "nombre": "Stephen Milburn Anderson"
+},
+{
+  "_id": "dir_01506",
+  "nombre": "Richard E. Grant"
+},
+{
+  "_id": "dir_01507",
+  "nombre": "David Lam"
+},
+{
+  "_id": "dir_01508",
+  "nombre": "Vladlen Barbe"
+},
+{
+  "_id": "dir_01509",
+  "nombre": "Richard Rich"
+},
+{
+  "_id": "dir_01510",
+  "nombre": "Robert C. Cooper"
+},
+{
+  "_id": "dir_01511",
+  "nombre": "Kim Nguyen"
+},
+{
+  "_id": "dir_01512",
+  "nombre": "Jackie Earle Haley"
+},
+{
+  "_id": "dir_01513",
+  "nombre": "Max Färberböck"
+},
+{
+  "_id": "dir_01514",
+  "nombre": "Arie Posin"
+},
+{
+  "_id": "dir_01515",
+  "nombre": "Damian Nieman"
+},
+{
+  "_id": "dir_01516",
+  "nombre": "Mark Tonderai"
+},
+{
+  "_id": "dir_01517",
+  "nombre": "Ian Fitzgibbon"
+},
+{
+  "_id": "dir_01518",
+  "nombre": "Rachel Perkins"
+},
+{
+  "_id": "dir_01519",
+  "nombre": "Luis Valdez"
+},
+{
+  "_id": "dir_01520",
+  "nombre": "Alan Alda"
+},
+{
+  "_id": "dir_01521",
+  "nombre": "Louis Morneau"
+},
+{
+  "_id": "dir_01522",
+  "nombre": "Caroline Link"
+},
+{
+  "_id": "dir_01523",
+  "nombre": "Sterling Van Wagenen"
+},
+{
+  "_id": "dir_01524",
+  "nombre": "Zal Batmanglij"
+},
+{
+  "_id": "dir_01525",
+  "nombre": "Hans Petter Moland"
+},
+{
+  "_id": "dir_01526",
+  "nombre": "Oren Moverman"
+},
+{
+  "_id": "dir_01527",
+  "nombre": "Ian Sharp"
+},
+{
+  "_id": "dir_01528",
+  "nombre": "Wolfgang Becker"
+},
+{
+  "_id": "dir_01529",
+  "nombre": "Dan O'Bannon"
+},
+{
+  "_id": "dir_01530",
+  "nombre": "George Roy Hill"
+},
+{
+  "_id": "dir_01531",
+  "nombre": "Robert Stevenson"
+},
+{
+  "_id": "dir_01532",
+  "nombre": "Gary Hardwick"
+},
+{
+  "_id": "dir_01533",
+  "nombre": "King Vidor"
+},
+{
+  "_id": "dir_01534",
+  "nombre": "Fred Savage"
+},
+{
+  "_id": "dir_01535",
+  "nombre": "Sammo Hung"
+},
+{
+  "_id": "dir_01536",
+  "nombre": "Rusty Cundieff"
+},
+{
+  "_id": "dir_01537",
+  "nombre": "Dominique Othenin-Girard"
+},
+{
+  "_id": "dir_01538",
+  "nombre": "Jean-Jacques Mantello"
+},
+{
+  "_id": "dir_01539",
+  "nombre": "Risa Bramon Garcia"
+},
+{
+  "_id": "dir_01540",
+  "nombre": "Brian Klugman"
+},
+{
+  "_id": "dir_01541",
+  "nombre": "Matt Piedmont"
+},
+{
+  "_id": "dir_01542",
+  "nombre": "Raymond De Felitta"
+},
+{
+  "_id": "dir_01543",
+  "nombre": "John Michael McDonagh"
+},
+{
+  "_id": "dir_01544",
+  "nombre": "Deb Hagan"
+},
+{
+  "_id": "dir_01545",
+  "nombre": "Zach Cregger"
+},
+{
+  "_id": "dir_01546",
+  "nombre": "Zach Braff"
+},
+{
+  "_id": "dir_01547",
+  "nombre": "Mark Tarlov"
+},
+{
+  "_id": "dir_01548",
+  "nombre": "John Cameron Mitchell"
+},
+{
+  "_id": "dir_01549",
+  "nombre": "Jon Knautz"
+},
+{
+  "_id": "dir_01550",
+  "nombre": "David Atkins"
+},
+{
+  "_id": "dir_01551",
+  "nombre": "Patrick Stettner"
+},
+{
+  "_id": "dir_01552",
+  "nombre": "Sam Peckinpah"
+},
+{
+  "_id": "dir_01553",
+  "nombre": "Michael Crichton"
+},
+{
+  "_id": "dir_01554",
+  "nombre": "Sylvio Tabet"
+},
+{
+  "_id": "dir_01555",
+  "nombre": "Rick Bieber"
+},
+{
+  "_id": "dir_01556",
+  "nombre": "Joey Lauren Adams"
+},
+{
+  "_id": "dir_01557",
+  "nombre": "Fred Zinnemann"
+},
+{
+  "_id": "dir_01558",
+  "nombre": "S.R. Bindler"
+},
+{
+  "_id": "dir_01559",
+  "nombre": "Greg Marcks"
+},
+{
+  "_id": "dir_01560",
+  "nombre": "Perry Lang"
+},
+{
+  "_id": "dir_01561",
+  "nombre": "Jake Goldberger"
+},
+{
+  "_id": "dir_01562",
+  "nombre": "William Kaufman"
+},
+{
+  "_id": "dir_01563",
+  "nombre": "Jim O'Hanlon"
+},
+{
+  "_id": "dir_01564",
+  "nombre": "Cédric Klapisch"
+},
+{
+  "_id": "dir_01565",
+  "nombre": "Kate Barker-Froyland"
+},
+{
+  "_id": "dir_01566",
+  "nombre": "Martin Koolhoven"
+},
+{
+  "_id": "dir_01567",
+  "nombre": "Charles Matthau"
+},
+{
+  "_id": "dir_01568",
+  "nombre": "Christopher Bessette"
+},
+{
+  "_id": "dir_01569",
+  "nombre": "Prachya Pinkaew"
+},
+{
+  "_id": "dir_01570",
+  "nombre": "Gary Sinyor"
+},
+{
+  "_id": "dir_01571",
+  "nombre": "Ashish R. Mohan"
+},
+{
+  "_id": "dir_01572",
+  "nombre": "Darren Grant"
+},
+{
+  "_id": "dir_01573",
+  "nombre": "Joseph Gordon-Levitt"
+},
+{
+  "_id": "dir_01574",
+  "nombre": "William Sachs"
+},
+{
+  "_id": "dir_01575",
+  "nombre": "Christophe Barratier"
+},
+{
+  "_id": "dir_01576",
+  "nombre": "Émile Gaudreault"
+},
+{
+  "_id": "dir_01577",
+  "nombre": "James Cox"
+},
+{
+  "_id": "dir_01578",
+  "nombre": "James Toback"
+},
+{
+  "_id": "dir_01579",
+  "nombre": "Aki Kaurismäki"
+},
+{
+  "_id": "dir_01580",
+  "nombre": "Hitoshi Matsumoto"
+},
+{
+  "_id": "dir_01581",
+  "nombre": "Rakeysh Omprakash Mehra"
+},
+{
+  "_id": "dir_01582",
+  "nombre": "Collin Schiffli"
+},
+{
+  "_id": "dir_01583",
+  "nombre": "George Ratliff"
+},
+{
+  "_id": "dir_01584",
+  "nombre": "Shane Meadows"
+},
+{
+  "_id": "dir_01585",
+  "nombre": "Jon Wright"
+},
+{
+  "_id": "dir_01586",
+  "nombre": "Michael McGowan"
+},
+{
+  "_id": "dir_01587",
+  "nombre": "Liv Ullmann"
+},
+{
+  "_id": "dir_01588",
+  "nombre": "Rohan Sippy"
+},
+{
+  "_id": "dir_01589",
+  "nombre": "Dan Trachtenberg"
+},
+{
+  "_id": "dir_01590",
+  "nombre": "David F. Sandberg"
+},
+{
+  "_id": "dir_01591",
+  "nombre": "Stiles White"
+},
+{
+  "_id": "dir_01592",
+  "nombre": "Eugenio Derbez"
+},
+{
+  "_id": "dir_01593",
+  "nombre": "Henry Koster"
+},
+{
+  "_id": "dir_01594",
+  "nombre": "Patty Jenkins"
+},
+{
+  "_id": "dir_01595",
+  "nombre": "Christopher B. Landon"
+},
+{
+  "_id": "dir_01596",
+  "nombre": "David Gelb"
+},
+{
+  "_id": "dir_01597",
+  "nombre": "Mike Flanagan"
+},
+{
+  "_id": "dir_01598",
+  "nombre": "Nat Faxon"
+},
+{
+  "_id": "dir_01599",
+  "nombre": "Doug McHenry"
+},
+{
+  "_id": "dir_01600",
+  "nombre": "George T. Miller"
+},
+{
+  "_id": "dir_01601",
+  "nombre": "Maurice Joyce"
+},
+{
+  "_id": "dir_01602",
+  "nombre": "Robert Duvall"
+},
+{
+  "_id": "dir_01603",
+  "nombre": "Frank Perry"
+},
+{
+  "_id": "dir_01604",
+  "nombre": "Jesse Peretz"
+},
+{
+  "_id": "dir_01605",
+  "nombre": "Ice Cube"
+},
+{
+  "_id": "dir_01606",
+  "nombre": "Richard Glatzer"
+},
+{
+  "_id": "dir_01607",
+  "nombre": "Michael Curtiz"
+},
+{
+  "_id": "dir_01608",
+  "nombre": "Bruce Malmuth"
+},
+{
+  "_id": "dir_01609",
+  "nombre": "Rob Hedden"
+},
+{
+  "_id": "dir_01610",
+  "nombre": "Harmony Korine"
+},
+{
+  "_id": "dir_01611",
+  "nombre": "Joe Chappelle"
+},
+{
+  "_id": "dir_01612",
+  "nombre": "Mickey Liddell"
+},
+{
+  "_id": "dir_01613",
+  "nombre": "Fred Walton"
+},
+{
+  "_id": "dir_01614",
+  "nombre": "Steve Carver"
+},
+{
+  "_id": "dir_01615",
+  "nombre": "Gonzalo López-Gallego"
+},
+{
+  "_id": "dir_01616",
+  "nombre": "Christine Jeffs"
+},
+{
+  "_id": "dir_01617",
+  "nombre": "Don Coscarelli"
+},
+{
+  "_id": "dir_01618",
+  "nombre": "Michael Tiddes"
+},
+{
+  "_id": "dir_01619",
+  "nombre": "Bill Duke"
+},
+{
+  "_id": "dir_01620",
+  "nombre": "Frank Borzage"
+},
+{
+  "_id": "dir_01621",
+  "nombre": "Mamoru Hosoda"
+},
+{
+  "_id": "dir_01622",
+  "nombre": "Brian Dannelly"
+},
+{
+  "_id": "dir_01623",
+  "nombre": "Denys Arcand"
+},
+{
+  "_id": "dir_01624",
+  "nombre": "J.S. Cardone"
+},
+{
+  "_id": "dir_01625",
+  "nombre": "Jay Levey"
+},
+{
+  "_id": "dir_01626",
+  "nombre": "Nicholaus Goossen"
+},
+{
+  "_id": "dir_01627",
+  "nombre": "Scott Marshall"
+},
+{
+  "_id": "dir_01628",
+  "nombre": "Ronan Chapalain"
+},
+{
+  "_id": "dir_01629",
+  "nombre": "Xavier Beauvois"
+},
+{
+  "_id": "dir_01630",
+  "nombre": "Randall Miller"
+},
+{
+  "_id": "dir_01631",
+  "nombre": "Jerry Belson"
+},
+{
+  "_id": "dir_01632",
+  "nombre": "Dan Rush"
+},
+{
+  "_id": "dir_01633",
+  "nombre": "Michael Cuesta"
+},
+{
+  "_id": "dir_01634",
+  "nombre": "Fenton Bailey"
+},
+{
+  "_id": "dir_01635",
+  "nombre": "Jeremy Saulnier"
+},
+{
+  "_id": "dir_01636",
+  "nombre": "Billy Kent"
+},
+{
+  "_id": "dir_01637",
+  "nombre": "James Manera"
+},
+{
+  "_id": "dir_01638",
+  "nombre": "Feroz Abbas Khan"
+},
+{
+  "_id": "dir_01639",
+  "nombre": "Errol Morris"
+},
+{
+  "_id": "dir_01640",
+  "nombre": "Dennis Hopper"
+},
+{
+  "_id": "dir_01641",
+  "nombre": "Eli Craig"
+},
+{
+  "_id": "dir_01642",
+  "nombre": "Nicholas Fackler"
+},
+{
+  "_id": "dir_01643",
+  "nombre": "Richard Wallace"
+},
+{
+  "_id": "dir_01644",
+  "nombre": "Morgan J. Freeman"
+},
+{
+  "_id": "dir_01645",
+  "nombre": "Matthew Hastings"
+},
+{
+  "_id": "dir_01646",
+  "nombre": "Klaus Menzel"
+},
+{
+  "_id": "dir_01647",
+  "nombre": "Oren Peli"
+},
+{
+  "_id": "dir_01648",
+  "nombre": "Paul Andrew Williams"
+},
+{
+  "_id": "dir_01649",
+  "nombre": "William H. Macy"
+},
+{
+  "_id": "dir_01650",
+  "nombre": "Barrett Esposito"
+},
+{
+  "_id": "dir_01651",
+  "nombre": "Vicky Jewson"
+},
+{
+  "_id": "dir_01652",
+  "nombre": "Marcia Bennett"
+},
+{
+  "_id": "dir_01653",
+  "nombre": "Stanton Barrett"
+},
+{
+  "_id": "dir_01654",
+  "nombre": "Jiří Menzel"
+},
+{
+  "_id": "dir_01655",
+  "nombre": "Fatih Akin"
+},
+{
+  "_id": "dir_01656",
+  "nombre": "Nick Murphy "
+},
+{
+  "_id": "dir_01657",
+  "nombre": "Frank LaLoggia"
+},
+{
+  "_id": "dir_01658",
+  "nombre": "Jeremy Brock"
+},
+{
+  "_id": "dir_01659",
+  "nombre": "Scott Foley"
+},
+{
+  "_id": "dir_01660",
+  "nombre": "Christophe Ali"
+},
+{
+  "_id": "dir_01661",
+  "nombre": "Gabriela Tagliavini"
+},
+{
+  "_id": "dir_01662",
+  "nombre": "Shona Auerbach"
+},
+{
+  "_id": "dir_01663",
+  "nombre": "Leonard Farlinger"
+},
+{
+  "_id": "dir_01664",
+  "nombre": "Michel Leclerc"
+},
+{
+  "_id": "dir_01665",
+  "nombre": "Analeine Cal y Mayor"
+},
+{
+  "_id": "dir_01666",
+  "nombre": "Tom Kalin"
+},
+{
+  "_id": "dir_01667",
+  "nombre": "Robert Sarkies"
+},
+{
+  "_id": "dir_01668",
+  "nombre": "John Huston"
+},
+{
+  "_id": "dir_01669",
+  "nombre": "Walter Lang"
+},
+{
+  "_id": "dir_01670",
+  "nombre": "Carlos Saura"
+},
+{
+  "_id": "dir_01671",
+  "nombre": "Jon Erwin"
+},
+{
+  "_id": "dir_01672",
+  "nombre": "Beto Gómez"
+},
+{
+  "_id": "dir_01673",
+  "nombre": "Mike van Diem"
+},
+{
+  "_id": "dir_01674",
+  "nombre": "Jonas Åkerlund"
+},
+{
+  "_id": "dir_01675",
+  "nombre": "Todd Solondz"
+},
+{
+  "_id": "dir_01676",
+  "nombre": "René Féret"
+},
+{
+  "_id": "dir_01677",
+  "nombre": "Barry Skolnick"
+},
+{
+  "_id": "dir_01678",
+  "nombre": "Johnnie To"
+},
+{
+  "_id": "dir_01679",
+  "nombre": "Mateo Gil"
+},
+{
+  "_id": "dir_01680",
+  "nombre": "Lukas Moodysson"
+},
+{
+  "_id": "dir_01681",
+  "nombre": "Agnieszka Wojtowicz-Vosloo"
+},
+{
+  "_id": "dir_01682",
+  "nombre": "Kabir Sadanand"
+},
+{
+  "_id": "dir_01683",
+  "nombre": "Peter DeLuise"
+},
+{
+  "_id": "dir_01684",
+  "nombre": "Raja Menon"
+},
+{
+  "_id": "dir_01685",
+  "nombre": "Kevin Sullivan"
+},
+{
+  "_id": "dir_01686",
+  "nombre": "Nick Love"
+},
+{
+  "_id": "dir_01687",
+  "nombre": "Ivan Engler"
+},
+{
+  "_id": "dir_01688",
+  "nombre": "Cecil B. DeMille"
+},
+{
+  "_id": "dir_01689",
+  "nombre": "Henry Hobson"
+},
+{
+  "_id": "dir_01690",
+  "nombre": "Mike Figgis"
+},
+{
+  "_id": "dir_01691",
+  "nombre": "Duane Journey"
+},
+{
+  "_id": "dir_01692",
+  "nombre": "Billy Wilder"
+},
+{
+  "_id": "dir_01693",
+  "nombre": "Lisa Cholodenko"
+},
+{
+  "_id": "dir_01694",
+  "nombre": "John Sturges"
+},
+{
+  "_id": "dir_01695",
+  "nombre": "William Arntz"
+},
+{
+  "_id": "dir_01696",
+  "nombre": "Ed Gass-Donnelly"
+},
+{
+  "_id": "dir_01697",
+  "nombre": "DJ Pooh"
+},
+{
+  "_id": "dir_01698",
+  "nombre": "James Melkonian"
+},
+{
+  "_id": "dir_01699",
+  "nombre": "Roger Avary"
+},
+{
+  "_id": "dir_01700",
+  "nombre": "Allison Anders"
+},
+{
+  "_id": "dir_01701",
+  "nombre": "Rick de Oliveira"
+},
+{
+  "_id": "dir_01702",
+  "nombre": "Jeff Franklin"
+},
+{
+  "_id": "dir_01703",
+  "nombre": "Mike Mills"
+},
+{
+  "_id": "dir_01704",
+  "nombre": "Dave McKean"
+},
+{
+  "_id": "dir_01705",
+  "nombre": "Ron Fricke"
+},
+{
+  "_id": "dir_01706",
+  "nombre": "Ruggero Deodato"
+},
+{
+  "_id": "dir_01707",
+  "nombre": "Gavin Wiesen"
+},
+{
+  "_id": "dir_01708",
+  "nombre": "Mora Stephens"
+},
+{
+  "_id": "dir_01709",
+  "nombre": "Mars Callahan"
+},
+{
+  "_id": "dir_01710",
+  "nombre": "Leos Carax"
+},
+{
+  "_id": "dir_01711",
+  "nombre": "Stefan Schwartz"
+},
+{
+  "_id": "dir_01712",
+  "nombre": "Robert Lee King"
+},
+{
+  "_id": "dir_01713",
+  "nombre": "Jorge Ramírez Suárez"
+},
+{
+  "_id": "dir_01714",
+  "nombre": "Dan Ireland"
+},
+{
+  "_id": "dir_01715",
+  "nombre": "Fernando León de Aranoa"
+},
+{
+  "_id": "dir_01716",
+  "nombre": "Jim Mickle"
+},
+{
+  "_id": "dir_01717",
+  "nombre": "Karim Aïnouz"
+},
+{
+  "_id": "dir_01718",
+  "nombre": "Sam Levinson"
+},
+{
+  "_id": "dir_01719",
+  "nombre": "Aleksandr Veledinskiy"
+},
+{
+  "_id": "dir_01720",
+  "nombre": "Peter H. Hunt"
+},
+{
+  "_id": "dir_01721",
+  "nombre": "Ruba Nadda"
+},
+{
+  "_id": "dir_01722",
+  "nombre": "James Whale"
+},
+{
+  "_id": "dir_01723",
+  "nombre": "Edward Burns"
+},
+{
+  "_id": "dir_01724",
+  "nombre": "Sean Byrne"
+},
+{
+  "_id": "dir_01725",
+  "nombre": "Mark Griffiths"
+},
+{
+  "_id": "dir_01726",
+  "nombre": "Bruce MacDonald"
+},
+{
+  "_id": "dir_01727",
+  "nombre": "Victor Fleming"
+},
+{
+  "_id": "dir_01728",
+  "nombre": "Richard Raymond"
+},
+{
+  "_id": "dir_01729",
+  "nombre": "George Sidney"
+},
+{
+  "_id": "dir_01730",
+  "nombre": "Chris Morris"
+},
+{
+  "_id": "dir_01731",
+  "nombre": "Andrucha Waddington"
+},
+{
+  "_id": "dir_01732",
+  "nombre": "Peter Stebbings"
+},
+{
+  "_id": "dir_01733",
+  "nombre": "Vincente Minnelli"
+},
+{
+  "_id": "dir_01734",
+  "nombre": "Dagur Kári"
+},
+{
+  "_id": "dir_01735",
+  "nombre": "Kevin Carraway"
+},
+{
+  "_id": "dir_01736",
+  "nombre": "Michael Gornick"
+},
+{
+  "_id": "dir_01737",
+  "nombre": "Richard Brooks"
+},
+{
+  "_id": "dir_01738",
+  "nombre": "Robert Eggers"
+},
+{
+  "_id": "dir_01739",
+  "nombre": "Michael Martin"
+},
+{
+  "_id": "dir_01740",
+  "nombre": "Gideon Raff"
+},
+{
+  "_id": "dir_01741",
+  "nombre": "Louis C.K."
+},
+{
+  "_id": "dir_01742",
+  "nombre": "Anthony C. Ferrante"
+},
+{
+  "_id": "dir_01743",
+  "nombre": "Salvador Carrasco"
+},
+{
+  "_id": "dir_01744",
+  "nombre": "André Øvredal"
+},
+{
+  "_id": "dir_01745",
+  "nombre": "Robert Cary"
+},
+{
+  "_id": "dir_01746",
+  "nombre": "Adam Rapp"
+},
+{
+  "_id": "dir_01747",
+  "nombre": "Warren P. Sonoda"
+},
+{
+  "_id": "dir_01748",
+  "nombre": "Amanda Gusack"
+},
+{
+  "_id": "dir_01749",
+  "nombre": "Avi Nesher"
+},
+{
+  "_id": "dir_01750",
+  "nombre": "Charles Adelman"
+},
+{
+  "_id": "dir_01751",
+  "nombre": "Jay Oliva"
+},
+{
+  "_id": "dir_01752",
+  "nombre": "Charles Ferguson"
+},
+{
+  "_id": "dir_01753",
+  "nombre": "Mark Young"
+},
+{
+  "_id": "dir_01754",
+  "nombre": "Daniel Petrie, Jr."
+},
+{
+  "_id": "dir_01755",
+  "nombre": "Antonio Simoncini"
+},
+{
+  "_id": "dir_01756",
+  "nombre": "Luc Jacquet"
+},
+{
+  "_id": "dir_01757",
+  "nombre": "Eldar Rapaport"
+},
+{
+  "_id": "dir_01758",
+  "nombre": "Clark Gregg"
+},
+{
+  "_id": "dir_01759",
+  "nombre": "Damien Chazelle"
+},
+{
+  "_id": "dir_01760",
+  "nombre": "Justin Kerrigan"
+},
+{
+  "_id": "dir_01761",
+  "nombre": "Nathan Frankowski"
+},
+{
+  "_id": "dir_01762",
+  "nombre": "Karen Moncrieff"
+},
+{
+  "_id": "dir_01763",
+  "nombre": "Jonathan Silverman"
+},
+{
+  "_id": "dir_01764",
+  "nombre": "Eric Styles"
+},
+{
+  "_id": "dir_01765",
+  "nombre": "Laurent Cantet"
+},
+{
+  "_id": "dir_01766",
+  "nombre": "John Ford"
+},
+{
+  "_id": "dir_01767",
+  "nombre": "Max Mayer"
+},
+{
+  "_id": "dir_01768",
+  "nombre": "Joshua Marston"
+},
+{
+  "_id": "dir_01769",
+  "nombre": "John Gulager"
+},
+{
+  "_id": "dir_01770",
+  "nombre": "Brandon Cronenberg"
+},
+{
+  "_id": "dir_01771",
+  "nombre": "Frank Capra"
+},
+{
+  "_id": "dir_01772",
+  "nombre": "Tod Williams"
+},
+{
+  "_id": "dir_01773",
+  "nombre": "Jack Sholder"
+},
+{
+  "_id": "dir_01774",
+  "nombre": "Ted Post"
+},
+{
+  "_id": "dir_01775",
+  "nombre": "Michael Haigney"
+},
+{
+  "_id": "dir_01776",
+  "nombre": "Tom McLoughlin"
+},
+{
+  "_id": "dir_01777",
+  "nombre": "Adam Marcus"
+},
+{
+  "_id": "dir_01778",
+  "nombre": "John Maclean"
+},
+{
+  "_id": "dir_01779",
+  "nombre": "Benny Boom"
+},
+{
+  "_id": "dir_01780",
+  "nombre": "Howard Hawks"
+},
+{
+  "_id": "dir_01781",
+  "nombre": "Nnegest Likké"
+},
+{
+  "_id": "dir_01782",
+  "nombre": "Christopher Leitch"
+},
+{
+  "_id": "dir_01783",
+  "nombre": "Patricia Cardoso"
+},
+{
+  "_id": "dir_01784",
+  "nombre": "Damien O'Donnell"
+},
+{
+  "_id": "dir_01785",
+  "nombre": "Peter M. Cohen"
+},
+{
+  "_id": "dir_01786",
+  "nombre": "Mel Stuart"
+},
+{
+  "_id": "dir_01787",
+  "nombre": "Anthony Hickox"
+},
+{
+  "_id": "dir_01788",
+  "nombre": "Tom Schulman"
+},
+{
+  "_id": "dir_01789",
+  "nombre": "Jill Sprecher"
+},
+{
+  "_id": "dir_01790",
+  "nombre": "Darren Stein"
+},
+{
+  "_id": "dir_01791",
+  "nombre": "David Nixon"
+},
+{
+  "_id": "dir_01792",
+  "nombre": "Jason Eisener"
+},
+{
+  "_id": "dir_01793",
+  "nombre": "Enrique Begné"
+},
+{
+  "_id": "dir_01794",
+  "nombre": "Matthew Bright"
+},
+{
+  "_id": "dir_01795",
+  "nombre": "Michael Landon Jr."
+},
+{
+  "_id": "dir_01796",
+  "nombre": "Andrea Arnold"
+},
+{
+  "_id": "dir_01797",
+  "nombre": "Whit Stillman"
+},
+{
+  "_id": "dir_01798",
+  "nombre": "Leslye Headland"
+},
+{
+  "_id": "dir_01799",
+  "nombre": "Bobby Roth"
+},
+{
+  "_id": "dir_01800",
+  "nombre": "Tim Heidecker"
+},
+{
+  "_id": "dir_01801",
+  "nombre": "Michael Worth"
+},
+{
+  "_id": "dir_01802",
+  "nombre": "Deon Taylor"
+},
+{
+  "_id": "dir_01803",
+  "nombre": "Jason Alexander"
+},
+{
+  "_id": "dir_01804",
+  "nombre": "Conor McPherson"
+},
+{
+  "_id": "dir_01805",
+  "nombre": "Will Canon"
+},
+{
+  "_id": "dir_01806",
+  "nombre": "Philip Zlotorynski"
+},
+{
+  "_id": "dir_01807",
+  "nombre": "Lance Kawas"
+},
+{
+  "_id": "dir_01808",
+  "nombre": "Francesca Gregorini"
+},
+{
+  "_id": "dir_01809",
+  "nombre": "Márcio Garcia"
+},
+{
+  "_id": "dir_01810",
+  "nombre": "Craig Moss"
+},
+{
+  "_id": "dir_01811",
+  "nombre": "Michael Jai White"
+},
+{
+  "_id": "dir_01812",
+  "nombre": "Paolo Monico"
+},
+{
+  "_id": "dir_01813",
+  "nombre": "Youssef Delara"
+},
+{
+  "_id": "dir_01814",
+  "nombre": "Darin Scott"
+},
+{
+  "_id": "dir_01815",
+  "nombre": "Christian Sesma"
+},
+{
+  "_id": "dir_01816",
+  "nombre": "Monte Hellman"
+},
+{
+  "_id": "dir_01817",
+  "nombre": "Brian Caunter"
+},
+{
+  "_id": "dir_01818",
+  "nombre": "Chris D'Arienzo"
+},
+{
+  "_id": "dir_01819",
+  "nombre": "Isaac Florentine"
+},
+{
+  "_id": "dir_01820",
+  "nombre": "Heidi Ewing"
+},
+{
+  "_id": "dir_01821",
+  "nombre": "Leon Ford"
+},
+{
+  "_id": "dir_01822",
+  "nombre": "Hank Braxtan"
+},
+{
+  "_id": "dir_01823",
+  "nombre": "John Carl Buechler"
+},
+{
+  "_id": "dir_01824",
+  "nombre": "Rajkumar Hirani"
+},
+{
+  "_id": "dir_01825",
+  "nombre": "Victor Nunez"
+},
+{
+  "_id": "dir_01826",
+  "nombre": "Rohit Jugraj"
+},
+{
+  "_id": "dir_01827",
+  "nombre": "Kresten Vestbjerg Andersen"
+},
+{
+  "_id": "dir_01828",
+  "nombre": "Alex van Warmerdam"
+},
+{
+  "_id": "dir_01829",
+  "nombre": "Paweł Pawlikowski"
+},
+{
+  "_id": "dir_01830",
+  "nombre": "Frank Sebastiano"
+},
+{
+  "_id": "dir_01831",
+  "nombre": "Stacy Peralta"
+},
+{
+  "_id": "dir_01832",
+  "nombre": "Nacho Vigalondo"
+},
+{
+  "_id": "dir_01833",
+  "nombre": "Ning Hao"
+},
+{
+  "_id": "dir_01834",
+  "nombre": "Tony Giglio"
+},
+{
+  "_id": "dir_01835",
+  "nombre": "Stanley Donen"
+},
+{
+  "_id": "dir_01836",
+  "nombre": "Joe Cross"
+},
+{
+  "_id": "dir_01837",
+  "nombre": "John Sullivan"
+},
+{
+  "_id": "dir_01838",
+  "nombre": "Tommy Lee Wallace"
+},
+{
+  "_id": "dir_01839",
+  "nombre": "Don Taylor"
+},
+{
+  "_id": "dir_01840",
+  "nombre": "Leslie Small"
+},
+{
+  "_id": "dir_01841",
+  "nombre": "Éric Tessier"
+},
+{
+  "_id": "dir_01842",
+  "nombre": "Alison Maclean"
+},
+{
+  "_id": "dir_01843",
+  "nombre": "Alice Wu"
+},
+{
+  "_id": "dir_01844",
+  "nombre": "Sarah Gavron"
+},
+{
+  "_id": "dir_01845",
+  "nombre": "James Ponsoldt"
+},
+{
+  "_id": "dir_01846",
+  "nombre": "Joshua Tickell"
+},
+{
+  "_id": "dir_01847",
+  "nombre": "Tim Boxell"
+},
+{
+  "_id": "dir_01848",
+  "nombre": "Michael D. Sellers"
+},
+{
+  "_id": "dir_01849",
+  "nombre": "Reed Cowan"
+},
+{
+  "_id": "dir_01850",
+  "nombre": "James Dodson"
+},
+{
+  "_id": "dir_01851",
+  "nombre": "Alex Rivera"
+},
+{
+  "_id": "dir_01852",
+  "nombre": "John Murlowski"
+},
+{
+  "_id": "dir_01853",
+  "nombre": "Benni Diez"
+},
+{
+  "_id": "dir_01854",
+  "nombre": "Danny Perez"
+},
+{
+  "_id": "dir_01855",
+  "nombre": "Robby Henson"
+},
+{
+  "_id": "dir_01856",
+  "nombre": "Zackary Adler"
+},
+{
+  "_id": "dir_01857",
+  "nombre": "Dominic Burns"
+},
+{
+  "_id": "dir_01858",
+  "nombre": "Carmen Marron"
+},
+{
+  "_id": "dir_01859",
+  "nombre": "Jason Stone"
+},
+{
+  "_id": "dir_01860",
+  "nombre": "Jerry Rees"
+},
+{
+  "_id": "dir_01861",
+  "nombre": "David Hand"
+},
+{
+  "_id": "dir_01862",
+  "nombre": "Jaco Booyens"
+},
+{
+  "_id": "dir_01863",
+  "nombre": "Danny Steinmann"
+},
+{
+  "_id": "dir_01864",
+  "nombre": "Jon Gunn"
+},
+{
+  "_id": "dir_01865",
+  "nombre": "Hayley Cloake"
+},
+{
+  "_id": "dir_01866",
+  "nombre": "Tay Garnett"
+},
+{
+  "_id": "dir_01867",
+  "nombre": "Shyam Madiraju"
+},
+{
+  "_id": "dir_01868",
+  "nombre": "Harmage Singh Kalirai"
+},
+{
+  "_id": "dir_01869",
+  "nombre": "Rita Merson"
+},
+{
+  "_id": "dir_01870",
+  "nombre": "William Wyler"
+},
+{
+  "_id": "dir_01871",
+  "nombre": "Larry Clark"
+},
+{
+  "_id": "dir_01872",
+  "nombre": "Petter Næss"
+},
+{
+  "_id": "dir_01873",
+  "nombre": "Robert Fontaine"
+},
+{
+  "_id": "dir_01874",
+  "nombre": "Neil Mcenery-West"
+},
+{
+  "_id": "dir_01875",
+  "nombre": "Anthony O'Brien"
+},
+{
+  "_id": "dir_01876",
+  "nombre": "Lloyd Kaufman"
+},
+{
+  "_id": "dir_01877",
+  "nombre": "David Robert Mitchell"
+},
+{
+  "_id": "dir_01878",
+  "nombre": "Robert Mulligan"
+},
+{
+  "_id": "dir_01879",
+  "nombre": "Liu Chia-Liang"
+},
+{
+  "_id": "dir_01880",
+  "nombre": "Chris Kentis"
+},
+{
+  "_id": "dir_01881",
+  "nombre": "Alex Kendrick"
+},
+{
+  "_id": "dir_01882",
+  "nombre": "Robert Rossen"
+},
+{
+  "_id": "dir_01883",
+  "nombre": "Jack Conway"
+},
+{
+  "_id": "dir_01884",
+  "nombre": "Sylvain Chomet"
+},
+{
+  "_id": "dir_01885",
+  "nombre": "Chris Eyre"
+},
+{
+  "_id": "dir_01886",
+  "nombre": "Elia Kazan"
+},
+{
+  "_id": "dir_01887",
+  "nombre": "Debra Granik"
+},
+{
+  "_id": "dir_01888",
+  "nombre": "Henry King"
+},
+{
+  "_id": "dir_01889",
+  "nombre": "Miranda July"
+},
+{
+  "_id": "dir_01890",
+  "nombre": "Max Joseph"
+},
+{
+  "_id": "dir_01891",
+  "nombre": "Jim Jarmusch"
+},
+{
+  "_id": "dir_01892",
+  "nombre": "Kevin Tenney"
+},
+{
+  "_id": "dir_01893",
+  "nombre": "Ari Folman"
+},
+{
+  "_id": "dir_01894",
+  "nombre": "Marielle Heller"
+},
+{
+  "_id": "dir_01895",
+  "nombre": "David Sington"
+},
+{
+  "_id": "dir_01896",
+  "nombre": "Kelly Reichardt"
+},
+{
+  "_id": "dir_01897",
+  "nombre": "Bob Giraldi"
+},
+{
+  "_id": "dir_01898",
+  "nombre": "Huck Botko"
+},
+{
+  "_id": "dir_01899",
+  "nombre": "David Duchovny"
+},
+{
+  "_id": "dir_01900",
+  "nombre": "Mitchell Lichtenstein"
+},
+{
+  "_id": "dir_01901",
+  "nombre": "Lance Mungia"
+},
+{
+  "_id": "dir_01902",
+  "nombre": "Hue Rhodes"
+},
+{
+  "_id": "dir_01903",
+  "nombre": "Danny Provenzano"
+},
+{
+  "_id": "dir_01904",
+  "nombre": "Bill Muir"
+},
+{
+  "_id": "dir_01905",
+  "nombre": "Noah Buschel"
+},
+{
+  "_id": "dir_01906",
+  "nombre": "Brian Yuzna"
+},
+{
+  "_id": "dir_01907",
+  "nombre": "Hunter Richards"
+},
+{
+  "_id": "dir_01908",
+  "nombre": "Laurie Collyer"
+},
+{
+  "_id": "dir_01909",
+  "nombre": "Aaron Hann"
+},
+{
+  "_id": "dir_01910",
+  "nombre": "Phil Claydon"
+},
+{
+  "_id": "dir_01911",
+  "nombre": "Ralph Ziman"
+},
+{
+  "_id": "dir_01912",
+  "nombre": "John Simpson"
+},
+{
+  "_id": "dir_01913",
+  "nombre": "Colin Minihan"
+},
+{
+  "_id": "dir_01914",
+  "nombre": "Conor McMahon"
+},
+{
+  "_id": "dir_01915",
+  "nombre": "Chris Shadley"
+},
+{
+  "_id": "dir_01916",
+  "nombre": "Simon Napier-Bell"
+},
+{
+  "_id": "dir_01917",
+  "nombre": "Simon Yin"
+},
+{
+  "_id": "dir_01918",
+  "nombre": "Jeff Crook"
+},
+{
+  "_id": "dir_01919",
+  "nombre": "Orson Welles"
+},
+{
+  "_id": "dir_01920",
+  "nombre": "Dave Payne"
+},
+{
+  "_id": "dir_01921",
+  "nombre": "Brad Copeland"
+},
+{
+  "_id": "dir_01922",
+  "nombre": "Paul Bunnell"
+},
+{
+  "_id": "dir_01923",
+  "nombre": "Phil Morrison"
+},
+{
+  "_id": "dir_01924",
+  "nombre": "Harald Reinl"
+},
+{
+  "_id": "dir_01925",
+  "nombre": "Tanner Beard"
+},
+{
+  "_id": "dir_01926",
+  "nombre": "Scott Dow"
+},
+{
+  "_id": "dir_01927",
+  "nombre": "Derick Martini"
+},
+{
+  "_id": "dir_01928",
+  "nombre": "Jerry Dugan"
+},
+{
+  "_id": "dir_01929",
+  "nombre": "Tim Hunter"
+},
+{
+  "_id": "dir_01930",
+  "nombre": "Richard Ayoade"
+},
+{
+  "_id": "dir_01931",
+  "nombre": "Jehane Noujaim"
+},
+{
+  "_id": "dir_01932",
+  "nombre": "Jean-Marc Barr"
+},
+{
+  "_id": "dir_01933",
+  "nombre": "Remo D'Souza"
+},
+{
+  "_id": "dir_01934",
+  "nombre": "John Laing"
+},
+{
+  "_id": "dir_01935",
+  "nombre": "Jamal Hill"
+},
+{
+  "_id": "dir_01936",
+  "nombre": "Daniel Stamm"
+},
+{
+  "_id": "dir_01937",
+  "nombre": "Carlos Carrera"
+},
+{
+  "_id": "dir_01938",
+  "nombre": "Benh Zeitlin"
+},
+{
+  "_id": "dir_01939",
+  "nombre": "J. Lee Thompson"
+},
+{
+  "_id": "dir_01940",
+  "nombre": "Maggie Greenwald"
+},
+{
+  "_id": "dir_01941",
+  "nombre": "Vera Farmiga"
+},
+{
+  "_id": "dir_01942",
+  "nombre": "Vijay Chandar"
+},
+{
+  "_id": "dir_01943",
+  "nombre": "Jonathan Wacks"
+},
+{
+  "_id": "dir_01944",
+  "nombre": "Khyentse Norbu"
+},
+{
+  "_id": "dir_01945",
+  "nombre": "Tony Krantz"
+},
+{
+  "_id": "dir_01946",
+  "nombre": "Mitchell Altieri"
+},
+{
+  "_id": "dir_01947",
+  "nombre": "W.D. Hogan"
+},
+{
+  "_id": "dir_01948",
+  "nombre": "Corey Grant"
+},
+{
+  "_id": "dir_01949",
+  "nombre": "Lucky McKee"
+},
+{
+  "_id": "dir_01950",
+  "nombre": "Richard Boddington"
+},
+{
+  "_id": "dir_01951",
+  "nombre": "Steven R. Monroe"
+},
+{
+  "_id": "dir_01952",
+  "nombre": "Mark Illsley"
+},
+{
+  "_id": "dir_01953",
+  "nombre": "Ritesh Batra"
+},
+{
+  "_id": "dir_01954",
+  "nombre": "Sally Potter"
+},
+{
+  "_id": "dir_01955",
+  "nombre": "Brad J. Silverman"
+},
+{
+  "_id": "dir_01956",
+  "nombre": "Dave Meyers"
+},
+{
+  "_id": "dir_01957",
+  "nombre": "David M. Matthews"
+},
+{
+  "_id": "dir_01958",
+  "nombre": "Nadine Labaki"
+},
+{
+  "_id": "dir_01959",
+  "nombre": "Lluís Quílez"
+},
+{
+  "_id": "dir_01960",
+  "nombre": "Eytan Fox"
+},
+{
+  "_id": "dir_01961",
+  "nombre": "Romesh Sharma"
+},
+{
+  "_id": "dir_01962",
+  "nombre": "François Truffaut"
+},
+{
+  "_id": "dir_01963",
+  "nombre": "Adam Goldberg"
+},
+{
+  "_id": "dir_01964",
+  "nombre": "Travis Zariwny"
+},
+{
+  "_id": "dir_01965",
+  "nombre": "Adrienne Shelly"
+},
+{
+  "_id": "dir_01966",
+  "nombre": "Newt Arnold"
+},
+{
+  "_id": "dir_01967",
+  "nombre": "Alex Cox"
+},
+{
+  "_id": "dir_01968",
+  "nombre": "Fabián Bielinsky"
+},
+{
+  "_id": "dir_01969",
+  "nombre": "Dror Moreh"
+},
+{
+  "_id": "dir_01970",
+  "nombre": "Rebecca Miller"
+},
+{
+  "_id": "dir_01971",
+  "nombre": "Maggie Carey"
+},
+{
+  "_id": "dir_01972",
+  "nombre": "Henry Bean"
+},
+{
+  "_id": "dir_01973",
+  "nombre": "Simeon Rice"
+},
+{
+  "_id": "dir_01974",
+  "nombre": "Jeff Garlin"
+},
+{
+  "_id": "dir_01975",
+  "nombre": "Qasim Basir"
+},
+{
+  "_id": "dir_01976",
+  "nombre": "Adam Green"
+},
+{
+  "_id": "dir_01977",
+  "nombre": "Charlie Chaplin"
+},
+{
+  "_id": "dir_01978",
+  "nombre": "Pete Jones"
+},
+{
+  "_id": "dir_01979",
+  "nombre": "Bruce Campbell"
+},
+{
+  "_id": "dir_01980",
+  "nombre": "Adam Carolla"
+},
+{
+  "_id": "dir_01981",
+  "nombre": "Bruce McDonald"
+},
+{
+  "_id": "dir_01982",
+  "nombre": "James Mottern"
+},
+{
+  "_id": "dir_01983",
+  "nombre": "Gerard Johnstone"
+},
+{
+  "_id": "dir_01984",
+  "nombre": "Robert Greenwald"
+},
+{
+  "_id": "dir_01985",
+  "nombre": "David Ray"
+},
+{
+  "_id": "dir_01986",
+  "nombre": "David Rodriguez"
+},
+{
+  "_id": "dir_01987",
+  "nombre": "Nae Caranfil"
+},
+{
+  "_id": "dir_01988",
+  "nombre": "David Winning"
+},
+{
+  "_id": "dir_01989",
+  "nombre": "Frank Lotito"
+},
+{
+  "_id": "dir_01990",
+  "nombre": "Timothy Woodward Jr."
+},
+{
+  "_id": "dir_01991",
+  "nombre": "Tara Subkoff"
+},
+{
+  "_id": "dir_01992",
+  "nombre": "Russell Friedenberg"
+},
+{
+  "_id": "dir_01993",
+  "nombre": "Lucrecia Martel"
+},
+{
+  "_id": "dir_01994",
+  "nombre": "Edward Dmytryk"
+},
+{
+  "_id": "dir_01995",
+  "nombre": "Zak Penn"
+},
+{
+  "_id": "dir_01996",
+  "nombre": "Alex Ranarivelo"
+},
+{
+  "_id": "dir_01997",
+  "nombre": "Mathieu Amalric"
+},
+{
+  "_id": "dir_01998",
+  "nombre": "David Worth"
+},
+{
+  "_id": "dir_01999",
+  "nombre": "Leslie H. Martinson"
+},
+{
+  "_id": "dir_02000",
+  "nombre": "Robert M. Young"
+},
+{
+  "_id": "dir_02001",
+  "nombre": "Steve Buscemi"
+},
+{
+  "_id": "dir_02002",
+  "nombre": "Ham Tran"
+},
+{
+  "_id": "dir_02003",
+  "nombre": "Rich Cowan"
+},
+{
+  "_id": "dir_02004",
+  "nombre": "Boris Rodriguez"
+},
+{
+  "_id": "dir_02005",
+  "nombre": "Sadyk Sher-Niyaz"
+},
+{
+  "_id": "dir_02006",
+  "nombre": "Paul Donovan"
+},
+{
+  "_id": "dir_02007",
+  "nombre": "Jonathan Kesselman"
+},
+{
+  "_id": "dir_02008",
+  "nombre": "Arjun Sablok"
+},
+{
+  "_id": "dir_02009",
+  "nombre": "Tyler Oliver"
+},
+{
+  "_id": "dir_02010",
+  "nombre": "Douglas Cheek"
+},
+{
+  "_id": "dir_02011",
+  "nombre": "Michael D. Olmos"
+},
+{
+  "_id": "dir_02012",
+  "nombre": "Deryck Broom"
+},
+{
+  "_id": "dir_02013",
+  "nombre": "Henry Hathaway"
+},
+{
+  "_id": "dir_02014",
+  "nombre": "Giovanni Zelko"
+},
+{
+  "_id": "dir_02015",
+  "nombre": "Claudia Sainte-Luce"
+},
+{
+  "_id": "dir_02016",
+  "nombre": "Jamie Babbit"
+},
+{
+  "_id": "dir_02017",
+  "nombre": "David Boyd"
+},
+{
+  "_id": "dir_02018",
+  "nombre": "Anna Muylaert"
+},
+{
+  "_id": "dir_02019",
+  "nombre": "Steve Taylor"
+},
+{
+  "_id": "dir_02020",
+  "nombre": "James David Pasternak"
+},
+{
+  "_id": "dir_02021",
+  "nombre": "Laurent Bouhnik"
+},
+{
+  "_id": "dir_02022",
+  "nombre": "Tom Sanchez"
+},
+{
+  "_id": "dir_02023",
+  "nombre": "David Caffrey"
+},
+{
+  "_id": "dir_02024",
+  "nombre": "Adam Jay Epstein"
+},
+{
+  "_id": "dir_02025",
+  "nombre": "Justin Thomas Ostensen"
+},
+{
+  "_id": "dir_02026",
+  "nombre": "Ossie Davis"
+},
+{
+  "_id": "dir_02027",
+  "nombre": "Jay Alaimo"
+},
+{
+  "_id": "dir_02028",
+  "nombre": "Dylan Bank"
+},
+{
+  "_id": "dir_02029",
+  "nombre": "Rob McKittrick"
+},
+{
+  "_id": "dir_02030",
+  "nombre": "Jeff Burr"
+},
+{
+  "_id": "dir_02031",
+  "nombre": "Guy Maddin"
+},
+{
+  "_id": "dir_02032",
+  "nombre": "Regardt van den Bergh"
+},
+{
+  "_id": "dir_02033",
+  "nombre": "Panos Cosmatos"
+},
+{
+  "_id": "dir_02034",
+  "nombre": "Gareth Evans"
+},
+{
+  "_id": "dir_02035",
+  "nombre": "Matthew R. Anderson"
+},
+{
+  "_id": "dir_02036",
+  "nombre": "Joe Marino"
+},
+{
+  "_id": "dir_02037",
+  "nombre": "Joel Anderson"
+},
+{
+  "_id": "dir_02038",
+  "nombre": "Shimit Amin"
+},
+{
+  "_id": "dir_02039",
+  "nombre": "Douglas Trumbull"
+},
+{
+  "_id": "dir_02040",
+  "nombre": "Mona Lerche"
+},
+{
+  "_id": "dir_02041",
+  "nombre": "Levan Gabriadze"
+},
+{
+  "_id": "dir_02042",
+  "nombre": "Bradley Parker"
+},
+{
+  "_id": "dir_02043",
+  "nombre": "Clive Barker"
+},
+{
+  "_id": "dir_02044",
+  "nombre": "Harold Cronk"
+},
+{
+  "_id": "dir_02045",
+  "nombre": "Takao Okawara"
+},
+{
+  "_id": "dir_02046",
+  "nombre": "Duncan Tucker"
+},
+{
+  "_id": "dir_02047",
+  "nombre": "Russ Meyer"
+},
+{
+  "_id": "dir_02048",
+  "nombre": "Robert D. Webb"
+},
+{
+  "_id": "dir_02049",
+  "nombre": "Allan Dwan"
+},
+{
+  "_id": "dir_02050",
+  "nombre": "Andrew Steggall"
+},
+{
+  "_id": "dir_02051",
+  "nombre": "Ben Lewin"
+},
+{
+  "_id": "dir_02052",
+  "nombre": "Robert Kenner"
+},
+{
+  "_id": "dir_02053",
+  "nombre": "Andrew Erwin"
+},
+{
+  "_id": "dir_02054",
+  "nombre": "Craig Johnson"
+},
+{
+  "_id": "dir_02055",
+  "nombre": "Sean Durkin"
+},
+{
+  "_id": "dir_02056",
+  "nombre": "Gillian Robespierre"
+},
+{
+  "_id": "dir_02057",
+  "nombre": "Courtney Hunt"
+},
+{
+  "_id": "dir_02058",
+  "nombre": "Morgan Neville"
+},
+{
+  "_id": "dir_02059",
+  "nombre": "Chris Paine"
+},
+{
+  "_id": "dir_02060",
+  "nombre": "Greg Berlanti"
+},
+{
+  "_id": "dir_02061",
+  "nombre": "Marc Levin"
+},
+{
+  "_id": "dir_02062",
+  "nombre": "Richard Dutcher"
+},
+{
+  "_id": "dir_02063",
+  "nombre": "Khalid Mohammed"
+},
+{
+  "_id": "dir_02064",
+  "nombre": "Gia Coppola"
+},
+{
+  "_id": "dir_02065",
+  "nombre": "Scandar Copti"
+},
+{
+  "_id": "dir_02066",
+  "nombre": "Goran Dukic"
+},
+{
+  "_id": "dir_02067",
+  "nombre": "Mike Cahill"
+},
+{
+  "_id": "dir_02068",
+  "nombre": "Kyle Rankin"
+},
+{
+  "_id": "dir_02069",
+  "nombre": "Joshua Oppenheimer"
+},
+{
+  "_id": "dir_02070",
+  "nombre": "Alex Gibney"
+},
+{
+  "_id": "dir_02071",
+  "nombre": "Paul Crowder"
+},
+{
+  "_id": "dir_02072",
+  "nombre": "Rohit Jagessar"
+},
+{
+  "_id": "dir_02073",
+  "nombre": "Anthony Powell"
+},
+{
+  "_id": "dir_02074",
+  "nombre": "Kief Davidson"
+},
+{
+  "_id": "dir_02075",
+  "nombre": "Johnny Remo"
+},
+{
+  "_id": "dir_02076",
+  "nombre": "Vivek Agnihotri"
+},
+{
+  "_id": "dir_02077",
+  "nombre": "Ti West"
+},
+{
+  "_id": "dir_02078",
+  "nombre": "Nick Tomnay"
+},
+{
+  "_id": "dir_02079",
+  "nombre": "Nickolas Perry"
+},
+{
+  "_id": "dir_02080",
+  "nombre": "Dan Zukovic"
+},
+{
+  "_id": "dir_02081",
+  "nombre": "Becky Smith"
+},
+{
+  "_id": "dir_02082",
+  "nombre": "Eric Nicholas"
+},
+{
+  "_id": "dir_02083",
+  "nombre": "Benjamin Dickinson"
+},
+{
+  "_id": "dir_02084",
+  "nombre": "Hal Haberman"
+},
+{
+  "_id": "dir_02085",
+  "nombre": "Frank Whaley"
+},
+{
+  "_id": "dir_02086",
+  "nombre": "Amat Escalante"
+},
+{
+  "_id": "dir_02087",
+  "nombre": "Katherine Brooks"
+},
+{
+  "_id": "dir_02088",
+  "nombre": "David Cross"
+},
+{
+  "_id": "dir_02089",
+  "nombre": "Randall Rubin"
+},
+{
+  "_id": "dir_02090",
+  "nombre": "Robert Bennett"
+},
+{
+  "_id": "dir_02091",
+  "nombre": "Mary Pat Kelly"
+},
+{
+  "_id": "dir_02092",
+  "nombre": "Lori Petty"
+},
+{
+  "_id": "dir_02093",
+  "nombre": "Charlie Levi"
+},
+{
+  "_id": "dir_02094",
+  "nombre": "Kevin Hamedani"
+},
+{
+  "_id": "dir_02095",
+  "nombre": "David DeCoteau"
+},
+{
+  "_id": "dir_02096",
+  "nombre": "Mikel Rueda"
+},
+{
+  "_id": "dir_02097",
+  "nombre": "Stefan C. Schaefer"
+},
+{
+  "_id": "dir_02098",
+  "nombre": "Michael Taliferro"
+},
+{
+  "_id": "dir_02099",
+  "nombre": "Katie Aselton"
+},
+{
+  "_id": "dir_02100",
+  "nombre": "Robert Heath"
+},
+{
+  "_id": "dir_02101",
+  "nombre": "D. Stevens"
+},
+{
+  "_id": "dir_02102",
+  "nombre": "Jeffrey St. Jules"
+},
+{
+  "_id": "dir_02103",
+  "nombre": "Robert Hall"
+},
+{
+  "_id": "dir_02104",
+  "nombre": "Kevin King"
+},
+{
+  "_id": "dir_02105",
+  "nombre": "Jonathan Meyers"
+},
+{
+  "_id": "dir_02106",
+  "nombre": "Ralph Nelson"
+},
+{
+  "_id": "dir_02107",
+  "nombre": "Blair Erickson"
+},
+{
+  "_id": "dir_02108",
+  "nombre": "Allison Burnett"
+},
+{
+  "_id": "dir_02109",
+  "nombre": "Richard Schenkman"
+},
+{
+  "_id": "dir_02110",
+  "nombre": "Sanjay Rawal"
+},
+{
+  "_id": "dir_02111",
+  "nombre": "Kat Coiro"
+},
+{
+  "_id": "dir_02112",
+  "nombre": "Cristian Mungiu"
+},
+{
+  "_id": "dir_02113",
+  "nombre": "Joseph Graham"
+},
+{
+  "_id": "dir_02114",
+  "nombre": "Maryam Keshavarz"
+},
+{
+  "_id": "dir_02115",
+  "nombre": "Ramaa Mosley"
+},
+{
+  "_id": "dir_02116",
+  "nombre": "C. Jay Cox"
+},
+{
+  "_id": "dir_02117",
+  "nombre": "Mariette Monpierre"
+},
+{
+  "_id": "dir_02118",
+  "nombre": "Tommy Oliver"
+},
+{
+  "_id": "dir_02119",
+  "nombre": "Jamie Travis"
+},
+{
+  "_id": "dir_02120",
+  "nombre": "Rich Christiano"
+},
+{
+  "_id": "dir_02121",
+  "nombre": "Natalie Bible'"
+},
+{
+  "_id": "dir_02122",
+  "nombre": "Asghar Farhadi"
+},
+{
+  "_id": "dir_02123",
+  "nombre": "Justin Molotnikov"
+},
+{
+  "_id": "dir_02124",
+  "nombre": "G.W. Pabst"
+},
+{
+  "_id": "dir_02125",
+  "nombre": "Jorge Gaggero"
+},
+{
+  "_id": "dir_02126",
+  "nombre": "Michael Burke"
+},
+{
+  "_id": "dir_02127",
+  "nombre": "Catherine Jelski"
+},
+{
+  "_id": "dir_02128",
+  "nombre": "Shane Dawson"
+},
+{
+  "_id": "dir_02129",
+  "nombre": "Ryan Little"
+},
+{
+  "_id": "dir_02130",
+  "nombre": "Clark Baker"
+},
+{
+  "_id": "dir_02131",
+  "nombre": "Dave Willis"
+},
+{
+  "_id": "dir_02132",
+  "nombre": "Ben Wheatley"
+},
+{
+  "_id": "dir_02133",
+  "nombre": "Olly Blackburn"
+},
+{
+  "_id": "dir_02134",
+  "nombre": "Christopher Hutson"
+},
+{
+  "_id": "dir_02135",
+  "nombre": "David LaChapelle"
+},
+{
+  "_id": "dir_02136",
+  "nombre": "Caryn Waechter"
+},
+{
+  "_id": "dir_02137",
+  "nombre": "Emily Dell"
+},
+{
+  "_id": "dir_02138",
+  "nombre": "Valerie Red-Horse"
+},
+{
+  "_id": "dir_02139",
+  "nombre": "Christopher Scott Cherot"
+},
+{
+  "_id": "dir_02140",
+  "nombre": "H.M. Coakley"
+},
+{
+  "_id": "dir_02141",
+  "nombre": "Randy Moore"
+},
+{
+  "_id": "dir_02142",
+  "nombre": "Chris Atkins"
+},
+{
+  "_id": "dir_02143",
+  "nombre": "Bill Benenson"
+},
+{
+  "_id": "dir_02144",
+  "nombre": "Ryan Smith"
+},
+{
+  "_id": "dir_02145",
+  "nombre": "Travis Romero"
+},
+{
+  "_id": "dir_02146",
+  "nombre": "Anna Mastro"
+},
+{
+  "_id": "dir_02147",
+  "nombre": "Mark Sandrich"
+},
+{
+  "_id": "dir_02148",
+  "nombre": "Daniel Myrick"
+},
+{
+  "_id": "dir_02149",
+  "nombre": "Michael Wadleigh"
+},
+{
+  "_id": "dir_02150",
+  "nombre": "Gene Teigland"
+},
+{
+  "_id": "dir_02151",
+  "nombre": "Scott Ziehl"
+},
+{
+  "_id": "dir_02152",
+  "nombre": "Richard Montoya"
+},
+{
+  "_id": "dir_02153",
+  "nombre": "Johanna Schwartz"
+},
+{
+  "_id": "dir_02154",
+  "nombre": "Thomas Lilti"
+},
+{
+  "_id": "dir_02155",
+  "nombre": "Michael Walker"
+},
+{
+  "_id": "dir_02156",
+  "nombre": "U. Roberto Romano"
+},
+{
+  "_id": "dir_02157",
+  "nombre": "Amy Holden Jones"
+},
+{
+  "_id": "dir_02158",
+  "nombre": "Blaž Završnik"
+},
+{
+  "_id": "dir_02159",
+  "nombre": "Pan Nalin"
+},
+{
+  "_id": "dir_02160",
+  "nombre": "Joe Camp"
+},
+{
+  "_id": "dir_02161",
+  "nombre": "Matt Walsh"
+},
+{
+  "_id": "dir_02162",
+  "nombre": "John 'Bud' Cardos"
+},
+{
+  "_id": "dir_02163",
+  "nombre": "Marilyn Agrelo"
+},
+{
+  "_id": "dir_02164",
+  "nombre": "Brian Baugh"
+},
+{
+  "_id": "dir_02165",
+  "nombre": "Patrick Creadon"
+},
+{
+  "_id": "dir_02166",
+  "nombre": "Barry W. Blaustein"
+},
+{
+  "_id": "dir_02167",
+  "nombre": "Kurt Hale"
+},
+{
+  "_id": "dir_02168",
+  "nombre": "Siddiq Barmak"
+},
+{
+  "_id": "dir_02169",
+  "nombre": "Joseph Dorman"
+},
+{
+  "_id": "dir_02170",
+  "nombre": "Greg Harrison"
+},
+{
+  "_id": "dir_02171",
+  "nombre": "Jacob Aaron Estes"
+},
+{
+  "_id": "dir_02172",
+  "nombre": "Eric Schaeffer"
+},
+{
+  "_id": "dir_02173",
+  "nombre": "Neema Barnette"
+},
+{
+  "_id": "dir_02174",
+  "nombre": "Joe Swanberg"
+},
+{
+  "_id": "dir_02175",
+  "nombre": "Molly Bernstein"
+},
+{
+  "_id": "dir_02176",
+  "nombre": "Marius Markevicius"
+},
+{
+  "_id": "dir_02177",
+  "nombre": "Tom DiCillo"
+},
+{
+  "_id": "dir_02178",
+  "nombre": "Quentin Dupieux"
+},
+{
+  "_id": "dir_02179",
+  "nombre": "Alex Smith"
+},
+{
+  "_id": "dir_02180",
+  "nombre": "Gareth Edwards"
+},
+{
+  "_id": "dir_02181",
+  "nombre": "Jonathan Parker"
+},
+{
+  "_id": "dir_02182",
+  "nombre": "Sol Tryon"
+},
+{
+  "_id": "dir_02183",
+  "nombre": "Alex Craig Mann"
+},
+{
+  "_id": "dir_02184",
+  "nombre": "Stephen Kijak"
+},
+{
+  "_id": "dir_02185",
+  "nombre": "William Gazecki"
+},
+{
+  "_id": "dir_02186",
+  "nombre": "Michael Hoffman Jr."
+},
+{
+  "_id": "dir_02187",
+  "nombre": "Georgia Hilton"
+},
+{
+  "_id": "dir_02188",
+  "nombre": "Jack Heller"
+},
+{
+  "_id": "dir_02189",
+  "nombre": "Fernando Baez Mella"
+},
+{
+  "_id": "dir_02190",
+  "nombre": "Warren Sheppard"
+},
+{
+  "_id": "dir_02191",
+  "nombre": "Justin Paul Miller"
+},
+{
+  "_id": "dir_02192",
+  "nombre": "Joel Paul Reisig"
+},
+{
+  "_id": "dir_02193",
+  "nombre": "Catherine Gund"
+},
+{
+  "_id": "dir_02194",
+  "nombre": "Hans Canosa"
+},
+{
+  "_id": "dir_02195",
+  "nombre": "Matthew Watts"
+},
+{
+  "_id": "dir_02196",
+  "nombre": "Lloyd Bacon"
+},
+{
+  "_id": "dir_02197",
+  "nombre": "Kay Pollak"
+},
+{
+  "_id": "dir_02198",
+  "nombre": "Eric England"
+},
+{
+  "_id": "dir_02199",
+  "nombre": "Sue Corcoran"
+},
+{
+  "_id": "dir_02200",
+  "nombre": "Jonathan Caouette"
+},
+{
+  "_id": "dir_02201",
+  "nombre": "Matt Jackson"
+},
+{
+  "_id": "dir_02202",
+  "nombre": "Lucio Fulci"
+},
+{
+  "_id": "dir_02203",
+  "nombre": "Paul Fox"
+},
+{
+  "_id": "dir_02204",
+  "nombre": "Cassandra Nicolaou"
+},
+{
+  "_id": "dir_02205",
+  "nombre": "Ingmar Bergman"
+},
+{
+  "_id": "dir_02206",
+  "nombre": "D.W. Griffith"
+},
+{
+  "_id": "dir_02207",
+  "nombre": "Roger Nygard"
+},
+{
+  "_id": "dir_02208",
+  "nombre": "Harry Beaumont"
+},
+{
+  "_id": "dir_02209",
+  "nombre": "Franck Khalfoun"
+},
+{
+  "_id": "dir_02210",
+  "nombre": "Mor Loushy"
+},
+{
+  "_id": "dir_02211",
+  "nombre": "Henry Alex Rubin"
+},
+{
+  "_id": "dir_02212",
+  "nombre": "Sam Firstenberg"
+},
+{
+  "_id": "dir_02213",
+  "nombre": "Doug Block"
+},
+{
+  "_id": "dir_02214",
+  "nombre": "Chad Kapper"
+},
+{
+  "_id": "dir_02215",
+  "nombre": "Paul Fierlinger"
+},
+{
+  "_id": "dir_02216",
+  "nombre": "Yorgos Lanthimos"
+},
+{
+  "_id": "dir_02217",
+  "nombre": "Lauren Lazin"
+},
+{
+  "_id": "dir_02218",
+  "nombre": "Gregory Widen"
+},
+{
+  "_id": "dir_02219",
+  "nombre": "Niall Johnson"
+},
+{
+  "_id": "dir_02220",
+  "nombre": "Eric Mendelsohn"
+},
+{
+  "_id": "dir_02221",
+  "nombre": "Jean-Luc Godard"
+},
+{
+  "_id": "dir_02222",
+  "nombre": "Kim Longinotto"
+},
+{
+  "_id": "dir_02223",
+  "nombre": "Michael Roemer"
+},
+{
+  "_id": "dir_02224",
+  "nombre": "Eddie O'Flaherty"
+},
+{
+  "_id": "dir_02225",
+  "nombre": "Babar Ahmed"
+},
+{
+  "_id": "dir_02226",
+  "nombre": "John D. Hancock"
+},
+{
+  "_id": "dir_02227",
+  "nombre": "Paul Bartel"
+},
+{
+  "_id": "dir_02228",
+  "nombre": "Jason Marsden"
+},
+{
+  "_id": "dir_02229",
+  "nombre": "Pece Dingo"
+},
+{
+  "_id": "dir_02230",
+  "nombre": "Jerome Elston Scott"
+},
+{
+  "_id": "dir_02231",
+  "nombre": "Étienne Faure"
+},
+{
+  "_id": "dir_02232",
+  "nombre": "Herb Freed"
+},
+{
+  "_id": "dir_02233",
+  "nombre": "Jack Perez"
+},
+{
+  "_id": "dir_02234",
+  "nombre": "Craig Zobel"
+},
+{
+  "_id": "dir_02235",
+  "nombre": "Maria Maggenti"
+},
+{
+  "_id": "dir_02236",
+  "nombre": "Piyush Dinker Pandya"
+},
+{
+  "_id": "dir_02237",
+  "nombre": "Emma-Kate Croghan"
+},
+{
+  "_id": "dir_02238",
+  "nombre": "Bill Plympton"
+},
+{
+  "_id": "dir_02239",
+  "nombre": "Drake Doremus"
+},
+{
+  "_id": "dir_02240",
+  "nombre": "Michael Kang"
+},
+{
+  "_id": "dir_02241",
+  "nombre": "Lori Silverbush"
+},
+{
+  "_id": "dir_02242",
+  "nombre": "Stuart Hazeldine"
+},
+{
+  "_id": "dir_02243",
+  "nombre": "Hilary Brougher"
+},
+{
+  "_id": "dir_02244",
+  "nombre": "Rachel Goldenberg"
+},
+{
+  "_id": "dir_02245",
+  "nombre": "Corbin Bernsen"
+},
+{
+  "_id": "dir_02246",
+  "nombre": "Jamin Winans"
+},
+{
+  "_id": "dir_02247",
+  "nombre": "Tom Seidman "
+},
+{
+  "_id": "dir_02248",
+  "nombre": "Matt Cimber"
+},
+{
+  "_id": "dir_02249",
+  "nombre": "Andrew Hyatt"
+},
+{
+  "_id": "dir_02250",
+  "nombre": "Kristin Rizzo"
+},
+{
+  "_id": "dir_02251",
+  "nombre": "Zoran Lisinac"
+},
+{
+  "_id": "dir_02252",
+  "nombre": "James O'Brien"
+},
+{
+  "_id": "dir_02253",
+  "nombre": "Tom Putnam"
+},
+{
+  "_id": "dir_02254",
+  "nombre": "Jon Matthews"
+},
+{
+  "_id": "dir_02255",
+  "nombre": "Al Silliman Jr."
+},
+{
+  "_id": "dir_02256",
+  "nombre": "Eugène Lourié"
+},
+{
+  "_id": "dir_02257",
+  "nombre": "Lowell Sherman"
+},
+{
+  "_id": "dir_02258",
+  "nombre": "David Evans "
+},
+{
+  "_id": "dir_02259",
+  "nombre": "Sherman Alexie"
+},
+{
+  "_id": "dir_02260",
+  "nombre": "Justin Dillon"
+},
+{
+  "_id": "dir_02261",
+  "nombre": "Stevan Mena"
+},
+{
+  "_id": "dir_02262",
+  "nombre": "Livingston Oden"
+},
+{
+  "_id": "dir_02263",
+  "nombre": "Chris Marker"
+},
+{
+  "_id": "dir_02264",
+  "nombre": "Carl Theodor Dreyer"
+},
+{
+  "_id": "dir_02265",
+  "nombre": "Marianna Palka"
+},
+{
+  "_id": "dir_02266",
+  "nombre": "Ricki Stern"
+},
+{
+  "_id": "dir_02267",
+  "nombre": "Nadia Tass"
+},
+{
+  "_id": "dir_02268",
+  "nombre": "James Kerwin"
+},
+{
+  "_id": "dir_02269",
+  "nombre": "Darren Press"
+},
+{
+  "_id": "dir_02270",
+  "nombre": "Rania Attieh"
+},
+{
+  "_id": "dir_02271",
+  "nombre": "Sharon Greytak"
+},
+{
+  "_id": "dir_02272",
+  "nombre": "Majid Majidi"
+},
+{
+  "_id": "dir_02273",
+  "nombre": "Andrew Haigh"
+},
+{
+  "_id": "dir_02274",
+  "nombre": "Cary Bell"
+},
+{
+  "_id": "dir_02275",
+  "nombre": "Nicolae Constantin Tanase"
+},
+{
+  "_id": "dir_02276",
+  "nombre": "Melvin Van Peebles"
+},
+{
+  "_id": "dir_02277",
+  "nombre": "Ken Roht"
+},
+{
+  "_id": "dir_02278",
+  "nombre": "Robinson Devor"
+},
+{
+  "_id": "dir_02279",
+  "nombre": "Michel O. Scott"
+},
+{
+  "_id": "dir_02280",
+  "nombre": "Pat Holden"
+},
+{
+  "_id": "dir_02281",
+  "nombre": "Eric Bugbee"
+},
+{
+  "_id": "dir_02282",
+  "nombre": "Bill Melendez"
+},
+{
+  "_id": "dir_02283",
+  "nombre": "Dena Seidel"
+},
+{
+  "_id": "dir_02284",
+  "nombre": "Deborah Anderson"
+},
+{
+  "_id": "dir_02285",
+  "nombre": "Sara Newens"
+},
+{
+  "_id": "dir_02286",
+  "nombre": "Sai Varadan"
+},
+{
+  "_id": "dir_02287",
+  "nombre": "Lynn Shelton"
+},
+{
+  "_id": "dir_02288",
+  "nombre": "David Hewlett"
+},
+{
+  "_id": "dir_02289",
+  "nombre": "Nate Parker"
+},
+{
+  "_id": "dir_02290",
+  "nombre": "Nathan Smith Jones"
+},
+{
+  "_id": "dir_02291",
+  "nombre": "Travis Cluff"
+},
+{
+  "_id": "dir_02292",
+  "nombre": "Robert Townsend"
+},
+{
+  "_id": "dir_02293",
+  "nombre": "Jamaa Fanaka"
+},
+{
+  "_id": "dir_02294",
+  "nombre": "Larry Blamire"
+},
+{
+  "_id": "dir_02295",
+  "nombre": "Stephen Langford"
+},
+{
+  "_id": "dir_02296",
+  "nombre": "E.L. Katz"
+},
+{
+  "_id": "dir_02297",
+  "nombre": "Lisanne Pajot"
+},
+{
+  "_id": "dir_02298",
+  "nombre": "Dan Reed"
+},
+{
+  "_id": "dir_02299",
+  "nombre": "John Reinhardt"
+},
+{
+  "_id": "dir_02300",
+  "nombre": "Patrick Ryan Sims"
+},
+{
+  "_id": "dir_02301",
+  "nombre": "László Benedek"
+},
+{
+  "_id": "dir_02302",
+  "nombre": "Jason Miller"
+},
+{
+  "_id": "dir_02303",
+  "nombre": "Sut Jhally"
+},
+{
+  "_id": "dir_02304",
+  "nombre": "Julie Davis"
+},
+{
+  "_id": "dir_02305",
+  "nombre": "Myles Berkowitz"
+},
+{
+  "_id": "dir_02306",
+  "nombre": "Brett Piper"
+},
+{
+  "_id": "dir_02307",
+  "nombre": "Brandon Trost"
+},
+{
+  "_id": "dir_02308",
+  "nombre": "Joseph Green"
+},
+{
+  "_id": "dir_02309",
+  "nombre": "Wade Gasque"
+},
+{
+  "_id": "dir_02310",
+  "nombre": "Daniel Schechter"
+},
+{
+  "_id": "dir_02311",
+  "nombre": "Matt Johnson"
+},
+{
+  "_id": "dir_02312",
+  "nombre": "Bruno Barreto"
+},
+{
+  "_id": "dir_02313",
+  "nombre": "Lena Dunham"
+},
+{
+  "_id": "dir_02314",
+  "nombre": "Terron R. Parsons"
+},
+{
+  "_id": "dir_02315",
+  "nombre": "Daniel Mellitz"
+},
+{
+  "_id": "dir_02316",
+  "nombre": "Jem Cohen"
+},
+{
+  "_id": "dir_02317",
+  "nombre": "Andrew Leman"
+},
+{
+  "_id": "dir_02318",
+  "nombre": "Dave Carroll"
+},
+{
+  "_id": "dir_02319",
+  "nombre": "William Eubank"
+},
+{
+  "_id": "dir_02320",
+  "nombre": "Patrick Meaney"
+},
+{
+  "_id": "dir_02321",
+  "nombre": "Chad Hartigan"
+},
+{
+  "_id": "dir_02322",
+  "nombre": "Malcolm Goodwin"
+},
+{
+  "_id": "dir_02323",
+  "nombre": "Kevin Jordan"
+},
+{
+  "_id": "dir_02324",
+  "nombre": "Kirk Loudon"
+},
+{
+  "_id": "dir_02325",
+  "nombre": "Travis Legge"
+},
+{
+  "_id": "dir_02326",
+  "nombre": "Collin Joseph Neal"
+},
+{
+  "_id": "dir_02327",
+  "nombre": "Bradley Rust Gray"
+},
+{
+  "_id": "dir_02328",
+  "nombre": "Mike Bruce"
+},
+{
+  "_id": "dir_02329",
+  "nombre": "Andrew Bujalski"
+},
+{
+  "_id": "dir_02330",
+  "nombre": "Damir Catic"
+},
+{
+  "_id": "dir_02331",
+  "nombre": "James Bidgood"
+},
+{
+  "_id": "dir_02332",
+  "nombre": "Eric Eason"
+},
+{
+  "_id": "dir_02333",
+  "nombre": "Joseph Mazzella"
+},
+{
+  "_id": "dir_02334",
+  "nombre": "Marcus Nispel"
+},
+{
+  "_id": "dir_02335",
+  "nombre": "Jim Chuchu"
+},
+{
+  "_id": "dir_02336",
+  "nombre": "Daryl Wein"
+},
+{
+  "_id": "dir_02337",
+  "nombre": "Jason Trost"
+},
+{
+  "_id": "dir_02338",
+  "nombre": "Jafar Panahi"
+},
+{
+  "_id": "dir_02339",
+  "nombre": "Ivan Kavanagh"
+},
+{
+  "_id": "dir_02340",
+  "nombre": "Kiyoshi Kurosawa"
+},
+{
+  "_id": "dir_02341",
+  "nombre": "Tadeo Garcia"
+},
+{
+  "_id": "dir_02342",
+  "nombre": "Thomas L. Phillips"
+},
+{
+  "_id": "dir_02343",
+  "nombre": "Ash Baron-Cohen"
+},
+{
+  "_id": "dir_02344",
+  "nombre": "Shane Carruth"
+},
+{
+  "_id": "dir_02345",
+  "nombre": "Neill Dela Llana"
+},
+{
+  "_id": "dir_02346",
+  "nombre": "Scott Smith"
+},
+{
+  "_id": "dir_02347",
+  "nombre": "Daniel Hsia"
+},
+{
+  "_id": "dir_02348",
+  "nombre": "Brian Herzlinger"
+}]
